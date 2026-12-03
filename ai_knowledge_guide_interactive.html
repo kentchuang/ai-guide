@@ -507,6 +507,17 @@ html.js .js-hide:not(.is-open) { display: none; }
 .assist-steps li { margin: 0; padding: 16px 20px; background: var(--surface); }
 .assist-steps li:first-child { padding-block: 24px; }
 .assist-steps strong { display: block; margin-bottom: 4px; font-family: var(--font-serif); font-size: var(--fs-lead); line-height: 1.25; }
+.howto-table { width: 100%; border-collapse: collapse; margin: 16px 0; }
+.howto-table th, .howto-table td { padding: 12px 16px; text-align: left; vertical-align: top; background: var(--surface); border: 2px solid var(--paper); }
+#page-16 h3, #page-17 h3 { margin: 32px 0 8px; }
+.howto-table th { color: var(--ink); font-weight: 700; }
+.howto-table thead th { background: var(--surface-hi); }
+@media (max-width: 600px) {
+  .howto-table thead { position: absolute; inline-size: 1px; block-size: 1px; overflow: hidden; clip-path: inset(50%); }
+  .howto-table, .howto-table tbody, .howto-table tr, .howto-table th, .howto-table td { display: block; width: 100%; }
+  .howto-table tr { margin-bottom: 16px; }
+  .howto-table td::before { content: attr(data-label); display: block; font-weight: 700; margin-bottom: 2px; }
+}
 
 /* ---------- 響應式 ---------- */
 @media (max-width: 1024px) {
@@ -727,7 +738,7 @@ html.js .js-hide:not(.is-open) { display: none; }
       <li class="ppt-drawer-item "><button type="button" class="ppt-drawer-item-btn" onclick="goToSlide(15); closeDrawer();">
         <span class="ppt-drawer-item-num">16</span>
         <span class="ppt-drawer-item-text">
-          <span>離開畫面也能幫忙</span>
+          <span>第一次用個人助理</span>
           <span class="ppt-drawer-item-chap">單元四 · 它還能做什麼 · 3 分鐘</span>
         </span>
       </button></li>
@@ -735,7 +746,7 @@ html.js .js-hide:not(.is-open) { display: none; }
       <li class="ppt-drawer-item "><button type="button" class="ppt-drawer-item-btn" onclick="goToSlide(16); closeDrawer();">
         <span class="ppt-drawer-item-num">17</span>
         <span class="ppt-drawer-item-text">
-          <span>讓助理幫忙的三個約定</span>
+          <span>交代之後怎麼管</span>
           <span class="ppt-drawer-item-chap">單元四 · 它還能做什麼 · 4 分鐘</span>
         </span>
       </button></li>
@@ -1480,96 +1491,106 @@ html.js .js-hide:not(.is-open) { display: none; }
       </div></details>
       </section>
     </div>
-    <!-- 第 16 頁：離開畫面也能幫忙 -->
-    <div class="ppt-slide " id="slide-15" data-slide-index="15" data-title="離開畫面也能幫忙" data-chapter="單元四 · 它還能做什麼">
+    <!-- 第 16 頁：第一次用個人助理 -->
+    <div class="ppt-slide " id="slide-15" data-slide-index="15" data-title="第一次用個人助理" data-chapter="單元四 · 它還能做什麼">
       <div class="ppt-slide-header-bar">
 <div class="tag-left"><span>單元四 · 它還能做什麼</span></div>
 <div class="tag-right"><span>第 16 頁</span><span>3 分鐘</span></div>
 </div>
       <section class="section-card" id="page-16">
-      <div class="section-header"><h2>離開畫面也能幫忙</h2></div>
-      <div class="adhd-banner"><div class="adhd-banner-content"><div class="adhd-banner-title">這一頁帶走</div><div class="adhd-banner-text">有些助理在你離開畫面後還會繼續辦事；交代前，先看它能做哪些事、哪些要你同意。</div></div></div>
-      <p>上次你請幫手準備一個行程；如果想請它往後也幫忙留意帳單呢？</p>
+      <div class="section-header"><h2>第一次用個人助理</h2></div>
+      <div class="adhd-banner"><div class="adhd-banner-content"><div class="adhd-banner-title">這一頁帶走</div><div class="adhd-banner-text">先試一個只提醒自己的小任務。看懂它怎麼做，再決定要讓它看哪些資料。</div></div></div>
       <div class="term-box">
         <div class="term-header"><div class="term-name-group"><span class="term-name-zh">個人 AI 助理</span><span class="term-name-en">常駐型 AI 代理</span></div></div>
         <div class="term-content-grid">
           <div class="term-row"><strong>定義</strong>能替你持續留意交代的事、有消息會提醒你的 AI。</div>
-          <div class="term-row"><strong>比喻</strong>像請家人幫忙留意帳單，有變動就通知你。</div>
-          <div class="term-row"><strong>跟你有什麼關係</strong>你可以只請它留意費用，換不換方案由你決定。</div>
+          <div class="term-row"><strong>比喻</strong>它能記下你交代的工作。即使你關掉聊天畫面，它也能在約好的時間繼續做。就像請人明早打電話提醒你帶傘。</div>
+          <div class="term-row"><strong>跟你有什麼關係</strong>你可以先交代一件小事，再到它的工作清單核對時間。</div>
         </div>
       </div>
-      <div class="pair-grid">
-        <div class="pair-col"><strong class="pair-title">這次問清楚</strong><p>「幫我看這張帳單有哪些費用。」</p></div>
-        <div class="pair-col"><strong class="pair-title">之後繼續留意</strong><p>「幫我留意網路費，有變動先提醒我。」</p></div>
+      <h3>開始前的四步</h3>
+      <table class="howto-table">
+        <thead><tr><th scope="col">步驟</th><th scope="col">在 Muse</th><th scope="col">在 dots</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">1．打開助理。</th><td data-label="在 Muse"><p>在 <a href="https://muse.ai/" target="_blank" rel="noopener">Muse 官網</a> 或手機應用程式，用 Meta 帳號登入。</p></td><td data-label="在 dots"><p>電腦登入 ChatGPT 後，打開 <a href="https://chatgpt.com/dots" target="_blank" rel="noopener">dots 入口</a>。手機用最新版 ChatGPT，在助理分頁（Dot）或側邊欄的助理清單（Dots）進入。</p></td></tr>
+          <tr><th scope="row">2．選好什麼事要先問你。</th><td data-label="在 Muse">打開設定（Settings）→ 權限（Permissions）。在連接服務（Connectors）選每次都問（Always ask）。</td><td data-label="在 dots">在對話裡告訴助理「信寫好先給我看。等我同意這一封，你才可以寄。」</td></tr>
+          <tr><th scope="row">3．只連這次用得到的服務。</th><td data-label="在 Muse">練習提醒可以跳過這步。想讓它看行程時，到設定（Settings）→ 連接服務（Connectors）找行事曆。若有「只能讀取」，先選這項。</td><td data-label="在 dots">練習提醒也可以跳過。要看行程時，在手機打開助理個人頁 → 自訂（Customize）→ 外掛服務（Plugins）。先看行事曆會讓它讀取或更改什麼，再決定是否連接。</td></tr>
+          <tr><th scope="row">4．試一個只做一次的提醒。</th><td data-label="在 Muse">在聊天裡輸入下方第一句。點上方助理圖示，在即將進行（Upcoming）核對日期和時間。</td><td data-label="在 dots">在助理對話裡輸入下方第一句。點上方助理頭像，在活動（Activity）打開這個提醒，核對日期和時間。</td></tr>
+        </tbody>
+      </table>
+      <div class="interactive-box">
+        <div class="interactive-header"><div class="interactive-title">照著說</div></div>
+        <p>第一次挑一句就好。</p>
+        <div class="chat-line">「明天早上八點提醒我帶環保袋，只提醒這一次。」</div>
+        <div class="chat-line">「把我今天的行程列成三行給我看。」（已連接行事曆時用）</div>
+        <div class="chat-line">「幫我留意網路費。金額變了就提醒我，換方案由我決定。」（已允許查看帳單時用）</div>
+        <div class="chat-line">「幫我擬一封回信，寫好先給我看。」</div>
       </div>
-      <p class="practice-note">同一張虛構帳單，就能看出兩種請求的差別。</p>
-      <div class="pair-grid">
-        <div class="pair-col"><strong class="pair-title">Meta 的 Muse（2026 年 9 月推出）</strong><ul>
-          <li>用法：手機 App 與網頁。</li>
-          <li>官方舉例：協商帳單。</li>
-          <li>寄信或購物這類敏感動作前，Muse 會先問你；你也能看它已做和打算做的完整行動紀錄。</li>
-          <li>Meta 表示，免費版可應付多數日常需要，另有付費方案。</li>
-          <li>開放地區：Meta 9 月的公告先在美國推出，10 月宣布新加坡開放；本頁核對的公告沒有列到台灣。你可以先用本頁的模擬情境練習。</li>
-        </ul>
-        <details class="more"><summary>想多知道一點</summary><div class="more-body">
-          <p>官方還舉了賣車爭取較好價格、配合生活變化調整運動計畫的例子，實際能省多少沒有保證。</p>
-          <p>你選擇 Muse 能連哪些 App；像信箱，可以只讓它讀信，或也准它寄信。</p>
-        </div></details></div>
-        <div class="pair-col"><strong class="pair-title">OpenAI 的 dots（2026 年 9 月推出，在 ChatGPT 裡使用）</strong><ul>
-          <li>官方舉例：行程變動時，建議跑步的時間；固定扣款的服務漲價了，提醒你。</li>
-          <li>在 dots 裡，你可以查看助理正在做什麼，也能改交代它別的做法。官方稱這個畫面為 Activity View。</li>
-          <li>OpenAI 於 12 月 2 日宣布，全球使用 ChatGPT Plus、Pro 的人可使用 dots；公司帳號另看適用方案。這堂練習不用付費。</li>
-        </ul>
-        <details class="more"><summary>想多知道一點</summary><div class="more-body">
-          <p>完整方案：Plus、Pro、Business Standard、Business Premium；Enterprise 預設啟用。</p>
-          <p>你選擇它能連哪些 App；官方說明，規則可以允許特定動作、要求你核准，或直接封鎖。</p>
-          <p>TechCrunch 10 月試用時，認為主動提醒有用，但部分存取選項不夠細。</p>
-        </div></details></div>
-      </div>
-      <p class="practice-note">來源核對日：2026 年 12 月 3 日。想實際使用，可點開各產品的官方說明。</p>
-      <ul>
-        <li><a href="https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/" target="_blank" rel="noopener">Meta：Introducing Muse</a></li>
-        <li><a href="https://about.fb.com/news/2026/10/muse-is-now-available-in-singapore-the-worlds-first-personal-ai-agent-built-for-everyone/" target="_blank" rel="noopener">Meta：Muse 新加坡開放</a></li>
-        <li><a href="https://openai.com/index/introducing-dots/" target="_blank" rel="noopener">OpenAI：Introducing dots</a></li>
-        <li><a href="https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/" target="_blank" rel="noopener">OpenAI：Bringing dots to more people in ChatGPT</a></li>
-        <li><a href="https://techcrunch.com/2026/10/26/how-openai-turned-its-coding-tools-into-dots-an-always-on-personal-assistant/" target="_blank" rel="noopener">TechCrunch 試用報導</a></li>
-      </ul>
+      <p><strong>台灣讀者：</strong>本頁核對的 Meta 開放公告未列台灣。Muse 有免費及付費方案。個人使用 dots 須年滿 18 歲，並在支援地區使用 ChatGPT Plus 或 Pro；Plus 分批開放。手機請用應用程式，手機網頁目前無法使用 dots。找不到入口也能做下一頁的模擬練習，這堂課不用付費。</p>
+      <p class="practice-note"><strong>本頁來源</strong>（2026 年 12 月 3 日核對）：<a href="https://www.meta.com/help/superintelligence/1331373868832401/" target="_blank" rel="noopener">Muse 入門</a>、<a href="https://www.meta.com/help/superintelligence/1385290430137537/" target="_blank" rel="noopener">權限</a>、<a href="https://www.meta.com/help/superintelligence/1687253048996149/" target="_blank" rel="noopener">連接服務</a>、<a href="https://www.meta.com/help/superintelligence/1484325780075655/" target="_blank" rel="noopener">設定提醒</a>、<a href="https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/" target="_blank" rel="noopener">Meta 推出公告</a>、<a href="https://about.fb.com/news/2026/11/muse-is-now-available-in-australia/" target="_blank" rel="noopener">澳洲開放公告</a>；<a href="https://help.openai.com/en/articles/20001530-getting-started-with-your-dot" target="_blank" rel="noopener">dots 入門與方案</a>、<a href="https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/" target="_blank" rel="noopener">OpenAI 12 月更新</a>。</p>
       </section>
     </div>
-    <!-- 第 17 頁：讓助理幫忙的三個約定 -->
-    <div class="ppt-slide " id="slide-16" data-slide-index="16" data-title="讓助理幫忙的三個約定" data-chapter="單元四 · 它還能做什麼">
+    <!-- 第 17 頁：交代之後怎麼管 -->
+    <div class="ppt-slide " id="slide-16" data-slide-index="16" data-title="交代之後怎麼管" data-chapter="單元四 · 它還能做什麼">
       <div class="ppt-slide-header-bar">
 <div class="tag-left"><span>單元四 · 它還能做什麼</span></div>
 <div class="tag-right"><span>第 17 頁</span><span>4 分鐘</span></div>
 </div>
       <section class="section-card" id="page-17">
-      <div class="section-header"><h2>讓助理幫忙的三個約定</h2></div>
-      <div class="adhd-banner"><div class="adhd-banner-content"><div class="adhd-banner-title">這一頁帶走</div><div class="adhd-banner-text">讓助理幫忙之前，先約好它能看什麼、哪一步停下來，用過再回頭檢查。</div></div></div>
-      <p>你只請助理留意網路費，卻收到換約提議：這份允許可能跨過這次對話，助理也可能把你的喜好留到下次。</p>
-      <ol class="assist-steps">
-        <li><strong>先挑它能看的東西</strong>這次需要哪份資料，就只准它看哪份。像 Muse 的信箱，可以選只讀信，或也准它寄信。</li>
-        <li><strong>約好哪一步停下來</strong>寄信、付款、刪除或分享前，先查看設定；無法限制到你放心的範圍，就自己辦。</li>
-        <li><strong>用過再回頭看</strong>先查它做過什麼，再檢查哪些個人資訊還會用在下次。</li>
-      </ol>
+      <div class="section-header"><h2>交代之後怎麼管</h2></div>
+      <div class="adhd-banner"><div class="adhd-banner-content"><div class="adhd-banner-title">這一頁帶走</div><div class="adhd-banner-text">先看助理做到了哪一步。想停一個提醒、收回信箱權限或清掉記憶，各有不同做法。</div></div></div>
+      <h3>它回來問你時</h3>
+      <p>先看它要做什麼。寄信，看收件人和信的內容。付款，看商家和總金額。</p>
+      <ul>
+        <li><strong>Muse</strong>　點查看工作詳情（See task details）。只同意這一次，就選僅允許這次（Allow once）。看不清楚就選拒絕（Deny）。</li>
+        <li><strong>dots</strong>　打開等你回覆的那件工作。請它把草稿貼給你看。核對後，再決定是否准它寄這一封。</li>
+      </ul>
+      <h3>看它做了什麼</h3>
+      <ul>
+        <li><strong>Muse</strong>　點上方助理圖示。行動紀錄（Activity log）列出做過的事和你給過的允許。想查明早的提醒，點即將進行（Upcoming）。</li>
+        <li><strong>dots</strong>　點對話上方的助理頭像。手機也可以點助理名字。在活動（Activity）裡選那件工作，就能看到進度。需要更改時，直接在那件工作裡回覆。</li>
+      </ul>
+      <h3>記憶查詢與忘記</h3>
       <div class="term-box has-plate">
         <div class="term-header"><div class="term-name-group"><span class="term-name-zh">記憶</span></div></div>
         <a class="term-plate" href="assets/cards/memory.webp" target="_blank" rel="noopener"><img src="assets/cards/memory.webp" alt="「記憶」AI 學習懶人包插畫卡" width="720" height="720" loading="lazy" decoding="async"></a>
         <div class="term-content-grid">
           <div class="term-row"><strong>定義</strong>助理留著你告訴它的事，之後還能用在回答裡。</div>
-          <div class="term-row"><strong>比喻</strong>早餐店老闆記得你的蛋餅不要加辣。</div>
-          <div class="term-row"><strong>跟你有什麼關係</strong>私人作息可以少說；改變心意時，查看服務提供的記憶管理方式。</div>
+          <div class="term-row"><strong>比喻</strong>好比筆記本上寫著「晚上常去散步」。</div>
+          <div class="term-row"><strong>跟你有什麼關係</strong>如果作息變了，這一筆值得翻出來看。</div>
         </div>
       </div>
-      <p>行動紀錄告訴你它做過什麼；記憶是以後還可能用到的事。Meta 表示，你可以要求 Muse 忘記某件事。原來的聊天訊息仍可能留著。</p>
-      <p><strong>隱私提醒：</strong>TIME 2026 年 10 月分析 Muse 的內部指示後報導，助理會持續整理你在意的人和事情，也會記錄你對哪些提醒較有反應。Meta 發言人回應：使用者可決定 Muse 的存取程度，隨時可要求忘記特定事項。TIME 同篇提醒，要求忘記後，當初告訴它的訊息仍可能留在聊天中。（<a href="https://time.com/article/2026/10/06/meta-muse-ai-agent-privacy/" target="_blank" rel="noopener">TIME 報導</a>）</p>
+      <ul>
+        <li><strong>Muse</strong>　問「你記得我哪些生活習慣？」想自己查看，點助理圖示 → 身分（Identity）→ 記憶（Memory）。想移除一項，可直接編輯，也可請它忘記。它會盡力移除相關記錄。原先寫下那件事的聊天訊息可能還在。</li>
+        <li><strong>dots</strong>　手機的自訂（Customize）→ 記憶（Memory），可看 ChatGPT 與助理共用的記憶。助理也有自己的記憶。只想改以後的做法，可以直接告訴它。若要清除它自己存下的記憶，官方的做法是刪除整個助理。</li>
+      </ul>
+      <h3>不用了怎麼收</h3>
+      <table class="howto-table">
+        <thead><tr><th scope="col">你想做什麼</th><th scope="col">在 Muse</th><th scope="col">在 dots</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">停一個提醒</th><td data-label="在 Muse">在對話裡指明哪一個提醒要取消。到即將進行（Upcoming）核對。</td><td data-label="在 dots">在活動（Activity）打開那個排程，點更多（…）→ 暫停（Pause）。若沒看到，先點編輯（Edit）。</td></tr>
+          <tr><th scope="row">收回信箱權限</th><td data-label="在 Muse">到設定（Settings）→ 連接服務（Connectors），斷開信箱。</td><td data-label="在 dots">手機從助理個人頁 → 自訂（Customize）→ 外掛服務（Plugins），選信箱並斷開。這裡和 ChatGPT 共用設定。</td></tr>
+        </tbody>
+      </table>
+      <p>斷開信箱後，助理先前讀到的內容仍可能留著。想處理那部分，回到上面的「記憶查詢與忘記」。</p>
+      <p><strong>想暫停整個 dot？</strong>在助理個人頁點更多（…）→ 暫停（Pause）。資料會保留。另行排定或另外開始的工作仍可能繼續，請逐一查看。若確定要刪除，先保存需要的內容，再到同一個選單點刪除（Delete）並確認。刪除無法復原，會開始清除助理自己的記憶；主要對話會封存，另外開的工作對話仍會保留。</p>
+      <p><strong>想調整對話是否用來改善 AI？</strong>Muse 在設定（Settings）→ 資料控制（Data controls）關閉協助改善模型（Help improve our AI models），再確認關閉（Turn off）。若你使用的是機密運算環境，Meta 原本就不使用這些互動改善模型。個人 ChatGPT 帳號可在設定（Settings）→ 資料控制（Data controls）關閉為所有人改善模型（Improve the model for everyone）。要停提醒或清記憶，請使用上面的對應操作。</p>
+      <div class="interactive-box">
+        <div class="interactive-header"><div class="interactive-title">照著說</div></div>
+        <div class="chat-line"><strong>兩款都能用</strong>「先把收件人和信件全文給我看。」</div>
+        <div class="chat-line"><strong>對 Muse 說</strong>「請忘記我晚上散步的習慣。」</div>
+        <div class="chat-line"><strong>對 dots 說</strong>「以後幫我排行程時，請別再用晚間散步這個習慣。」這句是改交代，已存的記憶另行管理。</div>
+      </div>
+      <p><strong>隱私提醒：</strong>《TIME》在 2026 年 10 月看過 Muse 的內部指示。報導指出，它會整理你在意哪些人，也會記下你對哪些提醒較有反應。Meta 回應，使用者可決定讓 Muse 看多少資料，也可要求它忘記特定事項。《TIME》提醒，當初告訴它的那則訊息仍可能留在聊天裡。（<a href="https://time.com/article/2026/10/06/meta-muse-ai-agent-privacy/" target="_blank" rel="noopener">TIME 報導</a>）</p>
       <div class="interactive-box">
         <div class="interactive-header"><div class="interactive-title">情境題（模擬練習）</div></div>
         <div class="choice-set" id="c17">
-          <p class="choice-prompt">這是模擬練習。你只請助理留意網路費。現在它提議替你寄解約信，再用信用卡付新方案。你想先比較費用，還沒決定換約。哪個選擇最符合你的打算？</p>
+          <p class="choice-prompt">你只請助理留意網路費。現在它提議替你寄解約信，再刷卡付新方案。你想先比較費用，還沒決定換約。你會怎麼回？</p>
           <div class="choice-group"><button class="choice-btn" data-fb="c17-fb0" onclick="pickChoice(this)">好，全部交給你</button><button class="choice-btn" data-fb="c17-fb1" onclick="pickChoice(this)">先把解約信和金額給我看，我確認再送</button><button class="choice-btn" data-fb="c17-fb2" onclick="pickChoice(this)">不理它</button></div>
-          <div class="choice-fb js-hide" id="c17-fb0"><strong>選「好，全部交給你」：</strong>這等於一次同意寄信和付款。你還想比較，可以先請它提供解約信和費用明細。</div><div class="choice-fb js-hide" id="c17-fb1"><strong>選「先把解約信和金額給我看，我確認再送」：</strong>對。先核對收件人、方案名稱、總費用和生效日。要不要寄解約信、要不要支付新方案，是兩個決定，分開確認。</div><div class="choice-fb js-hide" id="c17-fb2"><strong>選「不理它」：</strong>暫時擱著也可以。若你還想比較，請它先列出明細；若你決定不換，就拒絕這次提議。</div>
+          <div class="choice-fb js-hide" id="c17-fb0"><strong>選「好，全部交給你」：</strong>這句話把寄信和付款都交給它了。你還在比較，可以請它先列費用。</div><div class="choice-fb js-hide" id="c17-fb1"><strong>選「先把解約信和金額給我看，我確認再送」：</strong>對。先比較方案和總費用。要寄信時，核對收件人和信件內容。要付款時，再單獨確認金額。</div><div class="choice-fb js-hide" id="c17-fb2"><strong>選「不理它」：</strong>你可以先擱著。若你想繼續比較，就請它列出明細。若已決定不換，可以直接拒絕。</div>
         </div>
       </div>
+      <p class="practice-note"><strong>本頁來源</strong>（2026 年 12 月 3 日核對）：<a href="https://www.meta.com/help/superintelligence/1385290430137537/" target="_blank" rel="noopener">Muse 核准及行動紀錄</a>、<a href="https://www.meta.com/help/superintelligence/1484325780075655/" target="_blank" rel="noopener">排程與取消</a>、<a href="https://www.meta.com/help/superintelligence/1687253048996149/" target="_blank" rel="noopener">連接與斷開</a>、<a href="https://www.meta.com/help/superintelligence/2225571704857152/" target="_blank" rel="noopener">記憶與資料用途</a>；<a href="https://help.openai.com/en/articles/20001530-getting-started-with-your-dot" target="_blank" rel="noopener">dots 活動、記憶、暫停與刪除</a>、<a href="https://openai.com/index/introducing-dots/" target="_blank" rel="noopener">dots 的資料用途</a>、<a href="https://help.openai.com/en/articles/7730893-data-controls-in-chatgpt" target="_blank" rel="noopener">ChatGPT 資料控制</a>。隱私提醒採 <a href="https://time.com/article/2026/10/06/meta-muse-ai-agent-privacy/" target="_blank" rel="noopener">TIME 原報導</a>。</p>
       </section>
     </div>
     <!-- 第 18 頁：換你提醒鄰居 -->
@@ -2385,18 +2406,18 @@ html.js .js-hide:not(.is-open) { display: none; }
     "level": 4,
     "levelName": "第 4 組 · 分工與把關",
     "unit": "對應第 17 頁",
-    "question": "你以前告訴助理「我總是晚上散步」，現在不希望它下次再用這項作息安排事情。你會怎麼做？",
+    "question": "你想保留 Muse 的其他筆記，只移除「我總是晚上散步」這項習慣。你會怎麼做？",
     "options": [
-      "關掉今天這則散步提醒。",
-      "查看服務如何管理記住的資料，針對這項作息要求移除或忘記。",
-      "打開行動紀錄，確認今天有沒有傳提醒。",
-      "關掉聊天畫面，等明天重新開啟。"
+      "取消今天的散步提醒。",
+      "請 Muse 忘記這項習慣，再打開記憶檢查。",
+      "到行動紀錄找今天的提醒。",
+      "只刪掉聊天裡最早提到散步的訊息。"
     ],
     "answer": 1,
     "reviewPages": [
       17
     ],
-    "explanation": "關提醒會改變你今天看到什麼。要處理下次還會被用到的作息，應查看記憶的處理方式；原對話的留存要另外確認。"
+    "explanation": "Muse 可以依你的要求處理指定習慣。打開記憶就能再核對。若也想移除當時傳的那句話，請另外查看原對話。"
   }
 ];
 

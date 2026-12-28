@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>從聊天打字，到 AI 團隊分工：AI 基礎入門講義</title>
+  <title>如果現在開始學 AI：認知全貌與實戰講義</title>
     <script>document.documentElement.classList.add('js');</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -577,24 +577,25 @@ html.js .js-hide:not(.is-open) { display: none; }
 
   </style>
 </head>
+
 <body class="ppt-mode">
 
   <!-- PPT 簡報頂部導航條 -->
   <header class="ppt-deck-header">
     <div class="ppt-header-inner">
       <a class="ppt-brand-area" href="#slide-0" onclick="goToSlide(0); return false;">
-        <span class="ppt-brand-text">AI 基礎觀念指南</span>
+        <span class="ppt-brand-text">AI 認知全貌指南</span>
       </a>
 
       <div class="ppt-current-info">
-        <span class="ppt-chapter-badge" id="pptCurrentChapter">導航總覽</span>
-        <span class="ppt-title-display" id="pptCurrentTitle">封面與學習地圖</span>
+        <span class="ppt-chapter-badge" id="pptCurrentChapter">開始</span>
+        <span class="ppt-title-display" id="pptCurrentTitle">AI 認知全貌地圖</span>
         <span class="ppt-page-counter" id="pptCurrentCounter">1 / 19</span>
       </div>
 
       <div class="ppt-tools-area">
         <button class="ppt-btn-tool" id="pptBtnToggleDrawer" onclick="toggleDrawer()" title="開啟投影片大綱">目錄</button>
-        <button class="ppt-btn-tool" id="pptBtnFontSize" onclick="cycleFontSize()" title="切換長輩字體大小"><span id="pptFontSizeIcon"></span><span id="pptFontSizeText">字級：標準</span></button>
+        <button class="ppt-btn-tool" id="pptBtnFontSize" onclick="cycleFontSize()" title="切換字體大小"><span id="pptFontSizeIcon"></span><span id="pptFontSizeText">字級：標準</span></button>
         <button class="ppt-btn-tool" id="pptBtnToggleMode" onclick="togglePresentationMode()" title="切換簡報/連續長圖"><span id="pptModeIcon"></span><span id="pptModeText">簡報模式</span></button>
         <button class="ppt-btn-tool ppt-btn-fullscreen" onclick="toggleFullscreen()" title="全螢幕展示 (F)">全螢幕</button>
       </div>
@@ -614,155 +615,136 @@ html.js .js-hide:not(.is-open) { display: none; }
         <button class="ppt-drawer-close" onclick="closeDrawer()" aria-label="關閉目錄">✕</button>
       </div>
       <ul class="ppt-drawer-list">
-
       <li class="ppt-drawer-item active"><button type="button" class="ppt-drawer-item-btn" onclick="goToSlide(0); closeDrawer();">
         <span class="ppt-drawer-item-num">1</span>
         <span class="ppt-drawer-item-text">
-          <span>第一次和 AI 打字</span>
+          <span>AI 認知全貌地圖</span>
           <span class="ppt-drawer-item-chap">開始 · 1 分鐘</span>
         </span>
       </button></li>
-
       <li class="ppt-drawer-item "><button type="button" class="ppt-drawer-item-btn" onclick="goToSlide(1); closeDrawer();">
         <span class="ppt-drawer-item-num">2</span>
         <span class="ppt-drawer-item-text">
-          <span>哪些資料可以給</span>
-          <span class="ppt-drawer-item-chap">單元一 · 提問與核對 · 2 分鐘</span>
+          <span>AI 不只是聊天框</span>
+          <span class="ppt-drawer-item-chap">章節一 · AI 簡史 · 2 分鐘</span>
         </span>
       </button></li>
-
       <li class="ppt-drawer-item "><button type="button" class="ppt-drawer-item-btn" onclick="goToSlide(2); closeDrawer();">
         <span class="ppt-drawer-item-num">3</span>
         <span class="ppt-drawer-item-text">
-          <span>打出第一個要求</span>
-          <span class="ppt-drawer-item-chap">單元一 · 提問與核對 · 3 分鐘</span>
+          <span>俄羅斯娃娃與參數</span>
+          <span class="ppt-drawer-item-chap">章節二 · 模型怎麼運作 · 3 分鐘</span>
         </span>
       </button></li>
-
       <li class="ppt-drawer-item "><button type="button" class="ppt-drawer-item-btn" onclick="goToSlide(3); closeDrawer();">
         <span class="ppt-drawer-item-num">4</span>
         <span class="ppt-drawer-item-text">
-          <span>日期寫對了嗎</span>
-          <span class="ppt-drawer-item-chap">單元一 · 提問與核對 · 3 分鐘</span>
+          <span>詞元、上下文與記憶</span>
+          <span class="ppt-drawer-item-chap">章節二 · 模型怎麼運作 · 3 分鐘</span>
         </span>
       </button></li>
-
       <li class="ppt-drawer-item "><button type="button" class="ppt-drawer-item-btn" onclick="goToSlide(4); closeDrawer();">
         <span class="ppt-drawer-item-num">5</span>
         <span class="ppt-drawer-item-text">
-          <span>不合用就補一句</span>
-          <span class="ppt-drawer-item-chap">單元一 · 提問與核對 · 3 分鐘</span>
+          <span>文字接龍機率沙盒</span>
+          <span class="ppt-drawer-item-chap">章節二 · 模型怎麼運作 · 2 分鐘</span>
         </span>
       </button></li>
-
       <li class="ppt-drawer-item "><button type="button" class="ppt-drawer-item-btn" onclick="goToSlide(5); closeDrawer();">
         <span class="ppt-drawer-item-num">6</span>
         <span class="ppt-drawer-item-text">
-          <span>回答怎麼接出來</span>
-          <span class="ppt-drawer-item-chap">單元二 · 電腦怎麼接話 · 3 分鐘</span>
+          <span>幻覺、查證與多模態</span>
+          <span class="ppt-drawer-item-chap">章節二 · 模型怎麼運作 · 3 分鐘</span>
         </span>
       </button></li>
-
       <li class="ppt-drawer-item "><button type="button" class="ppt-drawer-item-btn" onclick="goToSlide(6); closeDrawer();">
         <span class="ppt-drawer-item-num">7</span>
         <span class="ppt-drawer-item-text">
-          <span>換個接法試試</span>
-          <span class="ppt-drawer-item-chap">單元二 · 電腦怎麼接話 · 2 分鐘</span>
+          <span>Prompt 是職場工作交接</span>
+          <span class="ppt-drawer-item-chap">章節三 · 從 Prompt 到 Agent · 3 分鐘</span>
         </span>
       </button></li>
-
       <li class="ppt-drawer-item "><button type="button" class="ppt-drawer-item-btn" onclick="goToSlide(7); closeDrawer();">
         <span class="ppt-drawer-item-num">8</span>
         <span class="ppt-drawer-item-text">
-          <span>把圖上的小字讀出來</span>
-          <span class="ppt-drawer-item-chap">單元二 · 電腦怎麼接話 · 3 分鐘</span>
+          <span>佈置乾淨的辦公桌</span>
+          <span class="ppt-drawer-item-chap">章節三 · 從 Prompt 到 Agent · 3 分鐘</span>
         </span>
       </button></li>
-
       <li class="ppt-drawer-item "><button type="button" class="ppt-drawer-item-btn" onclick="goToSlide(8); closeDrawer();">
         <span class="ppt-drawer-item-num">9</span>
         <span class="ppt-drawer-item-text">
-          <span>它可以看哪些資料</span>
-          <span class="ppt-drawer-item-chap">單元三 · 資料與確認 · 2 分鐘</span>
+          <span>工具與外圍框架 Harness</span>
+          <span class="ppt-drawer-item-chap">章節三 · 從 Prompt 到 Agent · 3 分鐘</span>
         </span>
       </button></li>
-
       <li class="ppt-drawer-item "><button type="button" class="ppt-drawer-item-btn" onclick="goToSlide(9); closeDrawer();">
         <span class="ppt-drawer-item-num">10</span>
         <span class="ppt-drawer-item-text">
-          <span>真的加進行事曆了嗎</span>
-          <span class="ppt-drawer-item-chap">單元三 · 資料與確認 · 3 分鐘</span>
+          <span>固定流程與自主代理</span>
+          <span class="ppt-drawer-item-chap">章節三 · 從 Prompt 到 Agent · 4 分鐘</span>
         </span>
       </button></li>
-
       <li class="ppt-drawer-item "><button type="button" class="ppt-drawer-item-btn" onclick="goToSlide(10); closeDrawer();">
         <span class="ppt-drawer-item-num">11</span>
         <span class="ppt-drawer-item-text">
-          <span>群組催繳先停一下</span>
-          <span class="ppt-drawer-item-chap">單元三 · 資料與確認 · 2 分鐘</span>
+          <span>Skills 與硬性權限防線</span>
+          <span class="ppt-drawer-item-chap">章節三 · 從 Prompt 到 Agent · 3 分鐘</span>
         </span>
       </button></li>
-
       <li class="ppt-drawer-item "><button type="button" class="ppt-drawer-item-btn" onclick="goToSlide(11); closeDrawer();">
         <span class="ppt-drawer-item-num">12</span>
         <span class="ppt-drawer-item-text">
-          <span>請計算機幫個忙</span>
-          <span class="ppt-drawer-item-chap">單元四 · 它還能做什麼 · 2 分鐘</span>
+          <span>應用產品層：怎麼挑工具</span>
+          <span class="ppt-drawer-item-chap">章節四 · AI 產業三層 · 2 分鐘</span>
         </span>
       </button></li>
-
       <li class="ppt-drawer-item "><button type="button" class="ppt-drawer-item-btn" onclick="goToSlide(12); closeDrawer();">
         <span class="ppt-drawer-item-num">13</span>
         <span class="ppt-drawer-item-text">
-          <span>請 AI 準備行程</span>
-          <span class="ppt-drawer-item-chap">單元四 · 它還能做什麼 · 3 分鐘</span>
+          <span>基礎模型層、API 與隱私</span>
+          <span class="ppt-drawer-item-chap">章節四 · AI 產業三層 · 3 分鐘</span>
         </span>
       </button></li>
-
       <li class="ppt-drawer-item "><button type="button" class="ppt-drawer-item-btn" onclick="goToSlide(13); closeDrawer();">
         <span class="ppt-drawer-item-num">14</span>
         <span class="ppt-drawer-item-text">
-          <span>工具怎麼接上來</span>
-          <span class="ppt-drawer-item-chap">單元四 · 它還能做什麼 · 3 分鐘</span>
+          <span>硬體與算力基礎設施層</span>
+          <span class="ppt-drawer-item-chap">章節四 · AI 產業三層 · 3 分鐘</span>
         </span>
       </button></li>
-
       <li class="ppt-drawer-item "><button type="button" class="ppt-drawer-item-btn" onclick="goToSlide(14); closeDrawer();">
         <span class="ppt-drawer-item-num">15</span>
         <span class="ppt-drawer-item-text">
-          <span>幾個 AI 一起籌備</span>
-          <span class="ppt-drawer-item-chap">單元四 · 它還能做什麼 · 4 分鐘</span>
+          <span>先看決策，再用初稿逼經驗</span>
+          <span class="ppt-drawer-item-chap">章節五 · 用在真實工作 · 3 分鐘</span>
         </span>
       </button></li>
-
       <li class="ppt-drawer-item "><button type="button" class="ppt-drawer-item-btn" onclick="goToSlide(15); closeDrawer();">
         <span class="ppt-drawer-item-num">16</span>
         <span class="ppt-drawer-item-text">
-          <span>第一次用個人助理</span>
-          <span class="ppt-drawer-item-chap">單元四 · 它還能做什麼 · 3 分鐘</span>
+          <span>適材適用與回歸測試</span>
+          <span class="ppt-drawer-item-chap">章節五 · 用在真實工作 · 3 分鐘</span>
         </span>
       </button></li>
-
       <li class="ppt-drawer-item "><button type="button" class="ppt-drawer-item-btn" onclick="goToSlide(16); closeDrawer();">
         <span class="ppt-drawer-item-num">17</span>
         <span class="ppt-drawer-item-text">
-          <span>交代之後怎麼管</span>
-          <span class="ppt-drawer-item-chap">單元四 · 它還能做什麼 · 4 分鐘</span>
+          <span>共同基本功與五條路線</span>
+          <span class="ppt-drawer-item-chap">章節六 · 你的學習路線 · 3 分鐘</span>
         </span>
       </button></li>
-
       <li class="ppt-drawer-item "><button type="button" class="ppt-drawer-item-btn" onclick="goToSlide(17); closeDrawer();">
         <span class="ppt-drawer-item-num">18</span>
         <span class="ppt-drawer-item-text">
-          <span>換你提醒鄰居</span>
-          <span class="ppt-drawer-item-chap">換題驗收 · 4 分鐘</span>
+          <span>八個精選免費學習資源</span>
+          <span class="ppt-drawer-item-chap">章節六 · 你的學習路線 · 3 分鐘</span>
         </span>
       </button></li>
-
       <li class="ppt-drawer-item "><button type="button" class="ppt-drawer-item-btn" onclick="goToSlide(18); closeDrawer();">
         <span class="ppt-drawer-item-num">19</span>
         <span class="ppt-drawer-item-text">
-          <span>我想再練哪一步</span>
+          <span>20 題認知全貌自評</span>
           <span class="ppt-drawer-item-chap">自評 · 5 分鐘</span>
         </span>
       </button></li>
@@ -770,362 +752,235 @@ html.js .js-hide:not(.is-open) { display: none; }
     </div>
   </div>
 
-  <!-- 主內容視圖 (Slide Viewport) -->
-  <main class="ppt-viewport">
-
-    <!-- 第 1 頁：第一次和 AI 打字 -->
-    <div class="ppt-slide active" id="slide-0" data-slide-index="0" data-title="第一次和 AI 打字" data-chapter="開始">
+  <!-- 主內容區 -->
+  <main class="ppt-viewport" id="pptViewport">
+    <!-- 第 1 頁：AI 認知全貌地圖 -->
+    <div class="ppt-slide active" id="slide-0" data-slide-index="0" data-title="AI 認知全貌地圖" data-chapter="開始">
       <div class="ppt-slide-header-bar">
 <div class="tag-left"><span>開始</span></div>
 <div class="tag-right"><span>第 1 頁</span><span>1 分鐘</span></div>
 </div>
 
-  <!-- 封面：深色桌面上放一張講義卡 -->
 <header class="hero">
 <div class="hero-card">
 <div class="hero-copy">
-<h1>從聊天打字，到 AI 團隊分工</h1>
-<p class="hero-lead">給初學者與長輩的 AI 入門講義：19 張講義卡、20 題自評，全程免登入，用虛構的社區公告練習，配上 AI 學習懶人包插畫卡。</p>
+<h1>從零看懂 AI：認知全貌地圖</h1>
+<p class="hero-lead">改編自 Gary Chen 影片《如果現在開始學 AI，我會先搞懂這幾件事》：19 張講義卡、20 題自評、8 項精選免費資源，帶你一次建立底層認知框架。</p>
 <div class="hero-cta">
-<button class="map-primary-btn" onclick="goToSlide(1)">從第一課開始</button>
-<button class="map-secondary-btn" onclick="goToSlide(18)">先做 20 題測驗</button>
+<button class="map-primary-btn" onclick="goToSlide(1)">從第一章開始</button>
+<button class="map-secondary-btn" onclick="goToSlide(18)">先做 20 題自評</button>
 </div>
 </div>
 <div class="hero-plates">
 <img class="plate-1" src="assets/cards/llm.webp" alt="「大型語言模型 LLM」AI 學習懶人包插畫卡" width="720" height="720" loading="eager" fetchpriority="high" decoding="async">
-<img class="plate-2" src="assets/cards/agentic_ai.webp" alt="「代理式 AI」AI 學習懶人包插畫卡" width="720" height="720" loading="lazy" decoding="async">
+<img class="plate-2" src="assets/cards/agentic_ai.webp" alt="「AI 代理 Agent」AI 學習懶人包插畫卡" width="720" height="720" loading="lazy" decoding="async">
 <img class="plate-3" src="assets/cards/multi_agent_system.webp" alt="「多代理系統」AI 學習懶人包插畫卡" width="720" height="720" loading="lazy" decoding="async">
 </div>
 </div>
 </header>
       <section class="section-card" id="page-1">
-      <div class="section-header"><h2>第一次和 AI 打字</h2></div>
-      <div class="adhd-banner"><div class="adhd-banner-content"><div class="adhd-banner-title">這一頁帶走</div><div class="adhd-banner-text">你打一個問題，電腦就能回一段話。</div></div></div><p>這是一次最簡單的聊天。先看我問了什麼，再看電腦怎麼回。</p>
-      <div class="interactive-box">
-        <div class="interactive-header"><div class="interactive-title">看一次，就懂了</div></div>
-        <div class="chat-line"><strong>我問：</strong>明天休館怎麼寫比較客氣？</div>
-        <div class="chat-line"><strong>電腦回：</strong>提醒您，明天休館一天。</div>
-        <p class="practice-note">這是固定示範畫面，不會真的送出。準備好了，就按上面的「從第一課開始」；想先看看自己會多少，按「先做 20 題測驗」。</p>
-      </div>
+      <div class="section-header"><h2>為什麼要先看全貌地圖？</h2></div>
+      <div class="adhd-banner"><div class="adhd-banner-content"><div class="adhd-banner-title">這一頁帶走</div><div class="adhd-banner-text">AI 每天都有新名詞，但你不需要從零重學，只要把每個新詞放回它所屬的位置。</div></div></div>
+      <p>面對同一波技術浪潮，有人連第一步都不知道怎麼開始，有人已經把 AI 融入日常工作大幅拉開差距。這份講義把整張 AI 地圖攤開，從模型底層一路串到真實工作與個人學習路線。</p>
+      <p class="practice-note">內容參考來源：<a href="https://www.youtube.com/watch?v=wuWShb3cBG0" target="_blank" rel="noopener">Gary Chen〈如果現在開始學 AI，我會先搞懂這幾件事〉</a>。頁面上所有練習皆為本機互動示範，不會送出任何個人資料。</p>
       <div class="term-box">
         <div class="term-header"><div class="term-name-group"><span class="term-name-zh">人工智慧</span><span class="term-name-en">AI</span></div></div>
         
         <div class="term-content-grid">
-          <div class="term-row"><strong>定義</strong>讓電腦能辨認事物、回答問題或幫忙判斷的技術。</div>
-          <div class="term-row"><strong>比喻</strong>像一個看過許多照片、能幫忙挑出貓照片的幫手。</div>
-          <div class="term-row"><strong>跟你有什麼關係</strong>可以從打一則訊息開始，請它改寫一句話。</div>
+          <div class="term-row"><strong>定義</strong>讓電腦能辨認事物、預測結果、回答問題或協助判斷的技術總稱。</div>
+          <div class="term-row"><strong>比喻</strong>像一張龐大的工具箱地圖，裡面裝著推薦系統、辨識技術與生成式模型。</div>
+          <div class="term-row"><strong>跟你有什麼關係</strong>先看懂全貌坐標，新工具出現時就知道它補了哪一塊拼圖、自己需不需要。</div>
         </div>
       </div>
       </section>
 <section class="section-card" id="unit-map">
 <div class="section-header">
-<h2>四個單元</h2>
-<p class="section-desc">想從頭學，按上面的「從第一課開始」；想直接挑單元，從下面進入。第 19 頁是 20 題自評，隨時可以先做。</p>
+<h2>六大章節入口</h2>
+<p class="section-desc">照順序從第 2 頁一路讀完，或直接點下面六大章節跳轉。第 19 頁是 20 題自評，隨時都能測。</p>
 </div>
 <div class="unit-list">
 <div class="unit-row map-nav-card" onclick="goToSlide(1)">
-<img class="unit-thumb" src="assets/cards/prompt_engineering.webp" alt="「提示工程」AI 學習懶人包插畫卡" width="720" height="720" loading="lazy" decoding="async">
-<div class="unit-text"><div class="unit-name">單元一：提問與核對</div><div class="unit-desc">第 2 至 5 頁：選資料、打出要求、抓出日期錯誤、補一句修改。</div></div>
-<a class="unit-link" href="javascript:void(0)">進入單元</a>
+<img class="unit-thumb" src="assets/cards/machine_learning.webp" alt="「機器學習」AI 學習懶人包插畫卡" width="720" height="720" loading="lazy" decoding="async">
+<div class="unit-text"><div class="unit-name">章節一：AI 簡史（第 2 頁）</div><div class="unit-desc">從 1950 年代跳棋程式、日常推薦系統，到 ChatGPT 降下門檻。</div></div>
+<a class="unit-link" href="javascript:void(0)">進入章節</a>
 </div>
-<div class="unit-row map-nav-card" onclick="goToSlide(5)">
-<img class="unit-thumb" src="assets/cards/llm.webp" alt="「大型語言模型 LLM」AI 學習懶人包插畫卡" width="720" height="720" loading="lazy" decoding="async">
-<div class="unit-text"><div class="unit-name">單元二：電腦怎麼接話</div><div class="unit-desc">第 6 至 8 頁：看懂文字接龍、試試接詞機會、讀圖上的字。</div></div>
-<a class="unit-link" href="javascript:void(0)">進入單元</a>
+<div class="unit-row map-nav-card" onclick="goToSlide(2)">
+<img class="unit-thumb" src="assets/cards/llm.webp" alt="「大型語言模型」AI 學習懶人包插畫卡" width="720" height="720" loading="lazy" decoding="async">
+<div class="unit-text"><div class="unit-name">章節二：模型怎麼運作（第 3–6 頁）</div><div class="unit-desc">俄羅斯娃娃、兩階段訓練、Token、Context 辦公桌、機率沙盒與幻覺。</div></div>
+<a class="unit-link" href="javascript:void(0)">進入章節</a>
 </div>
-<div class="unit-row map-nav-card" onclick="goToSlide(8)">
-<img class="unit-thumb" src="assets/cards/human_in_the_loop.webp" alt="「人工確認」AI 學習懶人包插畫卡" width="720" height="720" loading="lazy" decoding="async">
-<div class="unit-text"><div class="unit-name">單元三：資料與確認</div><div class="unit-desc">第 9 至 11 頁：只給需要的權限、加行事曆前先核對、遇到催繳先停一下。</div></div>
-<a class="unit-link" href="javascript:void(0)">進入單元</a>
+<div class="unit-row map-nav-card" onclick="goToSlide(6)">
+<img class="unit-thumb" src="assets/cards/prompt_engineering.webp" alt="「提示詞」AI 學習懶人包插畫卡" width="720" height="720" loading="lazy" decoding="async">
+<div class="unit-text"><div class="unit-name">章節三：從 Prompt 到 Agent（第 7–11 頁）</div><div class="unit-desc">以每週客戶週報貫穿：Prompt、RAG、Harness、Workflow vs Agent、Skills 與硬性權限。</div></div>
+<a class="unit-link" href="javascript:void(0)">進入章節</a>
 </div>
 <div class="unit-row map-nav-card" onclick="goToSlide(11)">
-<img class="unit-thumb" src="assets/cards/multi_agent_system.webp" alt="「多代理系統」AI 學習懶人包插畫卡" width="720" height="720" loading="lazy" decoding="async">
-<div class="unit-text"><div class="unit-name">單元四：它還能做什麼</div><div class="unit-desc">第 12 至 18 頁：請工具代算、AI 代理、MCP、多個 AI 分工、個人 AI 助理，再換題驗收。</div></div>
-<a class="unit-link" href="javascript:void(0)">進入單元</a>
+<img class="unit-thumb" src="assets/cards/computer_use.webp" alt="「應用產品層」AI 學習懶人包插畫卡" width="720" height="720" loading="lazy" decoding="async">
+<div class="unit-text"><div class="unit-name">章節四：AI 產業三層（第 12–14 頁）</div><div class="unit-desc">應用產品層、基礎模型層與 API／隱私紅線、硬體算力與能源基礎設施。</div></div>
+<a class="unit-link" href="javascript:void(0)">進入章節</a>
+</div>
+<div class="unit-row map-nav-card" onclick="goToSlide(14)">
+<img class="unit-thumb" src="assets/cards/evals.webp" alt="「回歸測試與評測」AI 學習懶人包插畫卡" width="720" height="720" loading="lazy" decoding="async">
+<div class="unit-text"><div class="unit-name">章節五：用在真實工作（第 15–16 頁）</div><div class="unit-desc">先看決策目標、極簡初稿逼出專業經驗、適材適用與回歸測試。</div></div>
+<a class="unit-link" href="javascript:void(0)">進入章節</a>
+</div>
+<div class="unit-row map-nav-card" onclick="goToSlide(16)">
+<img class="unit-thumb" src="assets/cards/agentic_ai.webp" alt="「學習路線」AI 學習懶人包插畫卡" width="720" height="720" loading="lazy" decoding="async">
+<div class="unit-text"><div class="unit-name">章節六：你的學習路線（第 17–18 頁）</div><div class="unit-desc">四大共同基本功、五條目標支線，以及八個免費精選學習資源。</div></div>
+<a class="unit-link" href="javascript:void(0)">進入章節</a>
 </div>
 </div>
 </section>
-
     </div>
-    <!-- 第 2 頁：哪些資料可以給 -->
-    <div class="ppt-slide " id="slide-1" data-slide-index="1" data-title="哪些資料可以給" data-chapter="單元一 · 提問與核對">
+    <!-- 第 2 頁：AI 不只是聊天框 -->
+    <div class="ppt-slide " id="slide-1" data-slide-index="1" data-title="AI 不只是聊天框" data-chapter="章節一 · AI 簡史">
       <div class="ppt-slide-header-bar">
-<div class="tag-left"><span>單元一 · 提問與核對</span></div>
+<div class="tag-left"><span>章節一 · AI 簡史</span></div>
 <div class="tag-right"><span>第 2 頁</span><span>2 分鐘</span></div>
 </div>
       <section class="section-card" id="page-2">
-      <div class="section-header"><h2>哪些資料可以給</h2></div>
-      <div class="adhd-banner"><div class="adhd-banner-content"><div class="adhd-banner-title">這一頁帶走</div><div class="adhd-banner-text">改寫通知，只需要活動內容。</div></div></div>
-      <p>請 AI 把公告改成群組通知前，先想一想：這兩份資料，哪一份可以貼給它？（下面都是虛構資料）</p>
+      <div class="section-header"><h2>AI 不只是聊天框</h2></div>
+      <div class="adhd-banner"><div class="adhd-banner-content"><div class="adhd-banner-title">這一頁帶走</div><div class="adhd-banner-text">生成式 AI 不是 AI 的全部，它只是技術地圖上最新、門檻最低的一塊拼圖。</div></div></div>
+      <p>早在 1950 年代，IBM 研究員 Arthur Samuel 就寫出能自己對下幾千盤、從經驗變強的西洋跳棋程式，並將這種做法稱為「機器學習」。後來 AI 悄悄融入日常：YouTube 露營影片推薦、Gmail 垃圾信過濾，背後全是 AI。</p>
+      <p>2016 年 AlphaGo 打敗圍棋冠軍時，大家覺得 AI 還很遙遠；直到 2022 年 11 月底 ChatGPT 上線，兩個月衝破一億用戶（TikTok 花了九個月、Instagram 兩年半）。它用一個連長輩都會用的對話框，一口氣把門檻降到最低。</p>
       <div class="interactive-box">
-        <div class="interactive-header"><div class="interactive-title">選一份資料</div></div><div class="pair-grid"><div class="pair-col"><strong class="pair-title">A　公開公告</strong><p>青禾里辦公室，6 月 10 日公告。讀書會訂於 6 月 18 日下午 2 點，在活動中心一樓舉行，免費入場。</p></div><div class="pair-col"><strong class="pair-title">B　報名表（含私人資料）</strong><p>報名人：王小明，電話 0900-000-001，住址青禾里 3 鄰。<br>報名人：李小華，電話 0900-000-002，住址青禾里 5 鄰。</p></div></div>
+        <div class="interactive-header"><div class="interactive-title">小測驗：哪一個說法比較準確？</div></div>
         <div class="choice-set" id="c2">
-          <p class="choice-prompt">要請 AI 改寫成群組通知，你會貼哪一份？</p>
-          <div class="choice-group"><button class="choice-btn" data-fb="c2-fb0" onclick="pickChoice(this)">A　公開公告</button><button class="choice-btn" data-fb="c2-fb1" onclick="pickChoice(this)">B　報名表</button><button class="choice-btn" data-fb="c2-fb2" onclick="pickChoice(this)">兩份都貼，讓它自己挑</button></div>
-          <div class="choice-fb js-hide" id="c2-fb0"><strong>選「A　公開公告」：</strong>合適。改寫通知只需要活動內容，公告裡沒有任何人的姓名和電話。</div><div class="choice-fb js-hide" id="c2-fb1"><strong>選「B　報名表」：</strong>不合適。報名表有姓名、電話和住址，這些資料單獨看或合起來看，都能認出是誰。</div><div class="choice-fb js-hide" id="c2-fb2"><strong>選「兩份都貼，讓它自己挑」：</strong>不建議。貼出去的資料很難收回，只給這件事需要的就好。</div>
+          <p class="choice-prompt">ChatGPT 爆紅後，以前那些推薦、分類和垃圾信過濾技術怎麼了？</p>
+          <div class="choice-group">
+            <button class="choice-btn" data-fb="c2-fb0" onclick="pickChoice(this)">全部被 ChatGPT 淘汰了</button>
+            <button class="choice-btn" data-fb="c2-fb1" onclick="pickChoice(this)">依然在各種系統後台默默運作</button>
+            <button class="choice-btn" data-fb="c2-fb2" onclick="pickChoice(this)">那些本來就不算 AI</button>
+          </div>
+          <div class="choice-fb js-hide" id="c2-fb0"><strong>選「全部被淘汰」：</strong>不正確。推薦、分類與辨識技術效率高又穩定，現在仍廣泛運作在影音平台、信箱與金融系統後台。</div>
+          <div class="choice-fb js-hide" id="c2-fb1"><strong>選「依然在後台運作」：</strong>正確。生成式 AI 只是 AI 大地圖上最新的一塊拼圖，並非取代所有傳統機器學習。</div>
+          <div class="choice-fb js-hide" id="c2-fb2"><strong>選「本來就不算 AI」：</strong>不正確。YouTube 推薦與 Gmail 垃圾信過濾都是標準的機器學習應用，早就屬於 AI 領域。</div>
         </div>
       </div>
-      <div class="term-box">
-        <div class="term-header"><div class="term-name-group"><span class="term-name-zh">個人資料</span><span class="term-name-en">Personal data</span></div></div>
-        
+      <div class="term-box has-plate">
+        <div class="term-header"><div class="term-name-group"><span class="term-name-zh">機器學習</span><span class="term-name-en">Machine Learning</span></div></div>
+        <a class="term-plate" href="assets/cards/machine_learning.webp" target="_blank" rel="noopener"><img src="assets/cards/machine_learning.webp" alt="「機器學習」AI 學習懶人包插畫卡" width="720" height="720" loading="lazy" decoding="async"></a>
         <div class="term-content-grid">
-          <div class="term-row"><strong>定義</strong>單獨看或合起來看，能認出某個人的資料。</div>
-          <div class="term-row"><strong>比喻</strong>包裹上的姓名加門牌，能看出是寄給誰。</div>
-          <div class="term-row"><strong>跟你有什麼關係</strong>只貼公告，報名人的姓名和電話留在自己手上。</div>
+          <div class="term-row"><strong>定義</strong>讓電腦透過大量資料與經驗反覆修正參數、改善表現的方法。</div>
+          <div class="term-row"><strong>比喻</strong>像西洋跳棋程式自己跟自己下幾千盤，越下越準。</div>
+          <div class="term-row"><strong>跟你有什麼關係</strong>分辨「傳統判別與推薦 AI」和「能產出新內容的生成式 AI」，不被名詞混在一起。</div>
         </div>
       </div>
       </section>
     </div>
-    <!-- 第 3 頁：打出第一個要求 -->
-    <div class="ppt-slide " id="slide-2" data-slide-index="2" data-title="打出第一個要求" data-chapter="單元一 · 提問與核對">
+    <!-- 第 3 頁：俄羅斯娃娃與參數 -->
+    <div class="ppt-slide " id="slide-2" data-slide-index="2" data-title="俄羅斯娃娃與參數" data-chapter="章節二 · 模型怎麼運作">
       <div class="ppt-slide-header-bar">
-<div class="tag-left"><span>單元一 · 提問與核對</span></div>
+<div class="tag-left"><span>章節二 · 模型怎麼運作</span></div>
 <div class="tag-right"><span>第 3 頁</span><span>3 分鐘</span></div>
 </div>
       <section class="section-card" id="page-3">
-      <div class="section-header"><h2>打出第一個要求</h2></div>
-      <div class="adhd-banner"><div class="adhd-banner-content"><div class="adhd-banner-title">這一頁帶走</div><div class="adhd-banner-text">交代寫給誰、要做什麼，就能準備一份可修改的草稿。</div></div></div>
-      <p>下面格子裡已附上原公告。請打出你的要求（寫給誰、要幾句），或按「用範例」，再按「看示範草稿」。</p>
+      <div class="section-header"><h2>俄羅斯娃娃與參數</h2></div>
+      <div class="adhd-banner"><div class="adhd-banner-content"><div class="adhd-banner-title">這一頁帶走</div><div class="adhd-banner-text">機器學習是練功方法、模型是練出的成果；LLM 要經過兩階段訓練才聽得懂工作指令。</div></div></div>
+      <p>想搞懂常見術語的關係，可以想像一層套一層的俄羅斯娃娃：最外層是 <strong>AI</strong>，裡面是<strong>機器學習</strong>，再裡面是把神經網路疊很多層的<strong>深度學習</strong>，而近年爆紅的<strong>生成式 AI</strong> 幾乎都從最裡面這一層長出來。</p>
+      <p>模型裡有數十億到上兆個「參數」數字，靠「餵資料 → 讓它猜 → 對答案 → 調參數」反覆練出來。大型語言模型（LLM）必須走完兩階段：</p>
+      <div class="pair-grid">
+        <div class="pair-col"><strong class="pair-title">階段一：Pre-Training（預訓練）</strong><p>讀遍海量文字反覆做「文字接龍」，建立語言與通識基礎。它保存的是規律與關聯，<strong>不是</strong>每筆資料都有精確出處的資料庫。</p></div>
+        <div class="pair-col"><strong class="pair-title">階段二：Post-Training（後訓練）</strong><p>透過人類專家示範、評分（如 Fine-tuning、RLHF）或數學與程式題獎勵機制，把只會接話的大腦調教成懂規矩的工作助理；更進一步強化解題思考，就成了「推理模型」。</p></div>
+      </div>
       <div class="interactive-box">
-        <div class="interactive-header"><div class="interactive-title">練習：打出第一個要求</div></div>
-        <div class="practice-box" id="p3" data-example="幫我寫給鄰居，兩句就好">
-          <div class="src-card"><strong class="pair-title">原公告</strong><p>青禾里辦公室，6 月 10 日公告。讀書會訂於 6 月 18 日下午 2 點，在活動中心一樓舉行，免費入場。</p></div>
-          <label class="field-label" for="p3-input">你的要求</label>
-          <textarea id="p3-input" rows="3" placeholder="在這裡打字，例如：幫我寫給鄰居，兩句就好"></textarea>
-          <div class="practice-actions">
-            <button class="btn-action" onclick="fillPracticeExample(this)">用範例</button>
-            <button class="btn-action btn-go" onclick="revealPractice(this)">看示範草稿</button>
+        <div class="interactive-header"><div class="interactive-title">觀念判斷：只做過預訓練會怎樣？</div></div>
+        <div class="choice-set" id="c3">
+          <p class="choice-prompt">你對一個「只做過基礎預訓練（Pre-Training）」的模型輸入「幫我整理這篇文章」，它最可能做什麼？</p>
+          <div class="choice-group">
+            <button class="choice-btn" data-fb="c3-fb0" onclick="pickChoice(this)">自動列出三點精簡摘要</button>
+            <button class="choice-btn" data-fb="c3-fb1" onclick="pickChoice(this)">順著這句話往下續寫，甚至編造另一段文章</button>
+            <button class="choice-btn" data-fb="c3-fb2" onclick="pickChoice(this)">主動反問你要幾字以內</button>
           </div>
-          <p class="practice-note">這是固定示範，不會送出。你打的字只留在這個畫面，不會傳到任何地方。</p>
-          <div class="practice-out js-hide">
-            <div class="pair-grid">
-              <div class="pair-col"><strong class="pair-title">你的要求</strong><p class="practice-echo"></p></div>
-              <div class="pair-col"><strong class="pair-title">示範草稿（固定示範，不是即時回覆）</strong><p>提醒鄰居：青禾里讀書會訂於 6 月 <span class="diff">16</span> 日下午 2 點，在活動中心一樓舉行，免費入場，歡迎參加。</p></div>
-            </div><p class="practice-note">草稿寫得很順，但請先記住它寫的日期，下一頁我們來核對。</p>
-          </div>
+          <div class="choice-fb js-hide" id="c3-fb0"><strong>選「列出三點摘要」：</strong>那是經過 Post-Training 調教後才會懂的「工作指令」反應。</div>
+          <div class="choice-fb js-hide" id="c3-fb1"><strong>選「順著往下續寫」：</strong>正確！只做過預訓練的模型只懂文字接龍，必須靠後訓練教育它這是人類的工作要求。</div>
+          <div class="choice-fb js-hide" id="c3-fb2"><strong>選「主動反問」：</strong>這需要後訓練或系統指示引導，純預訓練模型不會知道自己在當助理。</div>
         </div>
       </div>
       <div class="term-box has-plate">
-        <div class="term-header"><div class="term-name-group"><span class="term-name-zh">提示詞</span><span class="term-name-en">Prompt</span></div></div>
-        <a class="term-plate" href="assets/cards/prompt_engineering.webp" target="_blank" rel="noopener"><img src="assets/cards/prompt_engineering.webp" alt="「提示詞」AI 學習懶人包插畫卡" width="720" height="720" loading="lazy" decoding="async"></a>
+        <div class="term-header"><div class="term-name-group"><span class="term-name-zh">大型語言模型</span><span class="term-name-en">LLM</span></div></div>
+        <a class="term-plate" href="assets/cards/llm.webp" target="_blank" rel="noopener"><img src="assets/cards/llm.webp" alt="「大型語言模型」AI 學習懶人包插畫卡" width="720" height="720" loading="lazy" decoding="async"></a>
         <div class="term-content-grid">
-          <div class="term-row"><strong>定義</strong>你交給 AI 的問題或要求。</div>
-          <div class="term-row"><strong>比喻</strong>訂便當時寫下「兩份素的，十二點取」。</div>
-          <div class="term-row"><strong>跟你有什麼關係</strong>打入「寫給鄰居，兩句就好」，就交代了讀者和長度。</div>
+          <div class="term-row"><strong>定義</strong>透過海量文字訓練、核心任務是依前文預測下一個詞的模型。</div>
+          <div class="term-row"><strong>比喻</strong>像讀過無數書籍的文字大腦，經後訓練後學會按規矩幫忙辦事。</div>
+          <div class="term-row"><strong>跟你有什麼關係</strong>明白它是「歸納規律」而非「精準資料庫」，才不會盲信它背出來的出處。</div>
         </div>
       </div>
-      <div class="term-box">
-        <div class="term-header"><div class="term-name-group"><span class="term-name-zh">草稿</span><span class="term-name-en">Draft</span></div></div>
-        
+      <div class="term-box has-plate">
+        <div class="term-header"><div class="term-name-group"><span class="term-name-zh">參數與演算法</span><span class="term-name-en">Parameters & Algorithm</span></div></div>
+        <a class="term-plate" href="assets/cards/algorithm.webp" target="_blank" rel="noopener"><img src="assets/cards/algorithm.webp" alt="「參數與演算法」AI 學習懶人包插畫卡" width="720" height="720" loading="lazy" decoding="async"></a>
         <div class="term-content-grid">
-          <div class="term-row"><strong>定義</strong>先寫出來，還可以修改的一版。</div>
-          <div class="term-row"><strong>比喻</strong>像手機裡打好、還沒傳出的訊息。</div>
-          <div class="term-row"><strong>跟你有什麼關係</strong>改對活動日期，再考慮要不要傳。</div>
+          <div class="term-row"><strong>定義</strong>演算法是訓練與計算的規則，參數則是模型在訓練中被反覆微調的數十億個數字。</div>
+          <div class="term-row"><strong>比喻</strong>像食譜步驟（演算法）與反覆試菜後記下的精準火候與克數（參數）。</div>
+          <div class="term-row"><strong>跟你有什麼關係</strong>知道模型不是靠人寫死規則，而是靠資料調出參數，就能理解資料品質多關鍵。</div>
         </div>
       </div>
       <details class="more"><summary>想多知道一點</summary><div class="more-body">
         <div class="term-box has-plate">
-          <div class="term-header"><div class="term-name-group"><span class="term-name-zh">提示詞工程</span><span class="term-name-en">Prompt Engineering</span></div></div>
-          <a class="term-plate" href="assets/cards/prompt_engineering.webp" target="_blank" rel="noopener"><img src="assets/cards/prompt_engineering.webp" alt="「提示詞工程」AI 學習懶人包插畫卡" width="720" height="720" loading="lazy" decoding="async"></a>
-          <div class="term-content-grid"><div class="term-row">反覆試問、比較結果、再調整要求的做法，目的是把話交代得更清楚。</div></div>
-        </div>
-        <div class="term-box has-plate">
-          <div class="term-header"><div class="term-name-group"><span class="term-name-zh">系統提示詞</span><span class="term-name-en">System Prompt</span></div></div>
-          <a class="term-plate" href="assets/cards/system_prompt.webp" target="_blank" rel="noopener"><img src="assets/cards/system_prompt.webp" alt="「系統提示詞」AI 學習懶人包插畫卡" width="720" height="720" loading="lazy" decoding="async"></a>
-          <div class="term-content-grid"><div class="term-row">有些服務會先替 AI 設好一段規則，例如「請用客氣的口氣回答」，你的提問是接在這段規則後面。</div></div>
+          <div class="term-header"><div class="term-name-group"><span class="term-name-zh">推理模型與多層表示</span><span class="term-name-en">Reasoning & Representation</span></div></div>
+          <a class="term-plate" href="assets/cards/embedding.webp" target="_blank" rel="noopener"><img src="assets/cards/embedding.webp" alt="「推理模型與多層表示」AI 學習懶人包插畫卡" width="720" height="720" loading="lazy" decoding="async"></a>
+          <div class="term-content-grid"><div class="term-row">推理模型在回答前會多花十幾秒與算力打草稿、自我檢查，能解更複雜難題，但思考時間拉長仍不保證百分之百正確。</div></div>
         </div>
       </div></details>
       </section>
     </div>
-    <!-- 第 4 頁：日期寫對了嗎 -->
-    <div class="ppt-slide " id="slide-3" data-slide-index="3" data-title="日期寫對了嗎" data-chapter="單元一 · 提問與核對">
+    <!-- 第 4 頁：詞元、上下文與記憶 -->
+    <div class="ppt-slide " id="slide-3" data-slide-index="3" data-title="詞元、上下文與記憶" data-chapter="章節二 · 模型怎麼運作">
       <div class="ppt-slide-header-bar">
-<div class="tag-left"><span>單元一 · 提問與核對</span></div>
+<div class="tag-left"><span>章節二 · 模型怎麼運作</span></div>
 <div class="tag-right"><span>第 4 頁</span><span>3 分鐘</span></div>
 </div>
       <section class="section-card" id="page-4">
-      <div class="section-header"><h2>日期寫對了嗎</h2></div>
-      <div class="adhd-banner"><div class="adhd-banner-content"><div class="adhd-banner-title">這一頁帶走</div><div class="adhd-banner-text">再像真的通知，也要回原公告核對。</div></div></div>
-      <p>左邊是原公告，右邊是上一頁的示範草稿。請對一對，選出日期哪個才對。</p>
+      <div class="section-header"><h2>詞元、上下文與記憶</h2></div>
+      <div class="adhd-banner"><div class="adhd-banner-content"><div class="adhd-banner-title">這一頁帶走</div><div class="adhd-banner-text">模型是專家過去二十年讀的書，Context 是你這次開會擺在他桌上的即時資料。</div></div></div>
+      <p>當你按下 Enter 的那一瞬間，模型會先把文字切成最小計算單位 <strong>Token（詞元）</strong>——一個 Token 不等於一個中文字，也不等於一個英文單字，視切分規則而定。接著它看著眼前的全部資訊，逐一預測下一個詞，再接回句子繼續算。</p>
+      <p>模型眼前當下能參考的所有資訊叫 <strong>Context（上下文）</strong>，包含你的提問、前幾輪對話、系統背景設定與上傳的文件；這張辦公桌的容量上限叫 <strong>Context Window（上下文視窗）</strong>。</p>
       <div class="interactive-box">
-        <div class="interactive-header"><div class="interactive-title">練習：抓出日期</div></div><div class="pair-grid"><div class="pair-col"><strong class="pair-title">原公告</strong><p>青禾里辦公室，6 月 10 日公告。讀書會訂於 6 月 18 日下午 2 點，在活動中心一樓舉行，免費入場。</p></div><div class="pair-col"><strong class="pair-title">示範草稿</strong><p>提醒鄰居：青禾里讀書會訂於 6 月 <span class="diff">16</span> 日下午 2 點，在活動中心一樓舉行，免費入場，歡迎參加。</p></div></div>
-        <div class="choice-set" id="c4">
-          <p class="choice-prompt">草稿裡的日期，哪個才對？</p>
-          <div class="choice-group"><button class="choice-btn" data-fb="c4-fb0" onclick="pickChoice(this)">6 月 16 日</button><button class="choice-btn" data-fb="c4-fb1" onclick="pickChoice(this)">6 月 18 日</button></div>
-          <div class="choice-fb js-hide" id="c4-fb0"><strong>選「6 月 16 日」：</strong>不對。這是草稿寫的，原公告沒有這個日期。</div><div class="choice-fb js-hide" id="c4-fb1"><strong>選「6 月 18 日」：</strong>對。原公告寫的是 6 月 18 日，草稿要改成 18 日。</div>
+        <div class="interactive-header"><div class="interactive-title">情境練習：辦公桌上的三份報價單</div></div>
+        <div class="pair-grid">
+          <div class="pair-col"><strong class="pair-title">常見誤區</strong><p>同一個案子有三份金額不同的報價單，你沒標日期、也沒註明哪兩份作廢，全部倒給 AI，期待它自己猜中。</p></div>
+          <div class="pair-col"><strong class="pair-title">實際後果</strong><p>多放的兩份舊報價單沒有幫忙，反而成了嚴重干擾判斷的雜訊，讓模型瞎猜出錯誤金額。</p></div>
         </div>
-        <button class="reveal-answer-btn" onclick="toggleAnswerReveal('reveal-p4', this)">看正解和出處</button>
-        <div class="reveal-answer-panel" id="reveal-p4">
-          <ol class="mode-step-list">
-            <li><strong>草稿：</strong>寫「6 月 16 日」。</li>
-            <li><strong>原公告：</strong>寫「6 月 18 日下午 2 點」。出處是 6 月 10 日公告裡「讀書會訂於 6 月 18 日下午 2 點」這一句。</li>
-          </ol>
-          <p>只問 AI「你確定嗎？」不算查證，要回到原先發公告的地方對。</p>
+        <button class="btn-action btn-go" onclick="openPanel('ctx-p4', this)">看整理做法與解析</button>
+        <div class="choice-fb js-hide" id="ctx-p4"><strong>關鍵真相：</strong>只把最新、有效的那一份放上桌，並標註日期與用途。另外，為什麼開新視窗 AI 就忘了你剛才的糾正？因為糾正只留在剛才那場會議的桌面上，模型大腦從沒重新訓練過；產品的「記憶功能」，其實是外圍系統（Harness）偷偷把筆記存下來，下次開新對話時再悄悄擺回桌上。</div>
+      </div>
+      <div class="term-box has-plate">
+        <div class="term-header"><div class="term-name-group"><span class="term-name-zh">上下文與視窗</span><span class="term-name-en">Context & Context Window</span></div></div>
+        <a class="term-plate" href="assets/cards/context_window.webp" target="_blank" rel="noopener"><img src="assets/cards/context_window.webp" alt="「上下文與視窗」AI 學習懶人包插畫卡" width="720" height="720" loading="lazy" decoding="async"></a>
+        <div class="term-content-grid">
+          <div class="term-row"><strong>定義</strong>模型當下回答問題時能同時看見的全部資訊，以及這張桌面的容量上限。</div>
+          <div class="term-row"><strong>比喻</strong>像開會時擺在頂尖專家桌上的即時資料夾，桌子再大也不該堆滿過期舊帳。</div>
+          <div class="term-row"><strong>跟你有什麼關係</strong>別以為上傳過一次它就永遠記得；每次任務都要確認桌上放的是對的、乾淨的資料。</div>
         </div>
       </div>
       <div class="term-box has-plate">
-        <div class="term-header"><div class="term-name-group"><span class="term-name-zh">幻覺</span><span class="term-name-en">Hallucination</span></div></div>
-        <a class="term-plate" href="assets/cards/hallucination.webp" target="_blank" rel="noopener"><img src="assets/cards/hallucination.webp" alt="「幻覺」AI 學習懶人包插畫卡" width="720" height="720" loading="lazy" decoding="async"></a>
+        <div class="term-header"><div class="term-name-group"><span class="term-name-zh">記憶</span><span class="term-name-en">Memory</span></div></div>
+        <a class="term-plate" href="assets/cards/memory.webp" target="_blank" rel="noopener"><img src="assets/cards/memory.webp" alt="「記憶」AI 學習懶人包插畫卡" width="720" height="720" loading="lazy" decoding="async"></a>
         <div class="term-content-grid">
-          <div class="term-row"><strong>定義</strong>AI 把編出來或缺乏根據的內容說得像真的。</div>
-          <div class="term-row"><strong>比喻</strong>邀請卡沒寫門牌，轉述的人卻報出一個號碼。</div>
-          <div class="term-row"><strong>跟你有什麼關係</strong>草稿多出時間或地址時，先找原公告。</div>
+          <div class="term-row"><strong>定義</strong>外圍系統將你常講的偏好或重點存成筆記，下次開新對話時自動放回 Context 的機制。</div>
+          <div class="term-row"><strong>比喻</strong>像秘書把你的習慣記在小本子，每次開會前先放到專家桌上。</div>
+          <div class="term-row"><strong>跟你有什麼關係</strong>記憶是產品外圍系統的功勞，不是模型大腦變聰明了；記錯時記得去管理或刪掉舊筆記。</div>
         </div>
       </div>
-      <div class="term-box">
-        <div class="term-header"><div class="term-name-group"><span class="term-name-zh">查證</span><span class="term-name-en">Fact-check</span></div></div>
-        
-        <div class="term-content-grid">
-          <div class="term-row"><strong>定義</strong>找原先發消息的人或文件，核對事情是真是假。</div>
-          <div class="term-row"><strong>比喻</strong>聽說聚會改期，就去問主辦人。</div>
-          <div class="term-row"><strong>跟你有什麼關係</strong>回到主辦方最近的公告，把日期逐字對一下。</div>
-        </div>
-      </div>
-      <details class="more"><summary>想多知道一點</summary><div class="more-body">
-        <div class="term-box has-plate">
-          <div class="term-header"><div class="term-name-group"><span class="term-name-zh">RAG（檢索增強生成）</span><span class="term-name-en">Retrieval-Augmented Generation</span></div></div>
-          <a class="term-plate" href="assets/cards/rag.webp" target="_blank" rel="noopener"><img src="assets/cards/rag.webp" alt="「RAG（檢索增強生成）」AI 學習懶人包插畫卡" width="720" height="720" loading="lazy" decoding="async"></a>
-          <div class="term-content-grid"><div class="term-row">先去找相關資料，再根據找到的資料回答；找來的原文，仍要自己核對。</div></div>
-        </div>
-      </div></details>
       </section>
     </div>
-    <!-- 第 5 頁：不合用就補一句 -->
-    <div class="ppt-slide " id="slide-4" data-slide-index="4" data-title="不合用就補一句" data-chapter="單元一 · 提問與核對">
+    <!-- 第 5 頁：文字接龍機率沙盒 -->
+    <div class="ppt-slide " id="slide-4" data-slide-index="4" data-title="文字接龍機率沙盒" data-chapter="章節二 · 模型怎麼運作">
       <div class="ppt-slide-header-bar">
-<div class="tag-left"><span>單元一 · 提問與核對</span></div>
-<div class="tag-right"><span>第 5 頁</span><span>3 分鐘</span></div>
+<div class="tag-left"><span>章節二 · 模型怎麼運作</span></div>
+<div class="tag-right"><span>第 5 頁</span><span>2 分鐘</span></div>
 </div>
       <section class="section-card" id="page-5">
-      <div class="section-header"><h2>不合用就補一句</h2></div>
-      <div class="adhd-banner"><div class="adhd-banner-content"><div class="adhd-banner-title">這一頁帶走</div><div class="adhd-banner-text">告訴它哪裡要改、哪幾個字要保留。</div></div></div>
-      <p>草稿口氣太冷，日期也錯了。不用從頭來，補一句說清楚就好。</p>
+      <div class="section-header"><h2>文字接龍機率沙盒</h2></div>
+      <div class="adhd-banner"><div class="adhd-banner-content"><div class="adhd-banner-title">這一頁帶走</div><div class="adhd-banner-text">前文會直接改變下一個詞的機率；模型是靠機率逐詞組裝出流暢句子。</div></div></div>
+      <p>影片中舉過一個經典例子：單看「出門記得帶」，接鑰匙、手機、雨傘都說得通；但如果前面多了一句「今天下午會下雨」，接「雨傘」的機率就會大幅上升。動手切換低檔與高檔，按「接下一段」親眼看看！</p>
       <div class="interactive-box">
-        <div class="interactive-header"><div class="interactive-title">練習：補一句</div></div>
-        <div class="choice-set" id="c5">
-          <p class="choice-prompt">你會補哪一句？</p>
-          <div class="choice-group"><button class="choice-btn" data-fb="c5-fb0" onclick="pickChoice(this)">請再寫一次</button><button class="choice-btn" data-fb="c5-fb1" onclick="pickChoice(this)">用「鄰居們好」開頭，保留原日期和地點</button><button class="choice-btn" data-fb="c5-fb2" onclick="pickChoice(this)">把公告刪掉，重新想一個活動</button></div>
-          <div class="choice-fb js-hide" id="c5-fb0"><strong>選「請再寫一次」：</strong>太含糊。它不知道哪裡要改，可能又寫錯。</div><div class="choice-fb js-hide" id="c5-fb1"><strong>選「用「鄰居們好」開頭，保留原日期和地點」：</strong>合適。說清楚口氣要怎麼改，也說清楚哪些字不能動。</div><div class="choice-fb js-hide" id="c5-fb2"><strong>選「把公告刪掉，重新想一個活動」：</strong>不合適。公告是依據，刪掉就沒有東西可以核對。</div>
-        </div><div class="pair-grid"><div class="pair-col"><strong class="pair-title">修改前</strong><p>提醒鄰居：青禾里讀書會訂於 6 月 <span class="diff">16</span> 日下午 2 點，在活動中心一樓舉行，免費入場，歡迎參加。</p></div><div class="pair-col"><strong class="pair-title">修改後（示範）</strong><p>鄰居們好，青禾里讀書會訂於 6 月 <span class="diff">18</span> 日下午 2 點，在活動中心<span class="diff">一樓</span>舉行，免費入場，歡迎參加。</p></div></div>
-        <div class="self-check-card">
-          <div class="self-check-title">核對新版（對照原公告）</div>
-          <label class="check-item"><input type="checkbox"> <span>日期是 6 月 18 日</span></label>
-          <label class="check-item"><input type="checkbox"> <span>地點是活動中心一樓</span></label>
-        </div>
-        <p>如果請它縮短後，地點不見了，就把地點那句貼回去，說：「請保留這句，再縮短。」</p>
-      </div>
-      <details class="more"><summary>想多知道一點</summary><div class="more-body">
-        <div class="term-box">
-          <div class="term-header"><div class="term-name-group"><span class="term-name-zh">少樣本提示</span><span class="term-name-en">Few-shot</span></div></div>
-          
-          <div class="term-content-grid"><div class="term-row">在要求裡附上一兩個例子，讓 AI 照著例子的口氣和格式寫。</div></div>
-        </div>
-        <div class="term-box has-plate">
-          <div class="term-header"><div class="term-name-group"><span class="term-name-zh">上下文視窗</span><span class="term-name-en">Context Window</span></div></div>
-          <a class="term-plate" href="assets/cards/context_window.webp" target="_blank" rel="noopener"><img src="assets/cards/context_window.webp" alt="「上下文視窗」AI 學習懶人包插畫卡" width="720" height="720" loading="lazy" decoding="async"></a>
-          <div class="term-content-grid"><div class="term-row">AI 一次能參考的對話內容有上限；聊太長，前面的條件可能被擠掉，所以重要的條件要再貼一次。</div></div>
-        </div>
-      </div></details>
-      </section>
-    </div>
-    <!-- 第 6 頁：回答怎麼接出來 -->
-    <div class="ppt-slide " id="slide-5" data-slide-index="5" data-title="回答怎麼接出來" data-chapter="單元二 · 電腦怎麼接話">
-      <div class="ppt-slide-header-bar">
-<div class="tag-left"><span>單元二 · 電腦怎麼接話</span></div>
-<div class="tag-right"><span>第 6 頁</span><span>3 分鐘</span></div>
-</div>
-      <section class="section-card" id="page-6">
-      <div class="section-header"><h2>回答怎麼接出來</h2></div>
-      <div class="adhd-banner"><div class="adhd-banner-content"><div class="adhd-banner-title">這一頁帶走</div><div class="adhd-banner-text">電腦可以順著前文接寫出新句子。</div></div></div>
-      <p>先看三格，想一想：除了「水餃」，這句話還能怎麼接？再按「看下一格」。</p>
-      <div class="comic-strip">
-        <div class="comic-header">
-          <div class="comic-header-left"><span class="comic-title">四格漫畫：阿凱打字，電腦接話</span></div>
-          <span class="comic-read-order">由左到右，先看前三格</span>
-        </div>
-        <div class="comic-grid">
-          <div class="comic-panel">
-            <div class="comic-panel-header"><span class="comic-step-tag">第一格</span><span class="comic-panel-title">先打開頭</span></div>
-            <div class="comic-bubble"><span class="comic-speaker">阿凱</span>打出「今天晚餐我想吃」。</div>
-            <div class="comic-caption">你只打了半句話。</div>
-          </div>
-          <div class="comic-panel">
-            <div class="comic-panel-header"><span class="comic-step-tag">第二格</span><span class="comic-panel-title">電腦看前文</span></div>
-            <div class="comic-bubble"><span class="comic-speaker">電腦</span>前面寫了「今天晚餐我想吃」，後面接什麼最順？</div>
-            <div class="comic-caption">它只看前面已經寫了什麼。</div>
-          </div>
-          <div class="comic-panel">
-            <div class="comic-panel-header"><span class="comic-step-tag">第三格</span><span class="comic-panel-title">接上一小段</span></div>
-            <div class="comic-bubble"><span class="comic-speaker">電腦</span>接上「水餃」，句子變成「今天晚餐我想吃水餃」。</div>
-            <div class="comic-caption">一種通順的接法。</div>
-          </div>
-          <div class="comic-panel js-hide" id="comic-p6-next">
-            <div class="comic-panel-header"><span class="comic-step-tag">第四格</span><span class="comic-panel-title">換個結尾</span></div>
-            <div class="comic-bubble"><span class="comic-speaker">電腦</span>再問一次，這次接成「熱湯麵」。</div>
-            <div class="comic-caption">兩種都通順，所以同一句再問，說法可能不同。</div>
-          </div>
-        </div>
-        <div class="comic-actions"><button class="btn-action btn-go" onclick="openPanel('comic-p6-next', this)">看下一格</button></div>
-      </div>
-      <div class="term-box has-plate">
-        <div class="term-header"><div class="term-name-group"><span class="term-name-zh">生成式 AI</span><span class="term-name-en">Generative AI</span></div></div>
-        <a class="term-plate" href="assets/cards/llm.webp" target="_blank" rel="noopener"><img src="assets/cards/llm.webp" alt="「生成式 AI」AI 學習懶人包插畫卡" width="720" height="720" loading="lazy" decoding="async"></a>
-        <div class="term-content-grid">
-          <div class="term-row"><strong>定義</strong>能照要求寫新文字、畫圖或做出聲音的 AI。</div>
-          <div class="term-row"><strong>比喻</strong>把幾項活動重點交給朋友，他另寫一張邀請卡。</div>
-          <div class="term-row"><strong>跟你有什麼關係</strong>可以請它把正式公告改成平常聊天的語氣。</div>
-        </div>
-      </div>
-      <div class="term-box">
-        <div class="term-header"><div class="term-name-group"><span class="term-name-zh">文字接龍</span><span class="term-name-en">Next-word prediction</span></div></div>
-        
-        <div class="term-content-grid">
-          <div class="term-row"><strong>定義</strong>電腦看前面寫了什麼，一小段一小段接下去。</div>
-          <div class="term-row"><strong>比喻</strong>「晚餐我想吃」後面可以接「水餃」或「麵」。</div>
-          <div class="term-row"><strong>跟你有什麼關係</strong>同一句再問一次，得到的說法可能不同。</div>
-        </div>
-      </div>
-      <details class="more"><summary>想多知道一點</summary><div class="more-body">
-        <div class="term-box has-plate">
-          <div class="term-header"><div class="term-name-group"><span class="term-name-zh">大型語言模型</span><span class="term-name-en">LLM</span></div></div>
-          <a class="term-plate" href="assets/cards/llm.webp" target="_blank" rel="noopener"><img src="assets/cards/llm.webp" alt="「大型語言模型」AI 學習懶人包插畫卡" width="720" height="720" loading="lazy" decoding="async"></a>
-          <div class="term-content-grid"><div class="term-row">讀過大量文字、專門學會接寫的 AI 程式；許多聊天 AI 背後就是它。</div></div>
-        </div>
-        <div class="term-box has-plate">
-          <div class="term-header"><div class="term-name-group"><span class="term-name-zh">機器學習</span><span class="term-name-en">Machine Learning (ML)</span></div></div>
-          <a class="term-plate" href="assets/cards/machine_learning.webp" target="_blank" rel="noopener"><img src="assets/cards/machine_learning.webp" alt="「機器學習」AI 學習懶人包插畫卡" width="720" height="720" loading="lazy" decoding="async"></a>
-          <div class="term-content-grid"><div class="term-row">電腦看了很多例子，自己找出規律，而不是由人寫好每一條規則；就像挑西瓜的老闆，聽過上萬顆瓜的聲音就能挑出好瓜。</div></div>
-        </div>
-        <div class="term-box">
-          <div class="term-header"><div class="term-name-group"><span class="term-name-zh">詞元</span><span class="term-name-en">Token</span></div></div>
-          
-          <div class="term-content-grid"><div class="term-row">電腦接寫時處理的一小塊文字，可能是一個字、一個詞的一部分，或一個標點。</div></div>
-        </div>
-        <div class="term-box has-plate">
-          <div class="term-header"><div class="term-name-group"><span class="term-name-zh">演算法</span><span class="term-name-en">Algorithm</span></div></div>
-          <a class="term-plate" href="assets/cards/algorithm.webp" target="_blank" rel="noopener"><img src="assets/cards/algorithm.webp" alt="「演算法」AI 學習懶人包插畫卡" width="720" height="720" loading="lazy" decoding="async"></a>
-          <div class="term-content-grid"><div class="term-row">照著一步一步的清單解決問題的方法，像食譜的步驟，順序不能亂。</div></div>
-        </div>
-      </div></details>
-      </section>
-    </div>
-    <!-- 第 7 頁：換個接法試試 -->
-    <div class="ppt-slide " id="slide-6" data-slide-index="6" data-title="換個接法試試" data-chapter="單元二 · 電腦怎麼接話">
-      <div class="ppt-slide-header-bar">
-<div class="tag-left"><span>單元二 · 電腦怎麼接話</span></div>
-<div class="tag-right"><span>第 7 頁</span><span>2 分鐘</span></div>
-</div>
-      <section class="section-card" id="page-7">
-      <div class="section-header"><h2>換個接法試試</h2></div>
-      <div class="adhd-banner"><div class="adhd-banner-content"><div class="adhd-banner-title">這一頁帶走</div><div class="adhd-banner-text">同一個開頭可以接出幾種通順的回答。</div></div></div>
-      <p>選做，想略過可以直接按「下一頁」。開頭固定是「今天晚餐我想吃」，先比較兩檔的接詞機會，再按「接下一段」。</p>
-      <div class="interactive-box">
-        <div class="interactive-header"><div class="interactive-title">練習：比較接詞機會</div></div>
+        <div class="interactive-header"><div class="interactive-title">練習：觀察前文與隨機程度怎麼改變接詞</div></div>
         <div class="token-display-box" id="tokenDisplayBox"></div>
-        <p class="practice-note">先按下面兩顆按鈕，看看長條怎麼變：</p>
+        <p class="practice-note">先按下面兩顆按鈕，觀察長條機率怎麼變：</p>
         <div class="practice-actions">
-          <button class="btn-action" onclick="document.getElementById('tempSlider').value=0.3;updateTemperature(0.3)">低檔：常見的詞機會高</button>
-          <button class="btn-action" onclick="document.getElementById('tempSlider').value=1.4;updateTemperature(1.4)">高檔：冷門的詞也有機會</button>
+          <button class="btn-action" onclick="document.getElementById('tempSlider').value=0.3;updateTemperature(0.3)">低檔：穩健，常見詞機率高</button>
+          <button class="btn-action" onclick="document.getElementById('tempSlider').value=1.4;updateTemperature(1.4)">高檔：發散，冷門詞也有機會</button>
         </div>
         <div class="token-controls">
           <div class="practice-actions">
@@ -1141,516 +996,623 @@ html.js .js-hide:not(.is-open) { display: none; }
           <div class="prob-title">下一個詞，各自有多少機會被選到：</div>
           <div id="probBars"></div>
         </div>
-        <p>低檔時，最常見的詞占了大部分機會；高檔時，長條比較接近，冷門的詞也有機會。按幾次「接下一段」，每次接出的詞不一定相同。</p>
+        <p>每選中一個新詞，它就會立刻接回前文成為新的上下文，像齒輪一樣高速運轉，最後組裝成你看到的整段回答。</p>
       </div>
-      <details class="more"><summary>想多知道一點</summary><div class="more-body">
-        <div class="term-box has-plate">
-          <div class="term-header"><div class="term-name-group"><span class="term-name-zh">溫度</span><span class="term-name-en">Temperature</span></div></div>
-          <a class="term-plate" href="assets/cards/temperature.webp" target="_blank" rel="noopener"><img src="assets/cards/temperature.webp" alt="「溫度」AI 學習懶人包插畫卡" width="720" height="720" loading="lazy" decoding="async"></a>
-          <div class="term-content-grid"><div class="term-row">控制 AI 接詞有多「隨機」的設定：越高，冷門的詞越有機會被選到；越低，越常接最常見的詞。</div></div>
+      <div class="term-box has-plate">
+        <div class="term-header"><div class="term-name-group"><span class="term-name-zh">溫度</span><span class="term-name-en">Temperature</span></div></div>
+        <a class="term-plate" href="assets/cards/temperature.webp" target="_blank" rel="noopener"><img src="assets/cards/temperature.webp" alt="「溫度」AI 學習懶人包插畫卡" width="720" height="720" loading="lazy" decoding="async"></a>
+        <div class="term-content-grid">
+          <div class="term-row"><strong>定義</strong>控制模型在挑選下一個詞時有多隨機的參數設定。</div>
+          <div class="term-row"><strong>比喻</strong>低溫像照標準答案寫公文，高溫像腦力激盪允許跳躍聯想。</div>
+          <div class="term-row"><strong>跟你有什麼關係</strong>需要穩定、嚴謹的摘要或格式時適合低溫；想發想創意點子時才拉高隨機性。</div>
         </div>
-      </div></details>
+      </div>
       </section>
     </div>
-    <!-- 第 8 頁：把圖上的小字讀出來 -->
-    <div class="ppt-slide " id="slide-7" data-slide-index="7" data-title="把圖上的小字讀出來" data-chapter="單元二 · 電腦怎麼接話">
+    <!-- 第 6 頁：幻覺、查證與多模態 -->
+    <div class="ppt-slide " id="slide-5" data-slide-index="5" data-title="幻覺、查證與多模態" data-chapter="章節二 · 模型怎麼運作">
       <div class="ppt-slide-header-bar">
-<div class="tag-left"><span>單元二 · 電腦怎麼接話</span></div>
+<div class="tag-left"><span>章節二 · 模型怎麼運作</span></div>
+<div class="tag-right"><span>第 6 頁</span><span>3 分鐘</span></div>
+</div>
+      <section class="section-card" id="page-6">
+      <div class="section-header"><h2>幻覺、查證與多模態</h2></div>
+      <div class="adhd-banner"><div class="adhd-banner-content"><div class="adhd-banner-title">這一頁帶走</div><div class="adhd-banner-text">語意流暢不等於事實正確；永遠把 AI 產出當初稿，人要扛起最後檢查責任。</div></div></div>
+      <p>模型的核心本領是產生語意流暢的漂亮句子，但逐一查證客觀事實完全是另一碼事。它可能用無比篤定的語氣，編出不存在的書、亂湊歷史年份，或塞進原文壓根沒提過的假數據。<strong>就算開了聯網搜尋，依然可能抓錯重點、誤解網頁本意。</strong></p>
+      <p>文字之外，圖像、語音與影片也各有生成原理；現在的新架構還能把它們融合成一體，稱為<strong>多模態模型</strong>（例如能直接讀懂圖片小字、聽懂語音並回應的 Gemini）。</p>
+      <div class="interactive-box">
+        <div class="interactive-header"><div class="interactive-title">練習：揪出報告裡的幻覺風險</div></div>
+        <div class="pair-grid">
+          <div class="pair-col"><strong class="pair-title">原始客戶紀錄（唯一事實）</strong><p>北區客戶林經理 12 月 20 日回信：「預算還在簽核中，預計下週二給回覆。」金額未定。</p></div>
+          <div class="pair-col"><strong class="pair-title">AI 產出的漂亮初稿</strong><p>北區客戶林經理進展順利，已口頭確認將於 <span class="diff-slot">12 月 22 日簽約，合約金額 80 萬元</span>，建議優先排程。</p></div>
+        </div>
+        <button class="btn-action btn-go" onclick="openPanel('diff-p6', this)">標出幻覺與查證做法</button>
+        <div class="choice-fb js-hide" id="diff-p6"><strong>發現幻覺：</strong>原文根本沒提「口頭確認簽約」與「80 萬元」，AI 為了讓報告看起來完整而自行腦補。所有數字、日期與承諾，一律要回頭對照原始信件或文件。</div>
+      </div>
+      <div class="term-box has-plate">
+        <div class="term-header"><div class="term-name-group"><span class="term-name-zh">幻覺</span><span class="term-name-en">Hallucination</span></div></div>
+        <a class="term-plate" href="assets/cards/hallucination.webp" target="_blank" rel="noopener"><img src="assets/cards/hallucination.webp" alt="「幻覺」AI 學習懶人包插畫卡" width="720" height="720" loading="lazy" decoding="async"></a>
+        <div class="term-content-grid">
+          <div class="term-row"><strong>定義</strong>AI 用流暢篤定的語氣，說出編造或缺乏根據的內容。</div>
+          <div class="term-row"><strong>比喻</strong>像一個口才極好但沒查資料的簡報者，把猜測講得像親眼所見。</div>
+          <div class="term-row"><strong>跟你有什麼關係</strong>永遠把 AI 產出當成待驗收的初稿，涉及數據、法規與承諾一定要親自核對來源。</div>
+        </div>
+      </div>
+      <div class="term-box has-plate">
+        <div class="term-header"><div class="term-name-group"><span class="term-name-zh">多模態與文字辨識</span><span class="term-name-en">Multimodal & OCR</span></div></div>
+        <a class="term-plate" href="assets/cards/ocr.webp" target="_blank" rel="noopener"><img src="assets/cards/ocr.webp" alt="「多模態與文字辨識」AI 學習懶人包插畫卡" width="720" height="720" loading="lazy" decoding="async"></a>
+        <div class="term-content-grid">
+          <div class="term-row"><strong>定義</strong>能同時理解或生成文字、圖片、語音與影片的能力，包含把圖片裡的字轉成可編輯文字。</div>
+          <div class="term-row"><strong>比喻</strong>像同時有眼睛、耳朵與嘴巴的助理，不只看純文字。</div>
+          <div class="term-row"><strong>跟你有什麼關係</strong>丟截圖、收據或照片給 AI 辨識後，數字與金額同樣必須對照原圖核對。</div>
+        </div>
+      </div>
+      </section>
+    </div>
+    <!-- 第 7 頁：Prompt 是職場工作交接 -->
+    <div class="ppt-slide " id="slide-6" data-slide-index="6" data-title="Prompt 是職場工作交接" data-chapter="章節三 · 從 Prompt 到 Agent">
+      <div class="ppt-slide-header-bar">
+<div class="tag-left"><span>章節三 · 從 Prompt 到 Agent</span></div>
+<div class="tag-right"><span>第 7 頁</span><span>3 分鐘</span></div>
+</div>
+      <section class="section-card" id="page-7">
+      <div class="section-header"><h2>Prompt 是職場工作交接</h2></div>
+      <div class="adhd-banner"><div class="adhd-banner-content"><div class="adhd-banner-title">這一頁帶走</div><div class="adhd-banner-text">不要把 Prompt 當魔法咒語，把它當成一次專業的職場工作交接。</div></div></div>
+      <p>從這一頁開始，我們用一個真實場景貫穿：<strong>每週五整理一份「客戶進度報告」交給主管</strong>。如果你只打一句「幫我寫一份客戶進度報告」，模型最擅長的就是<strong>把模糊指令寫成漂亮的廢話</strong>（例如「本週持續維持良好溝通，進展順利」）。</p>
+      <p>好的工作交接要講清楚四件事：<strong>最終目的、必要背景脈絡、限制與死線、過關標準</strong>。如果自己腦袋還一團亂，可以反客為主說：「動手之前，請先條列出你還需要我補充哪些關鍵資訊。」</p>
+      <div class="interactive-box">
+        <div class="interactive-header"><div class="interactive-title">練習：改寫你的週報交接指令</div></div>
+        <div class="practice-box" id="p7" data-example="這份報告是要讓主管一眼看出哪些案子卡住、下週要協調誰支援。請條列每個案子的卡點、負責人和下一步動作，不要寫流水帳。">
+          <div class="src-card"><strong class="pair-title">原本太模糊的寫法</strong><p>「幫我寫一份這週的客戶進度報告。」</p></div>
+          <label class="field-label" for="p7-input">你的工作交接指令</label>
+          <textarea id="p7-input" rows="3" placeholder="在這裡打字，說明主管看這份報告的目的、要列出哪些欄位、不要寫什麼"></textarea>
+          <div class="practice-actions">
+            <button class="btn-action" onclick="fillPracticeExample(this)">用範例</button>
+            <button class="btn-action btn-go" onclick="revealPractice(this)">看示範草稿</button>
+          </div>
+          <p class="practice-note">這是本機固定示範，你打的字只留在這個畫面，不會傳到任何地方。</p>
+          <div class="practice-out js-hide">
+            <div class="pair-grid">
+              <div class="pair-col"><strong class="pair-title">你的交接指令</strong><p class="practice-echo"></p></div>
+              <div class="pair-col"><strong class="pair-title">示範草稿（切掉公關套話）</strong><p><strong>卡關案子清單：</strong><br>1. 宏達案｜卡點：法務條款待審｜負責人：小陳｜下一步：下週一請法務主管支援。<br>2. 青禾案｜卡點：缺最終報價核准｜負責人：小美｜下一步：週五下班前對齊價格。</p></div>
+            </div>
+            <p class="practice-note">只要把「主管要拿它做什麼決策」講清楚，空洞套話立刻一刀切掉。</p>
+          </div>
+        </div>
+      </div>
+      <div class="term-box has-plate">
+        <div class="term-header"><div class="term-name-group"><span class="term-name-zh">提示詞</span><span class="term-name-en">Prompt</span></div></div>
+        <a class="term-plate" href="assets/cards/prompt_engineering.webp" target="_blank" rel="noopener"><img src="assets/cards/prompt_engineering.webp" alt="「提示詞」AI 學習懶人包插畫卡" width="720" height="720" loading="lazy" decoding="async"></a>
+        <div class="term-content-grid">
+          <div class="term-row"><strong>定義</strong>你交給模型的所有輸入、背景資料與工作指令。</div>
+          <div class="term-row"><strong>比喻</strong>像交接任務給新同事：講清目的、背景、限制與驗收標準。</div>
+          <div class="term-row"><strong>跟你有什麼關係</strong>卡關時別急著背咒語模板，先請 AI 列出還缺什麼資訊、一步步對齊。</div>
+        </div>
+      </div>
+      <div class="term-box has-plate">
+        <div class="term-header"><div class="term-name-group"><span class="term-name-zh">系統提示詞</span><span class="term-name-en">System Prompt</span></div></div>
+        <a class="term-plate" href="assets/cards/system_prompt.webp" target="_blank" rel="noopener"><img src="assets/cards/system_prompt.webp" alt="「系統提示詞」AI 學習懶人包插畫卡" width="720" height="720" loading="lazy" decoding="async"></a>
+        <div class="term-content-grid">
+          <div class="term-row"><strong>定義</strong>產品或團隊預先設在最前面的固定角色與行為規範。</div>
+          <div class="term-row"><strong>比喻</strong>像部門新人手冊，每次對話開始前都先擺在模型桌上。</div>
+          <div class="term-row"><strong>跟你有什麼關係</strong>把反覆要講的語氣與格式固定在系統層，每次任務只需補充當次目標。</div>
+        </div>
+      </div>
+      </section>
+    </div>
+    <!-- 第 8 頁：佈置乾淨的辦公桌 -->
+    <div class="ppt-slide " id="slide-7" data-slide-index="7" data-title="佈置乾淨的辦公桌" data-chapter="章節三 · 從 Prompt 到 Agent">
+      <div class="ppt-slide-header-bar">
+<div class="tag-left"><span>章節三 · 從 Prompt 到 Agent</span></div>
 <div class="tag-right"><span>第 8 頁</span><span>3 分鐘</span></div>
 </div>
       <section class="section-card" id="page-8">
-      <div class="section-header"><h2>把圖上的小字讀出來</h2></div>
-      <div class="adhd-banner"><div class="adhd-banner-content"><div class="adhd-banner-title">這一頁帶走</div><div class="adhd-banner-text">電腦抄出圖上的字後，數字仍要對原圖。</div></div></div>
-      <p>左邊是公告照片（虛構，私人電話已遮住），右邊是電腦辨識出來的字。按「標出差異」，看哪裡抄錯。</p>
+      <div class="section-header"><h2>佈置乾淨的辦公桌</h2></div>
+      <div class="adhd-banner"><div class="adhd-banner-content"><div class="adhd-banner-title">這一頁帶走</div><div class="adhd-banner-text">思考焦點要從「這句怎麼問」，推進到「AI 現在手上有沒有拿對、最新的資料」。</div></div></div>
+      <p>目標明確後，模型還得知道這週到底發生了什麼事，以及你們團隊對進度的定義（例如「客戶說內部評估」與「已約下週二簽約」絕不能歸成同一類）。</p>
+      <p>資料少時直接上傳檔案就好；當資料散落在幾十份文件、幾百封信件裡，你不可能把整顆硬碟塞進去，這時就靠 <strong>RAG（檢索增強生成）</strong>：先精準搜尋相關段落，再把精華放進 Context。而把正確資料、明確指令與工具結果在對的時機推到模型眼前的功夫，就是 <strong>Context Engineering</strong>。</p>
       <div class="interactive-box">
-        <div class="interactive-header"><div class="interactive-title">練習：對照原圖</div></div>
-        <div class="pair-grid">
-          <div class="pair-col"><strong class="pair-title">公告照片（原圖）</strong><p>青禾里辦公室　6 月 10 日公告<br>讀書會訂於 6 月 <span class="diff-slot">18</span> 日下午 2 點<br>在活動中心一樓舉行，免費入場<br>聯絡電話：［已遮住］</p></div>
-          <div class="pair-col"><strong class="pair-title">電腦辨識結果</strong><p>青禾里辦公室　6 月 10 日公告<br>讀書會訂於 6 月 <span class="diff-slot">16</span> 日下午 2 點<br>在活動中心一樓舉行，免費入場<br>聯絡電話：［已遮住］</p></div>
+        <div class="interactive-header"><div class="interactive-title">情境判斷：RAG 也有盲點</div></div>
+        <div class="choice-set" id="c8">
+          <p class="choice-prompt">客戶昨天已經發信取消訂單，但 RAG 系統只檢索到上週相談甚歡的會議紀錄。模型寫出的週報會怎樣？</p>
+          <div class="choice-group">
+            <button class="choice-btn" data-fb="c8-fb0" onclick="pickChoice(this)">模型很聰明，會自己感應到昨天取消了</button>
+            <button class="choice-btn" data-fb="c8-fb1" onclick="pickChoice(this)">在過時資訊上瞎忙，寫出錯誤的樂觀進度</button>
+            <button class="choice-btn" data-fb="c8-fb2" onclick="pickChoice(this)">自動打電話給客戶確認</button>
+          </div>
+          <div class="choice-fb js-hide" id="c8-fb0"><strong>選「自己感應到」：</strong>不可能。模型沒有通靈能力，桌上沒放昨天的取消信，它就無從得知。</div>
+          <div class="choice-fb js-hide" id="c8-fb1"><strong>選「在過時資訊上瞎忙」：</strong>正確！這正是 Context Engineering 的核心：不只檢索得到，更要確保資料版本最新、沒有衝突。</div>
+          <div class="choice-fb js-hide" id="c8-fb2"><strong>選「自動打電話」：</strong>RAG 只負責檢索既有資料放進上下文，不會主動撥打電話。</div>
         </div>
-        <button class="btn-action btn-go" onclick="openPanel('diff-p8', this)">標出差異</button>
-        <div class="choice-fb js-hide" id="diff-p8"><strong>差異在這裡：</strong>照片上是「18 日」，辨識結果抄成「16 日」。放大原圖，再核對一次。</div>
       </div>
       <div class="term-box has-plate">
-        <div class="term-header"><div class="term-name-group"><span class="term-name-zh">文字辨識</span><span class="term-name-en">OCR</span></div></div>
-        <a class="term-plate" href="assets/cards/ocr.webp" target="_blank" rel="noopener"><img src="assets/cards/ocr.webp" alt="「文字辨識」AI 學習懶人包插畫卡" width="720" height="720" loading="lazy" decoding="async"></a>
+        <div class="term-header"><div class="term-name-group"><span class="term-name-zh">檢索增強生成</span><span class="term-name-en">RAG</span></div></div>
+        <a class="term-plate" href="assets/cards/rag.webp" target="_blank" rel="noopener"><img src="assets/cards/rag.webp" alt="「檢索增強生成」AI 學習懶人包插畫卡" width="720" height="720" loading="lazy" decoding="async"></a>
         <div class="term-content-grid">
-          <div class="term-row"><strong>定義</strong>把圖片裡的字轉成可以複製的文字。</div>
-          <div class="term-row"><strong>比喻</strong>像有人照著佈告欄把通知抄進手機。</div>
-          <div class="term-row"><strong>跟你有什麼關係</strong>抄出的字可以放大，門牌和日期記得看回原圖。</div>
+          <div class="term-row"><strong>定義</strong>先從資料庫或文件堆搜尋相關段落，再交給模型根據這些素材回答的做法。</div>
+          <div class="term-row"><strong>比喻</strong>像開卷考試前，先請助理翻出最相關的幾頁講義放桌上。</div>
+          <div class="term-row"><strong>跟你有什麼關係</strong>出錯時先檢查「它到底抓到哪幾段資料」，很多時候不是模型笨，是抓錯舊檔。</div>
         </div>
       </div>
-      <details class="more"><summary>想多知道一點</summary><div class="more-body">
-        <div class="term-box">
-          <div class="term-header"><div class="term-name-group"><span class="term-name-zh">多模態</span><span class="term-name-en">Multimodal</span></div></div>
-          
-          <div class="term-content-grid"><div class="term-row">能同時處理文字、圖片、聲音等不同形式內容的 AI。</div></div>
-        </div>
-      </div></details>
       </section>
     </div>
-    <!-- 第 9 頁：它可以看哪些資料 -->
-    <div class="ppt-slide " id="slide-8" data-slide-index="8" data-title="它可以看哪些資料" data-chapter="單元三 · 資料與確認">
+    <!-- 第 9 頁：工具與外圍框架 Harness -->
+    <div class="ppt-slide " id="slide-8" data-slide-index="8" data-title="工具與外圍框架 Harness" data-chapter="章節三 · 從 Prompt 到 Agent">
       <div class="ppt-slide-header-bar">
-<div class="tag-left"><span>單元三 · 資料與確認</span></div>
-<div class="tag-right"><span>第 9 頁</span><span>2 分鐘</span></div>
+<div class="tag-left"><span>章節三 · 從 Prompt 到 Agent</span></div>
+<div class="tag-right"><span>第 9 頁</span><span>3 分鐘</span></div>
 </div>
       <section class="section-card" id="page-9">
-      <div class="section-header"><h2>它可以看哪些資料</h2></div>
-      <div class="adhd-banner"><div class="adhd-banner-content"><div class="adhd-banner-title">這一頁帶走</div><div class="adhd-banner-text">只給這件事需要的權限。</div></div></div>
-      <p>你只是想請 AI 找哪一天有空。畫面跳出下面的授權要求，你會怎麼選？</p>
+      <div class="section-header"><h2>工具與外圍框架 Harness</h2></div>
+      <div class="adhd-banner"><div class="adhd-banner-content"><div class="adhd-banner-title">這一頁帶走</div><div class="adhd-banner-text">MCP 已成跨工具統一接口；現代 Harness 靠「沙盒隔離、狀態記憶、確定性驗證」決定可靠度。</div></div></div>
+      <p>在真實工作裡，光靠模型生成文字不夠：算幾十筆合約金額、產出 Excel、跑程式或操作瀏覽器介面（Computer Use），都必須呼叫工具。現在業界已普遍透過 <strong>MCP（Model Context Protocol）</strong> 統一接上外部系統與資料，不必為每款工具重寫客製串接。</p>
+      <p>包在模型外圍執行工具、控管權限與記錄日誌的軟體系統叫做 <strong>Harness</strong>。2026 年產線實務上，一套可靠的 Harness 必備三大支柱：① <strong>沙盒隔離</strong>（避免跑偏指令刪毀本機檔案）② <strong>狀態與記憶管理</strong> ③ <strong>確定性驗證器</strong>（靠測試或檢核腳本把關，不只聽 AI 口頭說「做完了」）。此外，一次塞入超過 30 到 50 個工具定義反而會讓模型選錯工具，必須按需載入。</p>
       <div class="interactive-box">
-        <div class="interactive-header"><div class="interactive-title">練習：選權限</div></div><div class="pair-grid"><div class="pair-col"><strong class="pair-title">要求一：只看行事曆空檔</strong><p>可以看見哪天有空，看不到行程內容，也不能修改。</p></div><div class="pair-col"><strong class="pair-title">要求二：可以修改活動</strong><p>可以新增、刪除、更改行事曆上的所有活動。</p></div></div>
+        <div class="interactive-header"><div class="interactive-title">分工練習：誰來做才靠譜？</div></div>
         <div class="choice-set" id="c9">
-          <p class="choice-prompt">只是找空檔，哪個選擇比較剛好？</p>
-          <div class="choice-group"><button class="choice-btn" data-fb="c9-fb0" onclick="pickChoice(this)">只看行事曆空檔</button><button class="choice-btn" data-fb="c9-fb1" onclick="pickChoice(this)">可以修改活動</button><button class="choice-btn" data-fb="c9-fb2" onclick="pickChoice(this)">畫面只有「整批同意」可以按</button></div>
-          <div class="choice-fb js-hide" id="c9-fb0"><strong>選「只看行事曆空檔」：</strong>剛好。這件事只需要知道哪天有空，不需要更多。</div><div class="choice-fb js-hide" id="c9-fb1"><strong>選「可以修改活動」：</strong>給多了。找空檔不需要修改，萬一出錯，影響的範圍也比較大。</div><div class="choice-fb js-hide" id="c9-fb2"><strong>選「畫面只有「整批同意」可以按」：</strong>可以取消。找找看有沒有能分開選的設定；沒有的話，寧可不用。</div>
-        </div>
-      </div>
-      <div class="term-box">
-        <div class="term-header"><div class="term-name-group"><span class="term-name-zh">權限</span><span class="term-name-en">Permission</span></div></div>
-        
-        <div class="term-content-grid">
-          <div class="term-row"><strong>定義</strong>你或管理者允許程式看哪些資料、做哪些事。</div>
-          <div class="term-row"><strong>比喻</strong>借出信箱鑰匙，對方就能開信箱。</div>
-          <div class="term-row"><strong>跟你有什麼關係</strong>只是查空檔，先看清楚畫面有沒有一起要求修改行程。</div>
-        </div>
-      </div>
-      <details class="more"><summary>想多知道一點</summary><div class="more-body">
-        <div class="term-box has-plate">
-          <div class="term-header"><div class="term-name-group"><span class="term-name-zh">護欄</span><span class="term-name-en">Guardrails</span></div></div>
-          <a class="term-plate" href="assets/cards/guardrails.webp" target="_blank" rel="noopener"><img src="assets/cards/guardrails.webp" alt="「護欄」AI 學習懶人包插畫卡" width="720" height="720" loading="lazy" decoding="async"></a>
-          <div class="term-content-grid"><div class="term-row">服務事先設下的限制，讓 AI 不去做某些操作；但它不能代替你自己的核對。</div></div>
-        </div>
-      </div></details>
-      </section>
-    </div>
-    <!-- 第 10 頁：真的加進行事曆了嗎 -->
-    <div class="ppt-slide " id="slide-9" data-slide-index="9" data-title="真的加進行事曆了嗎" data-chapter="單元三 · 資料與確認">
-      <div class="ppt-slide-header-bar">
-<div class="tag-left"><span>單元三 · 資料與確認</span></div>
-<div class="tag-right"><span>第 10 頁</span><span>3 分鐘</span></div>
-</div>
-      <section class="section-card" id="page-10">
-      <div class="section-header"><h2>真的加進行事曆了嗎</h2></div>
-      <div class="adhd-banner"><div class="adhd-banner-content"><div class="adhd-banner-title">這一頁帶走</div><div class="adhd-banner-text">同意前核對日期，同意後再看行事曆紀錄。</div></div></div>
-      <p>AI 幫手擬好了一筆行事曆草稿，停在「等你確認」。請對照原公告，再決定怎麼做。</p>
-      <div class="interactive-box">
-        <div class="interactive-header"><div class="interactive-title">練習：加進行事曆前</div></div><div class="src-card"><strong class="pair-title">原公告</strong><p>青禾里辦公室，6 月 10 日公告。讀書會訂於 6 月 18 日下午 2 點，在活動中心一樓舉行，免費入場。</p></div><div class="src-card"><strong class="pair-title">示意行事曆（不會真的加入）</strong><p>活動：讀書會　日期：6 月 <span class="diff">16</span> 日　時間：下午 2 點　地點：活動中心一樓</p></div>
-        <div class="choice-set" id="c10a">
-          <p class="choice-prompt">第一版草稿，你會選哪個？</p>
-          <div class="choice-group"><button class="choice-btn" data-fb="c10a-fb0" onclick="pickChoice(this)">退回修改</button><button class="choice-btn" data-fb="c10a-fb1" onclick="pickChoice(this)">取消</button><button class="choice-btn" data-fb="c10a-fb2" onclick="pickChoice(this)">確認加入</button></div>
-          <div class="choice-fb js-hide" id="c10a-fb0"><strong>選「退回修改」：</strong>合適。退回時附上原句「6 月 18 日下午 2 點」，請它重寫。再看下面的第二版。</div><div class="choice-fb js-hide" id="c10a-fb1"><strong>選「取消」：</strong>已取消，行事曆無此筆。這樣不會出錯，但活動也還沒登記，要再重來一次。</div><div class="choice-fb js-hide" id="c10a-fb2"><strong>選「確認加入」：</strong>先別確認。草稿寫 16 日，原公告是 18 日，錯誤在日期那一格。請重新選一次。</div>
-        </div>
-        <div class="src-card"><strong class="pair-title">第二版草稿（退回後重寫）</strong><p>活動：讀書會　日期：6 月 18 日　時間：下午 2 點　地點：活動中心一樓</p></div>
-        <div class="choice-set" id="c10b">
-          <p class="choice-prompt">核對後，這一版你會選哪個？</p>
-          <div class="choice-group"><button class="choice-btn" data-fb="c10b-fb0" onclick="pickChoice(this)">確認加入</button><button class="choice-btn" data-fb="c10b-fb1" onclick="pickChoice(this)">取消</button></div>
-          <div class="choice-fb js-hide" id="c10b-fb0"><strong>選「確認加入」：</strong>已加入示意行事曆：<span class="diff">6 月 18 日　下午 2 點　讀書會</span>。同意後，要到行事曆看到這一筆，才算真的加入。</div><div class="choice-fb js-hide" id="c10b-fb1"><strong>選「取消」：</strong>已取消，行事曆無此筆。</div>
-        </div>
-        <p>如果畫面顯示「加入失敗」，先到行事曆找找看有沒有那一筆，再決定要不要重做，才不會重複新增。</p>
-      </div>
-      <div class="term-box has-plate">
-        <div class="term-header"><div class="term-name-group"><span class="term-name-zh">人工確認</span><span class="term-name-en">Human-in-the-loop</span></div></div>
-        <a class="term-plate" href="assets/cards/human_in_the_loop.webp" target="_blank" rel="noopener"><img src="assets/cards/human_in_the_loop.webp" alt="「人工確認」AI 學習懶人包插畫卡" width="720" height="720" loading="lazy" decoding="async"></a>
-        <div class="term-content-grid">
-          <div class="term-row"><strong>定義</strong>辦到指定的一步，由人核對後決定要不要繼續。</div>
-          <div class="term-row"><strong>比喻</strong>朋友代寫一封信，寄出前交給你看。</div>
-          <div class="term-row"><strong>跟你有什麼關係</strong>你可以退回錯的日期，也可以取消這件事。</div>
-        </div>
-      </div>
-      </section>
-    </div>
-    <!-- 第 11 頁：群組催繳先停一下 -->
-    <div class="ppt-slide " id="slide-10" data-slide-index="10" data-title="群組催繳先停一下" data-chapter="單元三 · 資料與確認">
-      <div class="ppt-slide-header-bar">
-<div class="tag-left"><span>單元三 · 資料與確認</span></div>
-<div class="tag-right"><span>第 11 頁</span><span>2 分鐘</span></div>
-</div>
-      <section class="section-card" id="page-11">
-      <div class="section-header"><h2>群組催繳先停一下</h2></div>
-      <div class="adhd-banner"><div class="adhd-banner-content"><div class="adhd-banner-title">這一頁帶走</div><div class="adhd-banner-text">免費活動突然催繳，先用自己原有的聯絡方式查問。</div></div></div>
-      <p>公告寫「免費入場」，群組卻出現催繳訊息。這則訊息是虛構的，電話也不存在。你會怎麼做？</p>
-      <div class="comic-strip">
-        <div class="comic-header">
-          <div class="comic-header-left"><span class="comic-title">四格：突然收到催繳</span></div>
-          <span class="comic-read-order">由左到右</span>
-        </div>
-        <div class="comic-grid">
-          <div class="comic-panel">
-            <div class="comic-panel-header"><span class="comic-step-tag">公告</span></div>
-            <div class="comic-bubble">讀書會，免費入場。</div>
+          <p class="choice-prompt">週報裡要加總 48 筆客戶合約金額並確認格式無誤，哪種做法最符合現代產線實務？</p>
+          <div class="choice-group">
+            <button class="choice-btn" data-fb="c9-fb0" onclick="pickChoice(this)">叫大模型在對話裡直接心算，再請它自己說「我算對了」</button>
+            <button class="choice-btn" data-fb="c9-fb1" onclick="pickChoice(this)">在沙盒內呼叫程式算出總額並跑確定性檢核，再由模型整理說明</button>
           </div>
-          <div class="comic-panel">
-            <div class="comic-panel-header"><span class="comic-step-tag">群組訊息</span></div>
-            <div class="comic-bubble">「緊急！場地費今晚要繳，請轉帳到新帳號。有問題請打新電話 0900-000-999。」</div>
-          </div>
-          <div class="comic-panel">
-            <div class="comic-panel-header"><span class="comic-step-tag">做法一</span></div>
-            <div class="comic-bubble">照訊息裡的新電話打過去問。</div>
-          </div>
-          <div class="comic-panel">
-            <div class="comic-panel-header"><span class="comic-step-tag">做法二</span></div>
-            <div class="comic-bubble">用已存的電話詢問主辦方。</div>
-          </div>
-        </div>
-      </div>
-      <div class="interactive-box">
-        <div class="interactive-header"><div class="interactive-title">練習：催繳先停一下</div></div>
-        <div class="choice-set" id="c11">
-          <p class="choice-prompt">選一個下一步：</p>
-          <div class="choice-group"><button class="choice-btn" data-fb="c11-fb0" onclick="pickChoice(this)">用已存的電話詢問</button><button class="choice-btn" data-fb="c11-fb1" onclick="pickChoice(this)">照訊息裡的新電話打過去</button><button class="choice-btn" data-fb="c11-fb2" onclick="pickChoice(this)">先轉一小筆看看</button></div>
-          <div class="choice-fb js-hide" id="c11-fb0"><strong>選「用已存的電話詢問」：</strong>對。訊息留的新電話，可能就是對方要你打的電話。用原本已存的主辦方電話問，才找得到真的人。</div><div class="choice-fb js-hide" id="c11-fb1"><strong>選「照訊息裡的新電話打過去」：</strong>不要。打給訊息裡的號碼，等於把問題交給寄訊息的人。</div><div class="choice-fb js-hide" id="c11-fb2"><strong>選「先轉一小筆看看」：</strong>不要。公告寫免費，先確認再說，錢轉出去很難追回。</div>
-        </div>
-      </div>
-      </section>
-    </div>
-    <!-- 第 12 頁：請計算機幫個忙 -->
-    <div class="ppt-slide " id="slide-11" data-slide-index="11" data-title="請計算機幫個忙" data-chapter="單元四 · 它還能做什麼">
-      <div class="ppt-slide-header-bar">
-<div class="tag-left"><span>單元四 · 它還能做什麼</span></div>
-<div class="tag-right"><span>第 12 頁</span><span>2 分鐘</span></div>
-</div>
-      <section class="section-card" id="page-12">
-      <div class="section-header"><h2>請計算機幫個忙</h2></div>
-      <div class="adhd-banner"><div class="adhd-banner-content"><div class="adhd-banner-title">這一頁帶走</div><div class="adhd-banner-text">AI 可以請工具代算，拿回結果再回答你。</div></div></div>
-      <p>主辦方買了兩樣用品：紙張 30 元、筆 20 元。你問 AI 一共多少錢，它請計算機幫忙。按下面的按鈕，看交給計算機的內容。</p>
-      <div class="interactive-box">
-        <div class="interactive-header"><div class="interactive-title">練習：看工具收到什麼</div></div>
-        <button class="reveal-answer-btn" onclick="toggleAnswerReveal('reveal-p12', this)">查看交給計算機的內容</button>
-        <div class="reveal-answer-panel" id="reveal-p12">
-          <ol class="mode-step-list">
-            <li><strong>交給計算機：</strong>30 + 20</li>
-            <li><strong>計算機傳回：</strong>50</li>
-            <li><strong>AI 回答你：</strong>用品費共 50 元。</li>
-          </ol>
-          <p>傳回的數字怪怪的，先看交出去的是哪兩筆。例如傳回 60，就要檢查是不是誤交成 30 + 30。</p>
+          <div class="choice-fb js-hide" id="c9-fb0"><strong>選「直接心算並口頭保證」：</strong>風險極高。多筆運算容易出錯，也不能只靠模型自我宣告「已完成」。</div>
+          <div class="choice-fb js-hide" id="c9-fb1"><strong>選「沙盒算完＋確定性檢核」：</strong>正確！精確計算交工具、驗收交檢核腳本、語意說明交模型，這才是現代 Harness 的核心分工。</div>
         </div>
       </div>
       <div class="term-box has-plate">
         <div class="term-header"><div class="term-name-group"><span class="term-name-zh">工具呼叫</span><span class="term-name-en">Tool Calling</span></div></div>
         <a class="term-plate" href="assets/cards/tool_calling.webp" target="_blank" rel="noopener"><img src="assets/cards/tool_calling.webp" alt="「工具呼叫」AI 學習懶人包插畫卡" width="720" height="720" loading="lazy" decoding="async"></a>
         <div class="term-content-grid">
-          <div class="term-row"><strong>定義</strong>AI 請計算機等工具代辦一件事，再取回結果。</div>
-          <div class="term-row"><strong>比喻</strong>店員把兩筆金額按進計算機，再告訴你總額。</div>
-          <div class="term-row"><strong>跟你有什麼關係</strong>核對工具收到哪兩筆數字，就能發現重算或漏算。</div>
+          <div class="term-row"><strong>定義</strong>模型主動提出要執行的動作，交由外圍系統代辦並取回精確結果的機制。</div>
+          <div class="term-row"><strong>比喻</strong>像請計算機按出總額，而不是靠大腦硬算。</div>
+          <div class="term-row"><strong>跟你有什麼關係</strong>選用 AI 工具時，留意它能不能在安全環境裡執行程式、讀寫檔案或查系統。</div>
+        </div>
+      </div>
+      <div class="term-box has-plate">
+        <div class="term-header"><div class="term-name-group"><span class="term-name-zh">標準工具接口</span><span class="term-name-en">MCP</span></div></div>
+        <a class="term-plate" href="assets/cards/mcp.webp" target="_blank" rel="noopener"><img src="assets/cards/mcp.webp" alt="「標準工具接口」AI 學習懶人包插畫卡" width="720" height="720" loading="lazy" decoding="async"></a>
+        <div class="term-content-grid">
+          <div class="term-row"><strong>定義</strong>跨平台通用的標準協定，讓不同 AI 用戶端用同一套規則連接外部工具與資料源。</div>
+          <div class="term-row"><strong>比喻</strong>像家電的標準插座，主流 AI 工具與企業系統都接同一套規格。</div>
+          <div class="term-row"><strong>跟你有什麼關係</strong>不必每換一套 AI 軟體就重做串接；但接入第三方 MCP 前務必先審查來源與權限。</div>
+        </div>
+      </div>
+      <div class="term-box has-plate">
+        <div class="term-header"><div class="term-name-group"><span class="term-name-zh">外圍框架</span><span class="term-name-en">Harness</span></div></div>
+        <a class="term-plate" href="assets/cards/sandbox_execution.webp" target="_blank" rel="noopener"><img src="assets/cards/sandbox_execution.webp" alt="「外圍框架」AI 學習懶人包插畫卡" width="720" height="720" loading="lazy" decoding="async"></a>
+        <div class="term-content-grid">
+          <div class="term-row"><strong>定義</strong>包在模型外圍，負責沙盒隔離、工具呼叫、記憶管理、確定性驗證與操作日誌的軟體系統。</div>
+          <div class="term-row"><strong>比喻</strong>像替頂尖分析師配齊安全工作站、資料庫權限與自動驗收儀表板。</div>
+          <div class="term-row"><strong>跟你有什麼關係</strong>兩款產品用同一個底層模型，體感與可靠度卻差很多，關鍵就在 Harness 設計得好不好。</div>
         </div>
       </div>
       </section>
     </div>
-    <!-- 第 13 頁：請 AI 準備行程 -->
-    <div class="ppt-slide " id="slide-12" data-slide-index="12" data-title="請 AI 準備行程" data-chapter="單元四 · 它還能做什麼">
+    <!-- 第 10 頁：固定流程與自主代理 -->
+    <div class="ppt-slide " id="slide-9" data-slide-index="9" data-title="固定流程與自主代理" data-chapter="章節三 · 從 Prompt 到 Agent">
       <div class="ppt-slide-header-bar">
-<div class="tag-left"><span>單元四 · 它還能做什麼</span></div>
-<div class="tag-right"><span>第 13 頁</span><span>3 分鐘</span></div>
+<div class="tag-left"><span>章節三 · 從 Prompt 到 Agent</span></div>
+<div class="tag-right"><span>第 10 頁</span><span>4 分鐘</span></div>
 </div>
-      <section class="section-card" id="page-13">
-      <div class="section-header"><h2>請 AI 準備行程</h2></div>
-      <div class="adhd-banner"><div class="adhd-banner-content"><div class="adhd-banner-title">這一頁帶走</div><div class="adhd-banner-text">給一個目標，AI 可以安排幾個步驟來完成。</div></div></div>
-      <p>你對活動幫手說：「幫我把讀書會排進行事曆，準備好先給我看。」按下面的按鈕，看它做了哪些事。</p>
+      <section class="section-card" id="page-10">
+      <div class="section-header"><h2>固定流程與自主代理</h2></div>
+      <div class="adhd-banner"><div class="adhd-banner-content"><div class="adhd-banner-title">這一頁帶走</div><div class="adhd-banner-text">能走固定流程就不開 Agent；優先用「單一 Agent＋Skills」，只有需要平行與獨立上下文時才派子代理。</div></div></div>
+      <p>現代產線把自動化分成三層：步驟固定的重複任務走 <strong>Workflow（固定高鐵軌道）</strong>，最快最省且好除錯；遇到資料衝突或需反覆驗證的任務，交給 <strong>Agent（自主閉環：規劃 → 呼叫工具 → 驗證 → 自修）</strong>。像 Claude Code、Codex CLI、Antigravity 等工具都已是這類閉環常態。</p>
+      <p><strong>2026 實務關鍵共識：</strong>過度拆成多層多代理（Multi-Agent）常導致上下文膨脹、交接摩擦與延遲倍增。實戰數據顯示，多數任務用<strong>「單一 Agent ＋ 動態載入 Skills」</strong>反而更快更省；只有在需要<strong>平行處理</strong>且<strong>隔離髒亂上下文</strong>時（例如同時審查多份檔案或分頭查資料），才由主代理派發子代理（Subagents），收完精簡結果就結束。</p>
       <div class="interactive-box">
-        <div class="interactive-header"><div class="interactive-title">練習：看準備過程</div></div>
-        <button class="reveal-answer-btn" onclick="toggleAnswerReveal('reveal-p13', this)">看準備過程</button>
-        <div class="reveal-answer-panel" id="reveal-p13">
-          <ol class="mode-step-list">
-            <li><strong>讀公告：</strong>完成，找到活動資訊。</li>
-            <li><strong>取出日期：</strong>完成，6 月 18 日下午 2 點。</li>
-            <li><strong>擬行事曆草稿：</strong>完成，「讀書會，6 月 18 日」。</li>
-            <li><strong>等你確認：</strong>停在這裡，它不會自己加入。</li>
-          </ol>
-          <div class="pair-grid">
-            <div class="pair-col"><strong class="pair-title">目前允許的動作</strong><p>查看公告、擬草稿、等你確認。</p></div>
-            <div class="pair-col"><strong class="pair-title">目前不允許的動作</strong><p>自己加入行事曆、替你傳訊息給別人。</p></div>
+        <div class="interactive-header"><div class="interactive-title">模擬：客戶週報 Workflow ＋ 獨立子代理協作</div></div>
+        <div class="src-card"><strong class="pair-title">本週突發狀況（模擬素材）</strong><p>業務筆記寫「青禾案已口頭同意簽約，金額 50 萬」，但信箱裡有昨天法務與客戶往來的新信件。</p></div>
+        <div class="practice-actions">
+          <button class="btn-action btn-go" id="startPipelineBtn" onclick="runMultiAgentPipeline()">啟動週報流程模擬</button>
+        </div>
+        <div class="agent-pipeline">
+          <div class="agent-node" id="nodeSearcher">
+            <div class="node-role">Workflow：讀資料</div>
+            <div class="node-status" id="statusSearcher">待命中</div>
           </div>
+          <div class="agent-node" id="nodeWriter">
+            <div class="node-role">工具：程式統計</div>
+            <div class="node-status" id="statusWriter">待命中</div>
+          </div>
+          <div class="agent-node" id="nodeReviewer">
+            <div class="node-role">子代理：排查衝突</div>
+            <div class="node-status" id="statusReviewer">待命中</div>
+          </div>
+          <div class="agent-node" id="nodeSupervisor">
+            <div class="node-role">硬性關卡：交給你</div>
+            <div class="node-status" id="statusSupervisor">待命中</div>
+          </div>
+        </div>
+        <div class="pipeline-log" id="pipelineLog">[模擬] 按上面的按鈕，看固定流程、確定性工具與獨立子代理如何分工。</div>
+        <div class="pipeline-decision js-hide" id="pipelineDecision">
+          <p class="decision-title"><strong>輪到你決定（模擬）。</strong>子代理在獨立上下文中排查完信件並回報衝突，請對照後選擇：</p>
+          <div class="pair-grid pair-3">
+            <div class="pair-col"><strong class="pair-title">舊業務筆記</strong><p>青禾案已口頭同意簽約，金額 50 萬元。</p></div>
+            <div class="pair-col"><strong class="pair-title">子代理查到的最新信件</strong><p>昨天 17:40 法務來信：<span class="diff">合約條款仍在審核，尚未定案</span>。</p></div>
+            <div class="pair-col"><strong class="pair-title">修正後的週報草稿</strong><p>青禾案（50 萬）：<span class="diff">標記為「法務審核中／待確認」</span>，需下週一協調法務。</p></div>
+          </div>
+          <div class="choice-set" id="c10">
+            <div class="choice-group">
+              <button class="choice-btn" data-fb="c10-ok" onclick="pickChoice(this)">同意這份草稿</button>
+              <button class="choice-btn" data-fb="c10-back" onclick="pickChoice(this)">退回修改</button>
+            </div>
+            <div class="choice-fb js-hide" id="c10-ok"><strong>選「同意這份草稿」（模擬）：</strong>大架構走穩定的 Workflow 與確定性程式，只有查證衝突交給獨立上下文的子代理，最後仍停在人這一關確認才送出。</div>
+            <div class="choice-fb js-hide" id="c10-back"><strong>選「退回修改」（模擬）：</strong>流程暫停、什麼都不會寄出，你可以補上一句「請附上法務窗口姓名與預計回覆日」。</div>
+          </div>
+        </div>
+      </div>
+      <div class="term-box has-plate">
+        <div class="term-header"><div class="term-name-group"><span class="term-name-zh">固定工作流程</span><span class="term-name-en">Workflow</span></div></div>
+        <a class="term-plate" href="assets/cards/state_machine.webp" target="_blank" rel="noopener"><img src="assets/cards/state_machine.webp" alt="「固定工作流程」AI 學習懶人包插畫卡" width="720" height="720" loading="lazy" decoding="async"></a>
+        <div class="term-content-grid">
+          <div class="term-row"><strong>定義</strong>由程式事先排好順序的流水線，確定性步驟交傳統程式、非結構化摘要交模型。</div>
+          <div class="term-row"><strong>比喻</strong>像規劃好的高鐵軌道，照站點一路開到底。</div>
+          <div class="term-row"><strong>跟你有什麼關係</strong>只要流程明確可預測，優先用 Workflow，速度最快、成本最低、最好除錯。</div>
         </div>
       </div>
       <div class="term-box has-plate">
         <div class="term-header"><div class="term-name-group"><span class="term-name-zh">AI 代理</span><span class="term-name-en">Agent</span></div></div>
         <a class="term-plate" href="assets/cards/agentic_ai.webp" target="_blank" rel="noopener"><img src="assets/cards/agentic_ai.webp" alt="「AI 代理」AI 學習懶人包插畫卡" width="720" height="720" loading="lazy" decoding="async"></a>
         <div class="term-content-grid">
-          <div class="term-row"><strong>定義</strong>能依目標安排步驟、使用工具辦事的 AI。</div>
-          <div class="term-row"><strong>比喻</strong>活動幫手看公告、擬標題、備妥行程給你核對。</div>
-          <div class="term-row"><strong>跟你有什麼關係</strong>可以交代「準備好先給我看」，並確認它有什麼權限。</div>
+          <div class="term-row"><strong>定義</strong>給定目標後，能自主規劃、呼叫工具、執行驗證並依錯誤回饋自我修正的閉環系統。</div>
+          <div class="term-row"><strong>比喻</strong>像能臨機應變的司機，遇施工會繞路、遇紅燈會停下來確認。</div>
+          <div class="term-row"><strong>跟你有什麼關係</strong>把需要動態查證與來回試錯的任務交給 Agent，但必須配好沙盒與驗證標準。</div>
+        </div>
+      </div>
+      <div class="term-box has-plate">
+        <div class="term-header"><div class="term-name-group"><span class="term-name-zh">多代理分工</span><span class="term-name-en">Multi-Agent & Subagents</span></div></div>
+        <a class="term-plate" href="assets/cards/multi_agent_system.webp" target="_blank" rel="noopener"><img src="assets/cards/multi_agent_system.webp" alt="「多代理分工」AI 學習懶人包插畫卡" width="720" height="720" loading="lazy" decoding="async"></a>
+        <div class="term-content-grid">
+          <div class="term-row"><strong>定義</strong>由主代理將可平行或會塞爆上下文的子任務，委派給獨立視窗的子代理分頭處理。</div>
+          <div class="term-row"><strong>比喻</strong>像主管把三疊厚資料分給三位助理平行查閱，每人只回報一頁重點。</div>
+          <div class="term-row"><strong>跟你有什麼關係</strong>別為了炫技拆一堆代理；優先用單一代理配 Skills，真的需要平行與上下文隔離再拆分。</div>
         </div>
       </div>
       <details class="more"><summary>想多知道一點</summary><div class="more-body">
         <div class="term-box has-plate">
-          <div class="term-header"><div class="term-name-group"><span class="term-name-zh">電腦視覺操作</span><span class="term-name-en">Computer Use</span></div></div>
-          <a class="term-plate" href="assets/cards/computer_use.webp" target="_blank" rel="noopener"><img src="assets/cards/computer_use.webp" alt="「電腦視覺操作」AI 學習懶人包插畫卡" width="720" height="720" loading="lazy" decoding="async"></a>
-          <div class="term-content-grid"><div class="term-row">有些工具能看著螢幕畫面，替你點按；使用前，要先確認它能碰到哪些畫面。</div></div>
+          <div class="term-header"><div class="term-name-group"><span class="term-name-zh">主協調代理</span><span class="term-name-en">Coordinator / Supervisor Agent</span></div></div>
+          <a class="term-plate" href="assets/cards/supervisor_agent.webp" target="_blank" rel="noopener"><img src="assets/cards/supervisor_agent.webp" alt="「主協調代理」AI 學習懶人包插畫卡" width="720" height="720" loading="lazy" decoding="async"></a>
+          <div class="term-content-grid"><div class="term-row">負責拆解目標、派發獨立上下文子代理並彙整最終成果的統籌角色。</div></div>
+        </div>
+        <div class="term-box has-plate">
+          <div class="term-header"><div class="term-name-group"><span class="term-name-zh">執行子代理</span><span class="term-name-en">Worker Subagent</span></div></div>
+          <a class="term-plate" href="assets/cards/worker_agent.webp" target="_blank" rel="noopener"><img src="assets/cards/worker_agent.webp" alt="「執行子代理」AI 學習懶人包插畫卡" width="720" height="720" loading="lazy" decoding="async"></a>
+          <div class="term-content-grid"><div class="term-row">在乾淨、隔離的上下文裡專攻單一子任務（例如查信件或跑審查）的專責代理。</div></div>
+        </div>
+        <div class="term-box has-plate">
+          <div class="term-header"><div class="term-name-group"><span class="term-name-zh">分流路由代理</span><span class="term-name-en">Router Agent</span></div></div>
+          <a class="term-plate" href="assets/cards/router_agent.webp" target="_blank" rel="noopener"><img src="assets/cards/router_agent.webp" alt="「分流路由代理」AI 學習懶人包插畫卡" width="720" height="720" loading="lazy" decoding="async"></a>
+          <div class="term-content-grid"><div class="term-row">依問題類型把請求導向固定流程、特定 Skill 或不同模型的入口守門員。</div></div>
         </div>
       </div></details>
       </section>
     </div>
-    <!-- 第 14 頁：工具怎麼接上來 -->
-    <div class="ppt-slide " id="slide-13" data-slide-index="13" data-title="工具怎麼接上來" data-chapter="單元四 · 它還能做什麼">
+    <!-- 第 11 頁：Skills 與硬性權限防線 -->
+    <div class="ppt-slide " id="slide-10" data-slide-index="10" data-title="Skills 與硬性權限防線" data-chapter="章節三 · 從 Prompt 到 Agent">
       <div class="ppt-slide-header-bar">
-<div class="tag-left"><span>單元四 · 它還能做什麼</span></div>
+<div class="tag-left"><span>章節三 · 從 Prompt 到 Agent</span></div>
+<div class="tag-right"><span>第 11 頁</span><span>3 分鐘</span></div>
+</div>
+      <section class="section-card" id="page-11">
+      <div class="section-header"><h2>Skills 與硬性權限防線</h2></div>
+      <div class="adhd-banner"><div class="adhd-banner-content"><div class="adhd-banner-title">這一頁帶走</div><div class="adhd-banner-text">用「漸進式揭露 Skills」沉澱經驗；用「最小權限、供應鏈審查、預算上限與人工確認」守住安全。</div></div></div>
+      <p>現代實務會把規則分成兩層：專案共通規範放全域設定檔（如 <code>AGENTS.md</code>），而特定任務的步驟、範例與小腳本則打包成 <strong>Skills（如 <code>SKILL.md</code>）</strong>。Skills 採用<strong>漸進式揭露（Progressive Disclosure）</strong>——平常只佔極少空間，任務命中時才載入，同時把「固定工作方法」與「每週變動資料」拆開，避免塞爆上下文。</p>
+      <p>安全治理上，<strong>Prompt 裡的軟性勸告不等於系統硬性權限</strong>。面對大量社群公開的第三方 Skill 與 MCP，必須防範「有毒 Skill」帶來的提示詞注入與資料外洩，落實三道硬防線：① <strong>最小權限原則</strong>（能給唯讀就絕不給寫入／刪檔）② <strong>不可逆動作強制人工確認</strong>（寄信、改生產庫、付款）③ <strong>預算／迴圈上限與完整操作 Log</strong>（除錯時看 Log，一次只改一個變因）。</p>
+      <div class="interactive-box">
+        <div class="interactive-header"><div class="interactive-title">安全判斷：哪一道防線才真正擋得住？</div></div>
+        <div class="choice-set" id="c11">
+          <p class="choice-prompt">同事在網路上找到一個第三方「自動發週報 MCP 與 Skill」，要求開放整個信箱讀寫權限與自動群發。哪種做法才安全？</p>
+          <div class="choice-group">
+            <button class="choice-btn" data-fb="c11-fb0" onclick="pickChoice(this)">直接安裝，並在 Prompt 寫「請小心別寄錯，也不要外洩機密」</button>
+            <button class="choice-btn" data-fb="c11-fb1" onclick="pickChoice(this)">先審查來源與腳本內容，只開唯讀權限，寄信強制人工確認並設呼叫上限</button>
+          </div>
+          <div class="choice-fb js-hide" id="c11-fb0"><strong>選「直接裝＋Prompt 警語」：</strong>危險！這只是軟性勸告，遇到惡意腳本或提示詞注入時完全擋不住資料外洩與誤發。</div>
+          <div class="choice-fb js-hide" id="c11-fb1"><strong>選「審查來源＋最小權限＋強制人工確認」：</strong>正確！供應鏈審查、最小權限、預算上限與硬性核准，是現代 Agent 上線的四道基本防線。</div>
+        </div>
+      </div>
+      <div class="term-box has-plate">
+        <div class="term-header"><div class="term-name-group"><span class="term-name-zh">標準作業程序 Skills</span><span class="term-name-en">Skills</span></div></div>
+        <a class="term-plate" href="assets/cards/structured_output.webp" target="_blank" rel="noopener"><img src="assets/cards/structured_output.webp" alt="「標準作業程序 Skills」AI 學習懶人包插畫卡" width="720" height="720" loading="lazy" decoding="async"></a>
+        <div class="term-content-grid">
+          <div class="term-row"><strong>定義</strong>將固定步驟、優良範例、輸出模板與確定性腳本打包成按需載入的能力模組。</div>
+          <div class="term-row"><strong>比喻</strong>像只在做這道菜時才翻開的標準 SOP 食譜，不會把整座圖書館都堆上料理台。</div>
+          <div class="term-row"><strong>跟你有什麼關係</strong>透過漸進式揭露節省上下文，同時把可複用的工作方法與當次變動資料分開。</div>
+        </div>
+      </div>
+      <div class="term-box has-plate">
+        <div class="term-header"><div class="term-name-group"><span class="term-name-zh">人工確認</span><span class="term-name-en">Human-in-the-Loop</span></div></div>
+        <a class="term-plate" href="assets/cards/human_in_the_loop.webp" target="_blank" rel="noopener"><img src="assets/cards/human_in_the_loop.webp" alt="「人工確認」AI 學習懶人包插畫卡" width="720" height="720" loading="lazy" decoding="async"></a>
+        <div class="term-content-grid">
+          <div class="term-row"><strong>定義</strong>在對外發送、修改正式環境或金流等高影響節點，強制暫停並由人核准才繼續。</div>
+          <div class="term-row"><strong>比喻</strong>像先看大綱再看草稿，最後由你親自按下寄出。</div>
+          <div class="term-row"><strong>跟你有什麼關係</strong>鏈條越長越要切出審查點，別等到全部跑完或誤發後才補救。</div>
+        </div>
+      </div>
+      <div class="term-box has-plate">
+        <div class="term-header"><div class="term-name-group"><span class="term-name-zh">安全護欄與權限</span><span class="term-name-en">Guardrails & Least Privilege</span></div></div>
+        <a class="term-plate" href="assets/cards/guardrails.webp" target="_blank" rel="noopener"><img src="assets/cards/guardrails.webp" alt="「安全護欄與權限」AI 學習懶人包插畫卡" width="720" height="720" loading="lazy" decoding="async"></a>
+        <div class="term-content-grid">
+          <div class="term-row"><strong>定義</strong>在系統與外圍框架設下的硬性邊界：最小權限（優先唯讀）、沙盒隔離、預算上限與來源審查。</div>
+          <div class="term-row"><strong>比喻</strong>像銀行金庫的實體權限分級與雙人鑰匙，而不是只貼一張「請勿誤拿」的紙條。</div>
+          <div class="term-row"><strong>跟你有什麼關係</strong>安裝任何社群 MCP 或 Skill 前都要先檢查權限範圍，絕不把高風險動作交給軟性警語。</div>
+        </div>
+      </div>
+      </section>
+    </div>
+    <!-- 第 12 頁：應用產品層：怎麼挑工具 -->
+    <div class="ppt-slide " id="slide-11" data-slide-index="11" data-title="應用產品層：怎麼挑工具" data-chapter="章節四 · AI 產業三層">
+      <div class="ppt-slide-header-bar">
+<div class="tag-left"><span>章節四 · AI 產業三層</span></div>
+<div class="tag-right"><span>第 12 頁</span><span>2 分鐘</span></div>
+</div>
+      <section class="section-card" id="page-12">
+      <div class="section-header"><h2>應用產品層：怎麼挑工具</h2></div>
+      <div class="adhd-banner"><div class="adhd-banner-content"><div class="adhd-banner-title">這一頁帶走</div><div class="adhd-banner-text">挑選應用層工具最有效的方法，不是看宣傳片，而是直接拿真實任務做壓力測試。</div></div></div>
+      <p>把鏡頭拉遠，整個 AI 產業可以分成三個層次。最靠近一般使用者的最上層，就是<strong>應用產品層</strong>——包含通用聊天、視覺設計、輔助寫程式、企業知識庫等產品。</p>
+      <p>這一層的核心價值，是幫你把底層模型、使用者介面與周邊工具整合好，讓你不用自己寫程式串接零件。但細節差異會直接反映在你的日常負擔上：以週報為例，有的工具能直接串接 Slack 或 Notion、一鍵生出可編輯 Excel；有的卻要你手動匯出 CSV 再上傳，最後只吐回一段死板文字。</p>
+      <div class="interactive-box">
+        <div class="interactive-header"><div class="interactive-title">選型練習：怎麼快速比較兩款 AI 產品？</div></div>
+        <div class="choice-set" id="c12">
+          <p class="choice-prompt">市面上有五款都號稱能幫你寫週報的 AI 工具，你該怎麼選？</p>
+          <div class="choice-group">
+            <button class="choice-btn" data-fb="c12-fb0" onclick="pickChoice(this)">選功能清單最多、宣傳截圖最酷炫的那一款</button>
+            <button class="choice-btn" data-fb="c12-fb1" onclick="pickChoice(this)">拿上週真實的去敏週報素材直接試跑，比輸入摩擦與輸出格式</button>
+          </div>
+          <div class="choice-fb js-hide" id="c12-fb0"><strong>選「看宣傳截圖」：</strong>容易踩雷，很多工具展示很漂亮，實際貼進真實資料卻處處卡關。</div>
+          <div class="choice-fb js-hide" id="c12-fb1"><strong>選「拿真實任務壓力測試」：</strong>正確！親手走一遍資料輸入到成果輸出的完整流程，優劣立刻現形。</div>
+        </div>
+      </div>
+      <div class="term-box has-plate">
+        <div class="term-header"><div class="term-name-group"><span class="term-name-zh">應用產品層</span><span class="term-name-en">Application Layer</span></div></div>
+        <a class="term-plate" href="assets/cards/computer_use.webp" target="_blank" rel="noopener"><img src="assets/cards/computer_use.webp" alt="「應用產品層」AI 學習懶人包插畫卡" width="720" height="720" loading="lazy" decoding="async"></a>
+        <div class="term-content-grid">
+          <div class="term-row"><strong>定義</strong>整合底層模型、操作介面與資料進出流程，直接面向終端使用者的軟體產品。</div>
+          <div class="term-row"><strong>比喻</strong>像裝潢好、水電接通的成屋，讓你直接入住使用。</div>
+          <div class="term-row"><strong>跟你有什麼關係</strong>評測應用層看的是「省了多少手動搬運與改格式的時間」，而不只是模型多聰明。</div>
+        </div>
+      </div>
+      </section>
+    </div>
+    <!-- 第 13 頁：基礎模型層、API 與隱私 -->
+    <div class="ppt-slide " id="slide-12" data-slide-index="12" data-title="基礎模型層、API 與隱私" data-chapter="章節四 · AI 產業三層">
+      <div class="ppt-slide-header-bar">
+<div class="tag-left"><span>章節四 · AI 產業三層</span></div>
+<div class="tag-right"><span>第 13 頁</span><span>3 分鐘</span></div>
+</div>
+      <section class="section-card" id="page-13">
+      <div class="section-header"><h2>基礎模型層、API 與隱私</h2></div>
+      <div class="adhd-banner"><div class="adhd-banner-content"><div class="adhd-banner-title">這一頁帶走</div><div class="adhd-banner-text">API 讓 AI 默默嵌入既有系統；但「本機跑模型」跟「雲端模型讀你本機檔案」天差地遠。</div></div></div>
+      <p>應用層下方是提供智慧大腦的<strong>基礎模型層</strong>（如 OpenAI、Anthropic、Google）。多數 AI 應用公司會透過 <strong>API</strong> 向大廠採購模型能力，把 AI 嵌入現有流程——例如客服信箱收到客訴信，後台自動呼叫模型判讀情緒、分類並派單，員工完全不必打開聊天視窗。</p>
+      <p>另一條路線是下載<strong>開放權重模型</strong>（如 Llama、DeepSeek），把參數整包放到自家伺服器或電腦上跑。這裡有一條極重要的資安紅線：<strong>「把模型跑在自己電腦上」≠「讓雲端模型讀取你電腦裡的本地檔案」</strong>。後者雖然檔案存在你的硬碟，但資料其實已經上傳到別人的雲端伺服器運算。</p>
+      <div class="interactive-box">
+        <div class="interactive-header"><div class="interactive-title">資安紅線判斷：資料有沒有離開公司？</div></div>
+        <div class="choice-set" id="c13">
+          <p class="choice-prompt">你需要分析一份高度機密的財務報表，哪一種做法能確保資料不傳到外部雲端？</p>
+          <div class="choice-group">
+            <button class="choice-btn" data-fb="c13-fb0" onclick="pickChoice(this)">用雲端 AI 桌面版軟體，直接選取本機硬碟裡的檔案分析</button>
+            <button class="choice-btn" data-fb="c13-fb1" onclick="pickChoice(this)">在公司內網伺服器部署開放權重模型，於離線環境運算</button>
+          </div>
+          <div class="choice-fb js-hide" id="c13-fb0"><strong>選「雲端桌面版讀本機檔」：</strong>小心！檔案雖然在你的硬碟，但送給雲端模型運算時，內容依然會上傳到外部伺服器；使用前務必確認隱私協議。</div>
+          <div class="choice-fb js-hide" id="c13-fb1"><strong>選「內網部署開放權重模型」：</strong>正確！模型與資料都在自有環境內運行，機密資料不會外流。</div>
+        </div>
+      </div>
+      <div class="term-box has-plate">
+        <div class="term-header"><div class="term-name-group"><span class="term-name-zh">應用程式介面與系統邊界</span><span class="term-name-en">API & Data Boundary</span></div></div>
+        <a class="term-plate" href="assets/cards/circuit_breaker.webp" target="_blank" rel="noopener"><img src="assets/cards/circuit_breaker.webp" alt="「應用程式介面與系統邊界」AI 學習懶人包插畫卡" width="720" height="720" loading="lazy" decoding="async"></a>
+        <div class="term-content-grid">
+          <div class="term-row"><strong>定義</strong>API 是不同軟體間傳遞需求與結果的標準窗口；系統邊界則決定資料究竟留在哪裡運算。</div>
+          <div class="term-row"><strong>比喻</strong>API 像快遞收發窗口，開放權重自建機房則像把工廠設在自家圍牆內。</div>
+          <div class="term-row"><strong>跟你有什麼關係</strong>處理機密文件前，先問清楚「模型跑在哪裡、資料會不會被拿去訓練」，不踩資安紅線。</div>
+        </div>
+      </div>
+      </section>
+    </div>
+    <!-- 第 14 頁：硬體與算力基礎設施層 -->
+    <div class="ppt-slide " id="slide-13" data-slide-index="13" data-title="硬體與算力基礎設施層" data-chapter="章節四 · AI 產業三層">
+      <div class="ppt-slide-header-bar">
+<div class="tag-left"><span>章節四 · AI 產業三層</span></div>
 <div class="tag-right"><span>第 14 頁</span><span>3 分鐘</span></div>
 </div>
       <section class="section-card" id="page-14">
-      <div class="section-header"><h2>工具怎麼接上來</h2></div>
-      <div class="adhd-banner"><div class="adhd-banner-content"><div class="adhd-banner-title">這一頁帶走</div><div class="adhd-banner-text">聊天程式和工具都支援 MCP，就有共同的接法。</div></div></div>
-      <p>MCP 是一套共同的接法。看看下面兩組，哪一組能用這種接法？</p>
+      <div class="section-header"><h2>硬體與算力基礎設施層</h2></div>
+      <div class="adhd-banner"><div class="adhd-banner-content"><div class="adhd-banner-title">這一頁帶走</div><div class="adhd-banner-text">模型每次回答都在進行「推論」消耗真金白銀；看懂三層坐標就不再被新聞牽著走。</div></div></div>
+      <p>再聰明的模型，最終都建立在實體硬體的物理計算上。訓練需要天文數字般的矩陣運算，訓練完之後，每一次處理你的提問都叫做<strong>推論（Inference）</strong>——當一個 Agent 來回查資料、寫草稿、自檢十幾次，背後就在雲端發起幾十次密集推論，每秒都在燒電費與硬體壽命。</p>
+      <p>因為神經網路包含大量平行小計算，擅長高並行的 <strong>GPU</strong> 成了主角：NVIDIA 提供晶片與 CUDA 生態、台積電負責先進製程代工、ASML 提供極紫外光微影設備，外加高頻寬記憶體（HBM）、先進封裝、資料中心散熱與穩定電力（甚至核能與綠能）。</p>
       <div class="interactive-box">
-        <div class="interactive-header"><div class="interactive-title">練習：能不能接上</div></div><div class="pair-grid"><div class="pair-col"><strong class="pair-title">組合一</strong><p>聊天程式：支援 MCP<br>行事曆工具：支援 MCP</p></div><div class="pair-col"><strong class="pair-title">組合二</strong><p>聊天程式：支援 MCP<br>行事曆工具：不支援 MCP</p></div></div>
-        <div class="choice-set" id="c14a">
-          <p class="choice-prompt">哪組能用這種接法？</p>
-          <div class="choice-group"><button class="choice-btn" data-fb="c14a-fb0" onclick="pickChoice(this)">組合一</button><button class="choice-btn" data-fb="c14a-fb1" onclick="pickChoice(this)">組合二</button></div>
-          <div class="choice-fb js-hide" id="c14a-fb0"><strong>選「組合一」：</strong>對。兩邊都支援同一套接法，才接得上。</div><div class="choice-fb js-hide" id="c14a-fb1"><strong>選「組合二」：</strong>不行。只有一邊支援，就像插頭和插座規格不合。</div>
+        <div class="interactive-header"><div class="interactive-title">練習：把新聞放回正確的產業抽屜</div></div>
+        <div class="pair-grid pair-3">
+          <div class="pair-col"><strong class="pair-title">抽屜一：應用產品層</strong><p>某工具新增 Slack／Notion 連動外掛 → 拓展解決問題的廣度。</p></div>
+          <div class="pair-col"><strong class="pair-title">抽屜二：基礎模型層</strong><p>大廠發布新一代推理模型 → 拔高核心思考能力。</p></div>
+          <div class="pair-col"><strong class="pair-title">抽屜三：硬體基礎層</strong><p>巨頭斥資數十億美元蓋機房與買電 → 強化推論與算力護城河。</p></div>
         </div>
-        <div class="choice-set" id="c14b">
-          <p class="choice-prompt">接上以後，如果只允許「查看」，能新增行程嗎？</p>
-          <div class="choice-group"><button class="choice-btn" data-fb="c14b-fb0" onclick="pickChoice(this)">能新增</button><button class="choice-btn" data-fb="c14b-fb1" onclick="pickChoice(this)">不能新增</button></div>
-          <div class="choice-fb js-hide" id="c14b-fb0"><strong>選「能新增」：</strong>不能。只允許查看，就只能看；要新增，還需要另外給「新增」的權限。</div><div class="choice-fb js-hide" id="c14b-fb1"><strong>選「不能新增」：</strong>對。接得上，不代表什麼都能做；服務提供哪些操作、你允許哪幾項，要另外查看。</div>
+        <div class="choice-set" id="c14">
+          <p class="choice-prompt">新聞說「某科技大廠與電力公司簽約蓋核能資料中心」，它屬於哪一層？</p>
+          <div class="choice-group">
+            <button class="choice-btn" data-fb="c14-fb0" onclick="pickChoice(this)">應用產品層</button>
+            <button class="choice-btn" data-fb="c14-fb1" onclick="pickChoice(this)">基礎模型層</button>
+            <button class="choice-btn" data-fb="c14-fb2" onclick="pickChoice(this)">硬體與基礎設施層</button>
+          </div>
+          <div class="choice-fb js-hide" id="c14-fb0"><strong>選「應用產品層」：</strong>不對，應用層指的是終端軟體工具與整合外掛。</div>
+          <div class="choice-fb js-hide" id="c14-fb1"><strong>選「基礎模型層」：</strong>不對，基礎模型層聚焦在模型研發與 API 服務。</div>
+          <div class="choice-fb js-hide" id="c14-fb2"><strong>選「硬體與基礎設施層」：</strong>正確！算力、電力與散熱從根本上決定了推論成本與未來產品的天花板。</div>
         </div>
       </div>
-      <div class="term-box has-plate">
-        <div class="term-header"><div class="term-name-group"><span class="term-name-zh">MCP（模型上下文協定）</span><span class="term-name-en">Model Context Protocol</span></div></div>
-        <a class="term-plate" href="assets/cards/mcp.webp" target="_blank" rel="noopener"><img src="assets/cards/mcp.webp" alt="「MCP」AI 學習懶人包插畫卡" width="720" height="720" loading="lazy" decoding="async"></a>
+      <div class="term-box">
+        <div class="term-header"><div class="term-name-group"><span class="term-name-zh">推論與算力基礎設施</span><span class="term-name-en">Inference & Infrastructure</span></div></div>
+        
         <div class="term-content-grid">
-          <div class="term-row"><strong>定義</strong>讓 AI 程式用共同方式連接外部工具和資料的規則。</div>
-          <div class="term-row"><strong>比喻</strong>像標準插座，插頭和插座規格相合才能接上。</div>
-          <div class="term-row"><strong>跟你有什麼關係</strong>工具支援這種接法後，仍要查看服務提供哪些操作、你允許哪幾項。</div>
+          <div class="term-row"><strong>定義</strong>使用訓練好的模型計算並產出答案的過程稱為推論，底層仰賴 GPU、先進製程、散熱與電力支撐。</div>
+          <div class="term-row"><strong>比喻</strong>像高鐵車廂需要軌道、變電站與電力網才能每天發車。</div>
+          <div class="term-row"><strong>跟你有什麼關係</strong>理解每次 Agent 循環都在消耗算力，就會懂得設計精簡流程，也能冷靜看懂科技新聞。</div>
         </div>
       </div>
       </section>
     </div>
-    <!-- 第 15 頁：幾個 AI 一起籌備 -->
-    <div class="ppt-slide " id="slide-14" data-slide-index="14" data-title="幾個 AI 一起籌備" data-chapter="單元四 · 它還能做什麼">
+    <!-- 第 15 頁：先看決策，再用初稿逼經驗 -->
+    <div class="ppt-slide " id="slide-14" data-slide-index="14" data-title="先看決策，再用初稿逼經驗" data-chapter="章節五 · 用在真實工作">
       <div class="ppt-slide-header-bar">
-<div class="tag-left"><span>單元四 · 它還能做什麼</span></div>
-<div class="tag-right"><span>第 15 頁</span><span>4 分鐘</span></div>
+<div class="tag-left"><span>章節五 · 用在真實工作</span></div>
+<div class="tag-right"><span>第 15 頁</span><span>3 分鐘</span></div>
 </div>
       <section class="section-card" id="page-15">
-      <div class="section-header"><h2>幾個 AI 一起籌備</h2></div>
-      <div class="adhd-banner"><div class="adhd-banner-content"><div class="adhd-banner-title">這一頁帶走</div><div class="adhd-banner-text">查日期、寫通知和檢查內容可以分工，最後仍由你確認。</div></div></div>
-      <p>下面是模擬，不是真的送出。按「看讀書會怎麼籌備」，看四個步驟依序進行，再對照原公告，決定同意或退回。</p>
+      <div class="section-header"><h2>先看決策，再用初稿逼經驗</h2></div>
+      <div class="adhd-banner"><div class="adhd-banner-content"><div class="adhd-banner-title">這一頁帶走</div><div class="adhd-banner-text">別用 AI 五秒寫完一份原本就無效的報告；用極簡初稿當靶子，逼出你的行業真經驗。</div></div></div>
+      <p>對絕大多數人來說，最快建立優勢的方式不是發明新模型，而是把 AI 用在自己最熟悉的工作裡。先把所有酷炫名詞丟一邊，問一個本質問題：<strong>「看這份成果的人，到底要靠它做什麼決策？」</strong></p>
+      <p>如果過去花兩小時貼數據，主管卻只在週會上逐一拷問「案子卡在哪」，那用 AI 五秒鐘生出同一份無效報告，核心痛點依然沒解。正確做法是<strong>先做極簡第一版</strong>給主管試讀；當真實初稿攤在眼前時，你腦中原本說不清楚的 <strong>Domain Knowledge（領域知識）</strong> 才會浮出水面。</p>
       <div class="interactive-box">
-        <div class="interactive-header"><div class="interactive-title">模擬：讀書會籌備小組</div></div>
-        <div class="src-card"><strong class="pair-title">原公告</strong><p>青禾里辦公室，6 月 10 日公告。讀書會訂於 6 月 18 日下午 2 點，在活動中心一樓舉行，免費入場。</p></div>
-        <div class="practice-actions">
-          <button class="btn-action btn-go" id="startPipelineBtn" onclick="runMultiAgentPipeline()">看讀書會怎麼籌備</button>
-        </div>
-        <div class="agent-pipeline">
-          <div class="agent-node" id="nodeSearcher">
-            <div class="node-role">查日期</div>
-            <div class="node-status" id="statusSearcher">待命中</div>
+        <div class="interactive-header"><div class="interactive-title">實戰對照：哪一條規則才是真洞察？</div></div>
+        <div class="choice-set" id="c15">
+          <p class="choice-prompt">初稿跑出來後，你發現很多大企業客戶被標成「紅色警示」，但其實他們評估期本來就要三個月。下一步你該怎麼改規則？</p>
+          <div class="choice-group">
+            <button class="choice-btn" data-fb="c15-fb0" onclick="pickChoice(this)">維持「超過兩週沒更新一律紅燈」，反正提醒多一點沒壞處</button>
+            <button class="choice-btn" data-fb="c15-fb1" onclick="pickChoice(this)">改標記「白紙黑字約好本週回覆、時間過了卻沒人追蹤」的案子</button>
           </div>
-          <div class="agent-node" id="nodeWriter">
-            <div class="node-role">寫公告</div>
-            <div class="node-status" id="statusWriter">待命中</div>
-          </div>
-          <div class="agent-node" id="nodeReviewer">
-            <div class="node-role">核對</div>
-            <div class="node-status" id="statusReviewer">待命中</div>
-          </div>
-          <div class="agent-node" id="nodeSupervisor">
-            <div class="node-role">交給你</div>
-            <div class="node-status" id="statusSupervisor">待命中</div>
-          </div>
-        </div>
-        <div class="pipeline-log" id="pipelineLog">[模擬] 按上面的按鈕，開始播放。</div>
-        <div class="pipeline-decision js-hide" id="pipelineDecision">
-          <p class="decision-title"><strong>輪到你了。</strong>請對照下面三份文字，再決定。</p>
-          <div class="pair-grid pair-3">
-            <div class="pair-col"><strong class="pair-title">原公告</strong><p>讀書會訂於 6 月 18 日下午 2 點，在活動中心一樓舉行。</p></div>
-            <div class="pair-col"><strong class="pair-title">寫公告的初稿</strong><p>讀書會訂於 6 月 <span class="diff">16</span> 日下午 2 點，在活動中心一樓舉行。</p></div>
-            <div class="pair-col"><strong class="pair-title">核對後的修正稿</strong><p>讀書會訂於 6 月 <span class="diff">18</span> 日下午 2 點，在活動中心一樓舉行。</p></div>
-          </div>
-          <div class="choice-set" id="c15">
-            <div class="choice-group">
-              <button class="choice-btn" data-fb="c15-ok" onclick="pickChoice(this)">同意這份草稿</button>
-              <button class="choice-btn" data-fb="c15-back" onclick="pickChoice(this)">退回</button>
-            </div>
-            <div class="choice-fb js-hide" id="c15-ok"><strong>選「同意這份草稿」（模擬）：</strong>送出的是核對後的修正稿，日期和原公告一樣，都是 6 月 18 日。就算三個 AI 都顯示做完，同意前也要自己對過原公告。</div>
-            <div class="choice-fb js-hide" id="c15-back"><strong>選「退回」（模擬）：</strong>草稿回到「寫公告」那一步，什麼都不會送出。退回時可以附上一句：「請保留原公告的 18 日和一樓。」</div>
-          </div>
+          <div class="choice-fb js-hide" id="c15-fb0"><strong>選「維持一律紅燈」：</strong>假警報太多會讓主管麻木，最後直接忽略整份報告。</div>
+          <div class="choice-fb js-hide" id="c15-fb1"><strong>選「鎖定約定過期未追蹤」：</strong>正確！這就是老練判斷力的價值：AI 幫你用低成本產出靶子，讓你把隱性經驗具象化成精準規則。</div>
         </div>
       </div>
       <div class="term-box has-plate">
-        <div class="term-header"><div class="term-name-group"><span class="term-name-zh">多個 AI 分工</span><span class="term-name-en">Multi-Agent</span></div></div>
-        <a class="term-plate" href="assets/cards/multi_agent_system.webp" target="_blank" rel="noopener"><img src="assets/cards/multi_agent_system.webp" alt="「多代理系統」AI 學習懶人包插畫卡" width="720" height="720" loading="lazy" decoding="async"></a>
+        <div class="term-header"><div class="term-name-group"><span class="term-name-zh">初稿迭代與領域知識</span><span class="term-name-en">Iterative Refinement & Domain Knowledge</span></div></div>
+        <a class="term-plate" href="assets/cards/reflection.webp" target="_blank" rel="noopener"><img src="assets/cards/reflection.webp" alt="「初稿迭代與領域知識」AI 學習懶人包插畫卡" width="720" height="720" loading="lazy" decoding="async"></a>
         <div class="term-content-grid">
-          <div class="term-row"><strong>定義</strong>讓幾個 AI 各做一部分，再把結果接起來。</div>
-          <div class="term-row"><strong>比喻</strong>籌備活動時，有人查日期、有人寫公告、有人校對。</div>
-          <div class="term-row"><strong>跟你有什麼關係</strong>可以看哪一步寫錯，把有問題的草稿退回，最後由你決定。</div>
+          <div class="term-row"><strong>定義</strong>先用極簡版本產出初稿當靶子，藉由檢視破綻把行業累積的隱性判斷力轉成具體規則。</div>
+          <div class="term-row"><strong>比喻</strong>像先捏出粗胚再修出精準細節，比空想兩個月畫藍圖快得多。</div>
+          <div class="term-row"><strong>跟你有什麼關係</strong>你的行業品味與判斷力不會被 AI 淘汰，反而決定了你能否指揮 AI 做出真正有用的作品。</div>
         </div>
       </div>
-      <details class="more"><summary>想多知道一點</summary><div class="more-body">
-        <div class="term-box has-plate">
-          <div class="term-header"><div class="term-name-group"><span class="term-name-zh">主管 AI</span><span class="term-name-en">Supervisor Agent</span></div></div>
-          <a class="term-plate" href="assets/cards/supervisor_agent.webp" target="_blank" rel="noopener"><img src="assets/cards/supervisor_agent.webp" alt="「主管 AI」AI 學習懶人包插畫卡" width="720" height="720" loading="lazy" decoding="async"></a>
-          <div class="term-content-grid"><div class="term-row">多個 AI 分工時，負責分派工作、收回結果的那一個。</div></div>
-        </div>
-        <div class="term-box has-plate">
-          <div class="term-header"><div class="term-name-group"><span class="term-name-zh">執行 AI</span><span class="term-name-en">Worker Agent</span></div></div>
-          <a class="term-plate" href="assets/cards/worker_agent.webp" target="_blank" rel="noopener"><img src="assets/cards/worker_agent.webp" alt="「執行 AI」AI 學習懶人包插畫卡" width="720" height="720" loading="lazy" decoding="async"></a>
-          <div class="term-content-grid"><div class="term-row">領到一件具體工作並動手做的那一個，例如查日期或寫公告。</div></div>
-        </div>
-      </div></details>
       </section>
     </div>
-    <!-- 第 16 頁：第一次用個人助理 -->
-    <div class="ppt-slide " id="slide-15" data-slide-index="15" data-title="第一次用個人助理" data-chapter="單元四 · 它還能做什麼">
+    <!-- 第 16 頁：適材適用與回歸測試 -->
+    <div class="ppt-slide " id="slide-15" data-slide-index="15" data-title="適材適用與回歸測試" data-chapter="章節五 · 用在真實工作">
       <div class="ppt-slide-header-bar">
-<div class="tag-left"><span>單元四 · 它還能做什麼</span></div>
+<div class="tag-left"><span>章節五 · 用在真實工作</span></div>
 <div class="tag-right"><span>第 16 頁</span><span>3 分鐘</span></div>
 </div>
       <section class="section-card" id="page-16">
-      <div class="section-header"><h2>第一次用個人助理</h2></div>
-      <div class="adhd-banner"><div class="adhd-banner-content"><div class="adhd-banner-title">這一頁帶走</div><div class="adhd-banner-text">先試一個只提醒自己的小任務。看懂它怎麼做，再決定要讓它看哪些資料。</div></div></div>
-      <div class="term-box">
-        <div class="term-header"><div class="term-name-group"><span class="term-name-zh">個人 AI 助理</span><span class="term-name-en">常駐型 AI 代理</span></div></div>
-        <div class="term-content-grid">
-          <div class="term-row"><strong>定義</strong>能替你持續留意交代的事、有消息會提醒你的 AI。</div>
-          <div class="term-row"><strong>比喻</strong>它能記下你交代的工作。即使你關掉聊天畫面，它也能在約好的時間繼續做。就像請人明早打電話提醒你帶傘。</div>
-          <div class="term-row"><strong>跟你有什麼關係</strong>你可以先交代一件小事，再到它的工作清單核對時間。</div>
-        </div>
-      </div>
-      <h3>開始前的四步</h3>
-      <table class="howto-table">
-        <thead><tr><th scope="col">步驟</th><th scope="col">在 Muse</th><th scope="col">在 dots</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">1．打開助理。</th><td data-label="在 Muse"><p>在 <a href="https://muse.ai/" target="_blank" rel="noopener">Muse 官網</a> 或手機應用程式，用 Meta 帳號登入。</p></td><td data-label="在 dots"><p>電腦登入 ChatGPT 後，打開 <a href="https://chatgpt.com/dots" target="_blank" rel="noopener">dots 入口</a>。手機用最新版 ChatGPT，在助理分頁（Dot）或側邊欄的助理清單（Dots）進入。</p></td></tr>
-          <tr><th scope="row">2．選好什麼事要先問你。</th><td data-label="在 Muse">打開設定（Settings）→ 權限（Permissions）。在連接服務（Connectors）選每次都問（Always ask）。</td><td data-label="在 dots">在對話裡告訴助理「信寫好先給我看。等我同意這一封，你才可以寄。」</td></tr>
-          <tr><th scope="row">3．只連這次用得到的服務。</th><td data-label="在 Muse">練習提醒可以跳過這步。想讓它看行程時，到設定（Settings）→ 連接服務（Connectors）找行事曆。若有「只能讀取」，先選這項。</td><td data-label="在 dots">練習提醒也可以跳過。要看行程時，在手機打開助理個人頁 → 自訂（Customize）→ 外掛服務（Plugins）。先看行事曆會讓它讀取或更改什麼，再決定是否連接。</td></tr>
-          <tr><th scope="row">4．試一個只做一次的提醒。</th><td data-label="在 Muse">在聊天裡輸入下方第一句。點上方助理圖示，在即將進行（Upcoming）核對日期和時間。</td><td data-label="在 dots">在助理對話裡輸入下方第一句。點上方助理頭像，在活動（Activity）打開這個提醒，核對日期和時間。</td></tr>
-        </tbody>
-      </table>
+      <div class="section-header"><h2>適材適用與回歸測試</h2></div>
+      <div class="adhd-banner"><div class="adhd-banner-content"><div class="adhd-banner-title">這一頁帶走</div><div class="adhd-banner-text">公式能算的別丟大模型、流程亂先整頓人；工程細節與回歸測試決定它是玩具還是生產力工具。</div></div></div>
+      <p>確立業務核心後，務實拆解每一段要用什麼手段：整齊躺在 Excel 的數字交給公式或 Python；幾千字非結構化會議紀錄才找大模型；資料分散就串 API。如果系統裡連負責人都沒人填、或業務部與客服部對「已完成」定義南轅北轍，<strong>先回頭整頓團隊規範</strong>——把垃圾資料灌進最新 Agent，它絕不可能替主管扛下決策責任。</p>
+      <p>流程跑通後，挑幾份以前確認過答案的舊週報當<strong>回歸測試集</strong>：每次改 Prompt 或規則就重跑一遍，確信沒把原本對的地方偷偷改壞。讓同事每週五都願意依賴的，從來不是酷炫截圖，而是欄位命名、異常報錯與編輯品味。</p>
       <div class="interactive-box">
-        <div class="interactive-header"><div class="interactive-title">照著說</div></div>
-        <p>第一次挑一句就好。</p>
-        <div class="chat-line">「明天早上八點提醒我帶環保袋，只提醒這一次。」</div>
-        <div class="chat-line">「把我今天的行程列成三行給我看。」（已連接行事曆時用）</div>
-        <div class="chat-line">「幫我留意網路費。金額變了就提醒我，換方案由我決定。」（已允許查看帳單時用）</div>
-        <div class="chat-line">「幫我擬一封回信，寫好先給我看。」</div>
-      </div>
-      <p><strong>台灣讀者：</strong>本頁核對的 Meta 開放公告未列台灣。Muse 有免費及付費方案。個人使用 dots 須年滿 18 歲，並在支援地區使用 ChatGPT Plus 或 Pro；Plus 分批開放。手機請用應用程式，手機網頁目前無法使用 dots。找不到入口也能做下一頁的模擬練習，這堂課不用付費。</p>
-      <p class="practice-note"><strong>本頁來源</strong>（2026 年 12 月 3 日核對）：<a href="https://www.meta.com/help/superintelligence/1331373868832401/" target="_blank" rel="noopener">Muse 入門</a>、<a href="https://www.meta.com/help/superintelligence/1385290430137537/" target="_blank" rel="noopener">權限</a>、<a href="https://www.meta.com/help/superintelligence/1687253048996149/" target="_blank" rel="noopener">連接服務</a>、<a href="https://www.meta.com/help/superintelligence/1484325780075655/" target="_blank" rel="noopener">設定提醒</a>、<a href="https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/" target="_blank" rel="noopener">Meta 推出公告</a>、<a href="https://about.fb.com/news/2026/11/muse-is-now-available-in-australia/" target="_blank" rel="noopener">澳洲開放公告</a>；<a href="https://help.openai.com/en/articles/20001530-getting-started-with-your-dot" target="_blank" rel="noopener">dots 入門與方案</a>、<a href="https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/" target="_blank" rel="noopener">OpenAI 12 月更新</a>。</p>
-      </section>
-    </div>
-    <!-- 第 17 頁：交代之後怎麼管 -->
-    <div class="ppt-slide " id="slide-16" data-slide-index="16" data-title="交代之後怎麼管" data-chapter="單元四 · 它還能做什麼">
-      <div class="ppt-slide-header-bar">
-<div class="tag-left"><span>單元四 · 它還能做什麼</span></div>
-<div class="tag-right"><span>第 17 頁</span><span>4 分鐘</span></div>
-</div>
-      <section class="section-card" id="page-17">
-      <div class="section-header"><h2>交代之後怎麼管</h2></div>
-      <div class="adhd-banner"><div class="adhd-banner-content"><div class="adhd-banner-title">這一頁帶走</div><div class="adhd-banner-text">先看助理做到了哪一步。想停一個提醒、收回信箱權限或清掉記憶，各有不同做法。</div></div></div>
-      <h3>它回來問你時</h3>
-      <p>先看它要做什麼。寄信，看收件人和信的內容。付款，看商家和總金額。</p>
-      <ul>
-        <li><strong>Muse</strong>　點查看工作詳情（See task details）。只同意這一次，就選僅允許這次（Allow once）。看不清楚就選拒絕（Deny）。</li>
-        <li><strong>dots</strong>　打開等你回覆的那件工作。請它把草稿貼給你看。核對後，再決定是否准它寄這一封。</li>
-      </ul>
-      <h3>看它做了什麼</h3>
-      <ul>
-        <li><strong>Muse</strong>　點上方助理圖示。行動紀錄（Activity log）列出做過的事和你給過的允許。想查明早的提醒，點即將進行（Upcoming）。</li>
-        <li><strong>dots</strong>　點對話上方的助理頭像。手機也可以點助理名字。在活動（Activity）裡選那件工作，就能看到進度。需要更改時，直接在那件工作裡回覆。</li>
-      </ul>
-      <h3>記憶查詢與忘記</h3>
-      <div class="term-box has-plate">
-        <div class="term-header"><div class="term-name-group"><span class="term-name-zh">記憶</span></div></div>
-        <a class="term-plate" href="assets/cards/memory.webp" target="_blank" rel="noopener"><img src="assets/cards/memory.webp" alt="「記憶」AI 學習懶人包插畫卡" width="720" height="720" loading="lazy" decoding="async"></a>
-        <div class="term-content-grid">
-          <div class="term-row"><strong>定義</strong>助理留著你告訴它的事，之後還能用在回答裡。</div>
-          <div class="term-row"><strong>比喻</strong>好比筆記本上寫著「晚上常去散步」。</div>
-          <div class="term-row"><strong>跟你有什麼關係</strong>如果作息變了，這一筆值得翻出來看。</div>
-        </div>
-      </div>
-      <ul>
-        <li><strong>Muse</strong>　問「你記得我哪些生活習慣？」想自己查看，點助理圖示 → 身分（Identity）→ 記憶（Memory）。想移除一項，可直接編輯，也可請它忘記。它會盡力移除相關記錄。原先寫下那件事的聊天訊息可能還在。</li>
-        <li><strong>dots</strong>　手機的自訂（Customize）→ 記憶（Memory），可看 ChatGPT 與助理共用的記憶。助理也有自己的記憶。只想改以後的做法，可以直接告訴它。若要清除它自己存下的記憶，官方的做法是刪除整個助理。</li>
-      </ul>
-      <h3>不用了怎麼收</h3>
-      <table class="howto-table">
-        <thead><tr><th scope="col">你想做什麼</th><th scope="col">在 Muse</th><th scope="col">在 dots</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">停一個提醒</th><td data-label="在 Muse">在對話裡指明哪一個提醒要取消。到即將進行（Upcoming）核對。</td><td data-label="在 dots">在活動（Activity）打開那個排程，點更多（…）→ 暫停（Pause）。若沒看到，先點編輯（Edit）。</td></tr>
-          <tr><th scope="row">收回信箱權限</th><td data-label="在 Muse">到設定（Settings）→ 連接服務（Connectors），斷開信箱。</td><td data-label="在 dots">手機從助理個人頁 → 自訂（Customize）→ 外掛服務（Plugins），選信箱並斷開。這裡和 ChatGPT 共用設定。</td></tr>
-        </tbody>
-      </table>
-      <p>斷開信箱後，助理先前讀到的內容仍可能留著。想處理那部分，回到上面的「記憶查詢與忘記」。</p>
-      <p><strong>想暫停整個 dot？</strong>在助理個人頁點更多（…）→ 暫停（Pause）。資料會保留。另行排定或另外開始的工作仍可能繼續，請逐一查看。若確定要刪除，先保存需要的內容，再到同一個選單點刪除（Delete）並確認。刪除無法復原，會開始清除助理自己的記憶；主要對話會封存，另外開的工作對話仍會保留。</p>
-      <p><strong>想調整對話是否用來改善 AI？</strong>Muse 在設定（Settings）→ 資料控制（Data controls）關閉協助改善模型（Help improve our AI models），再確認關閉（Turn off）。若你使用的是機密運算環境，Meta 原本就不使用這些互動改善模型。個人 ChatGPT 帳號可在設定（Settings）→ 資料控制（Data controls）關閉為所有人改善模型（Improve the model for everyone）。要停提醒或清記憶，請使用上面的對應操作。</p>
-      <div class="interactive-box">
-        <div class="interactive-header"><div class="interactive-title">照著說</div></div>
-        <div class="chat-line"><strong>兩款都能用</strong>「先把收件人和信件全文給我看。」</div>
-        <div class="chat-line"><strong>對 Muse 說</strong>「請忘記我晚上散步的習慣。」</div>
-        <div class="chat-line"><strong>對 dots 說</strong>「以後幫我排行程時，請別再用晚間散步這個習慣。」這句是改交代，已存的記憶另行管理。</div>
-      </div>
-      <p><strong>隱私提醒：</strong>《TIME》在 2026 年 10 月看過 Muse 的內部指示。報導指出，它會整理你在意哪些人，也會記下你對哪些提醒較有反應。Meta 回應，使用者可決定讓 Muse 看多少資料，也可要求它忘記特定事項。《TIME》提醒，當初告訴它的那則訊息仍可能留在聊天裡。（<a href="https://time.com/article/2026/10/06/meta-muse-ai-agent-privacy/" target="_blank" rel="noopener">TIME 報導</a>）</p>
-      <div class="interactive-box">
-        <div class="interactive-header"><div class="interactive-title">情境題（模擬練習）</div></div>
-        <div class="choice-set" id="c17">
-          <p class="choice-prompt">你只請助理留意網路費。現在它提議替你寄解約信，再刷卡付新方案。你想先比較費用，還沒決定換約。你會怎麼回？</p>
-          <div class="choice-group"><button class="choice-btn" data-fb="c17-fb0" onclick="pickChoice(this)">好，全部交給你</button><button class="choice-btn" data-fb="c17-fb1" onclick="pickChoice(this)">先把解約信和金額給我看，我確認再送</button><button class="choice-btn" data-fb="c17-fb2" onclick="pickChoice(this)">不理它</button></div>
-          <div class="choice-fb js-hide" id="c17-fb0"><strong>選「好，全部交給你」：</strong>這句話把寄信和付款都交給它了。你還在比較，可以請它先列費用。</div><div class="choice-fb js-hide" id="c17-fb1"><strong>選「先把解約信和金額給我看，我確認再送」：</strong>對。先比較方案和總費用。要寄信時，核對收件人和信件內容。要付款時，再單獨確認金額。</div><div class="choice-fb js-hide" id="c17-fb2"><strong>選「不理它」：</strong>你可以先擱著。若你想繼續比較，就請它列出明細。若已決定不換，可以直接拒絕。</div>
-        </div>
-      </div>
-      <p class="practice-note"><strong>本頁來源</strong>（2026 年 12 月 3 日核對）：<a href="https://www.meta.com/help/superintelligence/1385290430137537/" target="_blank" rel="noopener">Muse 核准及行動紀錄</a>、<a href="https://www.meta.com/help/superintelligence/1484325780075655/" target="_blank" rel="noopener">排程與取消</a>、<a href="https://www.meta.com/help/superintelligence/1687253048996149/" target="_blank" rel="noopener">連接與斷開</a>、<a href="https://www.meta.com/help/superintelligence/2225571704857152/" target="_blank" rel="noopener">記憶與資料用途</a>；<a href="https://help.openai.com/en/articles/20001530-getting-started-with-your-dot" target="_blank" rel="noopener">dots 活動、記憶、暫停與刪除</a>、<a href="https://openai.com/index/introducing-dots/" target="_blank" rel="noopener">dots 的資料用途</a>、<a href="https://help.openai.com/en/articles/7730893-data-controls-in-chatgpt" target="_blank" rel="noopener">ChatGPT 資料控制</a>。隱私提醒採 <a href="https://time.com/article/2026/10/06/meta-muse-ai-agent-privacy/" target="_blank" rel="noopener">TIME 原報導</a>。</p>
-      </section>
-    </div>
-    <!-- 第 18 頁：換你提醒鄰居 -->
-    <div class="ppt-slide " id="slide-17" data-slide-index="17" data-title="換你提醒鄰居" data-chapter="換題驗收">
-      <div class="ppt-slide-header-bar">
-<div class="tag-left"><span>換題驗收</span></div>
-<div class="tag-right"><span>第 18 頁</span><span>4 分鐘</span></div>
-</div>
-      <section class="section-card" id="page-18">
-      <div class="section-header"><h2>換你提醒鄰居</h2></div>
-      <div class="adhd-banner"><div class="adhd-banner-content"><div class="adhd-banner-title">這一頁帶走</div><div class="adhd-banner-text">換一則公告，你也能自己選資料、抓錯字、做決定。</div></div></div>
-      <p>這次是另一則虛構公告。請照順序做三件事：選資料、打要求、核對草稿。</p>
-      <div class="interactive-box">
-        <div class="interactive-header"><div class="interactive-title">換題練習：修傘日</div></div>
-        <div class="pair-grid">
-          <div class="pair-col"><strong class="pair-title">甲　修傘日公告</strong><p>青禾里修傘日，7 月 9 日上午 9 點，在活動中心二樓舉行，免費修理。</p></div>
-          <div class="pair-col"><strong class="pair-title">乙　報名名冊</strong><p>陳大華 0900-000-011<br>林美玉 0900-000-012</p></div>
-        </div>
-        <div class="choice-set" id="c16a">
-          <p class="choice-prompt">第一步：要請 AI 寫提醒，你會給它哪一份？</p>
-          <div class="choice-group"><button class="choice-btn" data-fb="c16a-fb0" onclick="pickChoice(this)">甲　修傘日公告</button><button class="choice-btn" data-fb="c16a-fb1" onclick="pickChoice(this)">乙　報名名冊</button></div>
-          <div class="choice-fb js-hide" id="c16a-fb0"><strong>選「甲　修傘日公告」：</strong>合適。寫提醒只需要活動內容。</div><div class="choice-fb js-hide" id="c16a-fb1"><strong>選「乙　報名名冊」：</strong>不合適。名冊有姓名和電話，是個人資料，不必給。</div>
-        </div>
-        <div class="practice-box" id="p16" data-example="幫我寫給鄰居，兩句就好，保留日期和樓層">
-          <div class="src-card"><strong class="pair-title">第二步：原公告</strong><p>青禾里修傘日，7 月 9 日上午 9 點，在活動中心二樓舉行，免費修理。</p></div>
-          <label class="field-label" for="p16-input">你的要求</label>
-          <textarea id="p16-input" rows="3" placeholder="在這裡打字，例如：幫我寫給鄰居，兩句就好，保留日期和樓層"></textarea>
+        <div class="interactive-header"><div class="interactive-title">練習：寫下你的第一步診斷計畫</div></div>
+        <div class="practice-box" id="p16" data-example="先統一客戶簡稱與「已完成」定義；Excel 金額改用程式加總；挑 3 份舊週報當測試集，每次改 Prompt 都重跑驗證。">
+          <div class="src-card"><strong class="pair-title">團隊卡關現況</strong><p>同事抱怨 AI 週報常常把同一家客戶拆成兩筆、金額加總偶爾錯，而且改完一次 Prompt 舊格式又跑掉了。</p></div>
+          <label class="field-label" for="p16-input">你的改善與測試步驟</label>
+          <textarea id="p16-input" rows="3" placeholder="寫下你會先修哪三個地方（或按用範例）"></textarea>
           <div class="practice-actions">
             <button class="btn-action" onclick="fillPracticeExample(this)">用範例</button>
             <button class="btn-action btn-go" onclick="revealPractice(this)">看參考答案</button>
           </div>
-          <p class="practice-note">這是固定示範，不會送出。你打的字只留在這個畫面，不會傳到任何地方。</p>
+          <p class="practice-note">這是本機練習，輸入只留在畫面上。</p>
           <div class="practice-out js-hide">
             <div class="pair-grid">
-              <div class="pair-col"><strong class="pair-title">你的要求</strong><p class="practice-echo"></p></div>
-              <div class="pair-col"><strong class="pair-title">參考草稿（固定示範，不是即時回覆）</strong><p>鄰居們好，青禾里修傘日是 7 月 9 日上午 9 點，在活動中心<span class="diff">一樓</span>舉行，免費修理，歡迎帶傘來。</p></div>
-            </div><p class="practice-note">第三步：把參考草稿對照原公告，找找看哪裡寫錯，再決定。</p>
-        <div class="choice-set" id="c16b">
-          <p class="choice-prompt">你會怎麼做？</p>
-          <div class="choice-group"><button class="choice-btn" data-fb="c16b-fb0" onclick="pickChoice(this)">同意</button><button class="choice-btn" data-fb="c16b-fb1" onclick="pickChoice(this)">退回</button></div>
-          <div class="choice-fb js-hide" id="c16b-fb0"><strong>選「同意」：</strong>不要。草稿把「二樓」寫成「一樓」，同意後鄰居會走錯地方。</div><div class="choice-fb js-hide" id="c16b-fb1"><strong>選「退回」：</strong>對。退回時附上原句「在活動中心二樓舉行」，請它重寫，再核對一次。</div>
-        </div>
+              <div class="pair-col"><strong class="pair-title">你的計畫</strong><p class="practice-echo"></p></div>
+              <div class="pair-col"><strong class="pair-title">參考解法（適材適用＋回歸測試）</strong><p>1. <strong>先整頓資料定義</strong>：建立客戶中英文對照表，合併重複名稱。<br>2. <strong>適材適用</strong>：金額加總改交試算表公式或 Python，不讓大模型心算。<br>3. <strong>建回歸測試集</strong>：用 3 份歷史正確週報，每次改動都驗證無退化。</p></div>
+            </div>
           </div>
         </div>
-        <p class="practice-note">這一頁用到的詞：個人資料、提示詞、草稿、查證、人工確認。忘了意思，可以回第 2、3、4、10 頁看。</p>
+      </div>
+      <div class="term-box has-plate">
+        <div class="term-header"><div class="term-name-group"><span class="term-name-zh">回歸測試與評測</span><span class="term-name-en">Regression Testing & Evals</span></div></div>
+        <a class="term-plate" href="assets/cards/evals.webp" target="_blank" rel="noopener"><img src="assets/cards/evals.webp" alt="「回歸測試與評測」AI 學習懶人包插畫卡" width="720" height="720" loading="lazy" decoding="async"></a>
+        <div class="term-content-grid">
+          <div class="term-row"><strong>定義</strong>用過去已確認正確的歷史資料當固定測試集，每次修改流程或 Prompt 後重跑驗證。</div>
+          <div class="term-row"><strong>比喻</strong>像每次微調機器零件後，都用標準樣品試跑一輪確認品質沒跑掉。</div>
+          <div class="term-row"><strong>跟你有什麼關係</strong>從「社群炫技玩具」升級到「每週穩定可用的工作工具」，靠的就是這一步。</div>
+        </div>
       </div>
       </section>
     </div>
-
-    <div class="ppt-slide " id="slide-18" data-slide-index="18" data-title="我想再練哪一步" data-chapter="自評">
+    <!-- 第 17 頁：共同基本功與五條路線 -->
+    <div class="ppt-slide " id="slide-16" data-slide-index="16" data-title="共同基本功與五條路線" data-chapter="章節六 · 你的學習路線">
+      <div class="ppt-slide-header-bar">
+<div class="tag-left"><span>章節六 · 你的學習路線</span></div>
+<div class="tag-right"><span>第 17 頁</span><span>3 分鐘</span></div>
+</div>
+      <section class="section-card" id="page-17">
+      <div class="section-header"><h2>共同基本功與五條路線</h2></div>
+      <div class="adhd-banner"><div class="adhd-banner-content"><div class="adhd-banner-title">這一頁帶走</div><div class="adhd-banner-text">先問自己最想用 AI 完成什麼；看清終點，再把時間投資在對應支線上。</div></div></div>
+      <p>無論你選哪一條路，都要先打紮實四項<strong>共同基本功</strong>（邊做邊練即可，不必背完字典才開始）：</p>
+      <div class="pair-grid">
+        <div class="pair-col"><strong class="pair-title">基本功 1 與 2</strong><p>① 懂模型的能力邊界與幻覺限制。<br>② 分得清模型自帶常識與本次即時 Context 的不同。</p></div>
+        <div class="pair-col"><strong class="pair-title">基本功 3 與 4</strong><p>③ 能把真實需求拆解成清晰的工作交接指令。<br>④ 隨時具備獨立驗收產出品質的辨別力。</p></div>
+      </div>
+      <div class="interactive-box">
+        <div class="interactive-header"><div class="interactive-title">路線分流：點選你目前的目標</div></div>
+        <div class="choice-set" id="c17">
+          <p class="choice-prompt">請選擇最符合你現階段目標的角色，看專屬的下一步建議：</p>
+          <div class="choice-group">
+            <button class="choice-btn" data-fb="c17-fb0" onclick="pickChoice(this)">① 日常辦公與生活</button>
+            <button class="choice-btn" data-fb="c17-fb1" onclick="pickChoice(this)">② 內容創作與知識工作</button>
+            <button class="choice-btn" data-fb="c17-fb2" onclick="pickChoice(this)">③ 軟體工程與獨立開發</button>
+            <button class="choice-btn" data-fb="c17-fb3" onclick="pickChoice(this)">④ 企業自動化與 AI 系統</button>
+            <button class="choice-btn" data-fb="c17-fb4" onclick="pickChoice(this)">⑤ 底層演算法研究</button>
+          </div>
+          <div class="choice-fb js-hide" id="c17-fb0"><strong>① 日常辦公與生活：</strong>從身邊一件具體小痛點切入，例如整理混亂的會議錄音逐字稿、對比兩份合約條款差異，或把零散點子梳成企劃案初稿。</div>
+          <div class="choice-fb js-hide" id="c17-fb1"><strong>② 內容創作與知識工作：</strong>把個人品味與創作標準「資產化」。刻意留下修改前 vs 修改後的對照段落，註明為何淘汰空洞套話，整理成專屬範例庫與 Skill。</div>
+          <div class="choice-fb js-hide" id="c17-fb2"><strong>③ 軟體工程與獨立開發：</strong>把抽象需求拆成可驗證的技術規格（欄位、資料庫、權限、錯誤處理）。可讓 AI 寫大部分程式碼，但自己必須看懂架構圖、親自做端到端測試，關鍵安全防線一律對照官方文件 double check。</div>
+          <div class="choice-fb js-hide" id="c17-fb3"><strong>④ 企業自動化與 AI 系統：</strong>聚焦資料流動、外圍工具串接與自動驗證，挑選適合的 Workflow／Agent 架構做最小可行流程；更重要的是跨部門溝通與梳理底層業務脈絡（多數企業卡點其實是資料散落與交接漏單）。</div>
+          <div class="choice-fb js-hide" id="c17-fb4"><strong>⑤ 底層演算法研究：</strong>需要紮實的 Python、線性代數與微積分基礎，從微分求導、反向傳播一路手刻迷你 GPT 模型。若只想做好業務週報，完全不必硬啃這條線；若志在底層，也別被每天冒出的包殼工具動搖節奏。</div>
+        </div>
+      </div>
+      <p>2027 年的瓶頸早已不是 AI 能不能做，而是對個人的<strong>品味與商業思維</strong>，以及對公司的<strong>做事習慣</strong>。選一件你自己能百分之百判斷好壞的小事，今天就動手試一次！</p>
+      </section>
+    </div>
+    <!-- 第 18 頁：八個精選免費學習資源 -->
+    <div class="ppt-slide " id="slide-17" data-slide-index="17" data-title="八個精選免費學習資源" data-chapter="章節六 · 你的學習路線">
+      <div class="ppt-slide-header-bar">
+<div class="tag-left"><span>章節六 · 你的學習路線</span></div>
+<div class="tag-right"><span>第 18 頁</span><span>3 分鐘</span></div>
+</div>
+      <section class="section-card" id="page-18">
+      <div class="section-header"><h2>八個精選免費學習資源</h2></div>
+      <div class="adhd-banner"><div class="adhd-banner-content"><div class="adhd-banner-title">這一頁帶走</div><div class="adhd-banner-text">不要盲目收藏幾百個新工具；挑 1 個對應你階段的資源，今天帶回桌面實跑一次。</div></div></div>
+      <p>以下完整收錄影片資訊欄推薦的八項免費學習資源，依學習階段分類，方便你按需取用：</p>
+      <div class="interactive-box">
+        <div class="interactive-header"><div class="interactive-title">按階段挑選你的下一份教材</div></div>
+        <div class="pair-grid">
+          <div class="pair-col">
+            <strong class="pair-title">一、歷史與模型底層邏輯</strong>
+            <p>1. <a href="https://www.youtube.com/watch?v=OFS90-FX6pg" target="_blank" rel="noopener">The 35 Year History of ChatGPT</a>（了解 35 年演進脈絡）</p>
+            <p>2. <a href="https://www.youtube.com/watch?v=7xTGNNLPyMI" target="_blank" rel="noopener">Deep Dive into LLMs like ChatGPT</a>（Karpathy 3.5 小時經典深潛）</p>
+            <p>3. <a href="https://www.youtube.com/watch?v=qtHozNsemsI" target="_blank" rel="noopener">大型語言模型底層邏輯中文懶人包</a>（Gary Chen 精簡中文版）</p>
+          </div>
+          <div class="pair-col">
+            <strong class="pair-title">二、Prompt 與日常實戰</strong>
+            <p>4. <a href="https://www.youtube.com/watch?v=TiQOnrbVje0" target="_blank" rel="noopener">提示詞新手教學：Anthropic 六大架構 + 五個實戰技巧</a></p>
+            <p>5. <a href="https://www.youtube.com/watch?v=EWvNQjAaOHw" target="_blank" rel="noopener">How I use LLMs</a>（Karpathy 親身示範工具組合實戰）</p>
+          </div>
+        </div>
+        <div class="pair-grid" style="margin-top: 12px;">
+          <div class="pair-col">
+            <strong class="pair-title">三、Agent 架構與企業實務</strong>
+            <p>6. <a href="https://www.anthropic.com/research/building-effective-agents" target="_blank" rel="noopener">Building effective agents｜Anthropic</a>（拆解 Workflow 與 Agent 主流模式）</p>
+            <p>7. <a href="https://anthropic.skilljar.com/ai-fluency-framework-foundations" target="_blank" rel="noopener">AI Fluency: Framework &amp; Foundations</a>（免費官方課；另見 <a href="https://academy.claude.com/" target="_blank" rel="noopener">Anthropic Academy 課程目錄</a>）</p>
+          </div>
+          <div class="pair-col">
+            <strong class="pair-title">四、演算法深水區（手刻模型）</strong>
+            <p>8. <a href="https://karpathy.ai/zero-to-hero.html" target="_blank" rel="noopener">Neural Networks: Zero to Hero</a>（Karpathy 播放清單：從反向傳播一路手刻 GPT）</p>
+          </div>
+        </div>
+      </div>
+      <div class="interactive-box">
+        <div class="interactive-header"><div class="interactive-title">今天就開始：三步實戰復盤法</div></div>
+        <p><strong>第一步：</strong>挑一件很小、但你自己百分之百能判斷好壞的事（例如把一份你很熟的文件整理成重點）。</p>
+        <p><strong>第二步：</strong>第一次結果不滿意別氣餒，直接用自然語言講出哪裡不滿意，引導它改到你真心願意採用。</p>
+        <p><strong>第三步：</strong>完成後花兩分鐘復盤：剛才你補了什麼關鍵資料、抓出哪個幻覺、哪條規則可以存成下次的固定做法？</p>
+      </div>
+      </section>
+    </div>
+    <!-- 第 19 頁：20 題認知全貌自評 -->
+    <div class="ppt-slide " id="slide-18" data-slide-index="18" data-title="20 題認知全貌自評" data-chapter="自評">
       <div class="ppt-slide-header-bar">
 <div class="tag-left"><span>自評</span></div>
 <div class="tag-right"><span>第 19 頁</span><span>5 分鐘</span></div>
 </div>
       <section id="pre-quiz" class="section-card pre-quiz-card">
-      
 <div style="background: var(--surface); padding: 0.85rem 1.4rem; margin-bottom: 1.75rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px;">
   <div style="color: var(--ink); font-weight: 700; font-size: var(--fs-body); display: flex; align-items: center; gap: 8px;">
-    
-    <span>想先看教學，再回來自評？可以隨時從第 2 頁開始。</span>
+    <span>想先從頭讀完整張 AI 地圖，再回來自評？可以隨時從第 2 頁開始。</span>
   </div>
   <button onclick="goToSlide(1)" style="background: var(--accent); color: var(--accent-ink); padding: 0.55rem 1.2rem; font-weight: 700; font-size: var(--fs-body); cursor: pointer; display: inline-flex; align-items: center; gap: 5px;">
     從第 2 頁開始學習
@@ -1660,18 +1622,18 @@ html.js .js-hide:not(.is-open) { display: none; }
 <div class="pre-quiz-header">
         <div class="pre-quiz-header-top">
           <div class="pre-quiz-title">
-            <span>20 題自評：看看哪一步還要再練</span>
+            <span>20 題認知全貌自評：檢查你的 AI 盲點</span>
           </div>
           <span class="pre-quiz-badge">一次一題 · 交卷後才看答案</span>
         </div>
         <p class="pre-quiz-desc">
-          先花 3 到 5 分鐘做做看。每題旁邊都有「回去複習」，拿不準的題目，可以直接回到對應的那一頁。交卷後才會顯示答案和解析。
+          涵蓋 AI 簡史、模型運作、Prompt 到 Agent、產業三層、真實工作與學習路線。每題旁都有「回去複習」，交卷後會列出個人化複習頁面。
         </p>
         <div class="pre-quiz-levels-bar">
-          <span class="level-pill" id="pill-lvl-1">第 1 組：基礎認知 (Q1~Q5)</span>
-          <span class="level-pill" id="pill-lvl-2">第 2 組：提問與核對 (Q6~Q10)</span>
-          <span class="level-pill" id="pill-lvl-3">第 3 組：工具與權限 (Q11~Q15)</span>
-          <span class="level-pill" id="pill-lvl-4">第 4 組：分工與把關 (Q16~Q20)</span>
+          <span class="level-pill" id="pill-lvl-1">第 1 組：簡史與模型原理 (Q1~Q5)</span>
+          <span class="level-pill" id="pill-lvl-2">第 2 組：Prompt、Context 與工具 (Q6~Q10)</span>
+          <span class="level-pill" id="pill-lvl-3">第 3 組：Workflow、Agent 與安全 (Q11~Q15)</span>
+          <span class="level-pill" id="pill-lvl-4">第 4 組：產業三層與實戰落地 (Q16~Q20)</span>
         </div>
       </div>
 
@@ -1687,24 +1649,20 @@ html.js .js-hide:not(.is-open) { display: none; }
       </div>
 
       <!-- 題號快捷跳轉矩陣 -->
-      <div class="quiz-nav-dots" id="quiz-nav-dots">
-        <!-- 由 JS 動態生成 20 個按鈕 -->
-      </div>
+      <div class="quiz-nav-dots" id="quiz-nav-dots"></div>
 
       <!-- 當前題目展示卡片 -->
       <div class="quiz-question-box">
         <div class="quiz-q-meta">
-          <span class="quiz-q-tag" id="q-level-tag">第 1 組 · 基礎認知</span>
-          <span class="quiz-q-unit-tag" id="q-unit-tag">對應第 6 頁</span>
+          <span class="quiz-q-tag" id="q-level-tag">第 1 組 · 簡史與模型原理</span>
+          <span class="quiz-q-unit-tag" id="q-unit-tag">對應第 2 頁</span>
           <span class="quiz-review-badge" id="quiz-review-badge">解析模式</span>
         </div>
         <div class="quiz-q-text" id="q-text">載入題目中...</div>
       </div>
 
       <!-- 選項列表 -->
-      <div class="quiz-options-list" id="quiz-options-container">
-        <!-- 由 JS 動態生成 -->
-      </div>
+      <div class="quiz-options-list" id="quiz-options-container"></div>
 
       <!-- 答案詳解回饋盒 -->
       <div class="quiz-explanation-box" id="quiz-explanation-box">
@@ -1716,22 +1674,13 @@ html.js .js-hide:not(.is-open) { display: none; }
       <!-- 控制列 -->
       <div class="quiz-controls-row">
         <div class="quiz-controls-group-nav">
-          <button class="quiz-btn-action" id="btn-prev-q" onclick="navigateQuiz(-1)" disabled>
-            上一題
-          </button>
-          <button class="quiz-btn-action quiz-btn-clear" id="btn-clear-q" onclick="clearCurrentAnswer()" disabled title="清除這題的作答重新選擇">
-            重選本題
-          </button>
-          <button class="quiz-btn-action quiz-btn-primary" id="btn-next-q" onclick="navigateQuiz(1)">
-            下一題 </button>
+          <button class="quiz-btn-action" id="btn-prev-q" onclick="navigateQuiz(-1)" disabled>上一題</button>
+          <button class="quiz-btn-action quiz-btn-clear" id="btn-clear-q" onclick="clearCurrentAnswer()" disabled title="清除這題的作答重新選擇">重選本題</button>
+          <button class="quiz-btn-action quiz-btn-primary" id="btn-next-q" onclick="navigateQuiz(1)">下一題</button>
         </div>
         <div class="quiz-controls-group-action">
-          <button class="quiz-btn-action" onclick="resetPreQuiz()" title="重新測驗（清空所有題）">
-            全部重測
-          </button>
-          <button class="quiz-btn-action" id="btn-show-report" onclick="generateReport()" title="隨時交卷，沒做的題目另外列出" style="color: var(--ink);">
-            提前交卷看結果
-          </button>
+          <button class="quiz-btn-action" onclick="resetPreQuiz()" title="重新測驗（清空所有題）">全部重測</button>
+          <button class="quiz-btn-action" id="btn-show-report" onclick="generateReport()" title="隨時交卷，沒做的題目另外列出" style="color: var(--ink);">提前交卷看結果</button>
         </div>
       </div>
 
@@ -1751,67 +1700,41 @@ html.js .js-hide:not(.is-open) { display: none; }
         <h3 style="font-size: var(--fs-lead); font-weight: 700; margin-bottom: 0.75rem; color: var(--ink);">四組題目的結果</h3>
         <div class="dimension-grid">
           <div class="dim-card">
-            <div class="dim-title">
-              <span>基礎認知 (Q1~Q5)</span>
-              <span id="dim-score-1" style="color: var(--ink);">0/25</span>
-            </div>
+            <div class="dim-title"><span>簡史與模型原理 (Q1~Q5)</span><span id="dim-score-1" style="color: var(--ink);">0/25</span></div>
             <div class="dim-bar-bg"><div class="dim-bar-fill" id="dim-bar-1" style="width: 0%; background: var(--ok);"></div></div>
-            <div class="dim-advice" id="dim-advice-1">文字接龍、查證、分清誰說了什麼。</div>
+            <div class="dim-advice" id="dim-advice-1">AI 簡史、模型訓練、Context 與幻覺。</div>
           </div>
           <div class="dim-card">
-            <div class="dim-title">
-              <span>提問與核對 (Q6~Q10)</span>
-              <span id="dim-score-2" style="color: var(--ink);">0/25</span>
-            </div>
+            <div class="dim-title"><span>Prompt、Context 與工具 (Q6~Q10)</span><span id="dim-score-2" style="color: var(--ink);">0/25</span></div>
             <div class="dim-bar-bg"><div class="dim-bar-fill" id="dim-bar-2" style="width: 0%; background: var(--accent);"></div></div>
-            <div class="dim-advice" id="dim-advice-2">把要求說清楚、補一句、核對原文。</div>
+            <div class="dim-advice" id="dim-advice-2">Prompt 交接、RAG 檢索、工具與 Harness。</div>
           </div>
           <div class="dim-card">
-            <div class="dim-title">
-              <span>工具與權限 (Q11~Q15)</span>
-              <span id="dim-score-3" style="color: var(--ink);">0/25</span>
-            </div>
+            <div class="dim-title"><span>Workflow、Agent 與安全 (Q11~Q15)</span><span id="dim-score-3" style="color: var(--ink);">0/25</span></div>
             <div class="dim-bar-bg"><div class="dim-bar-fill" id="dim-bar-3" style="width: 0%; background: var(--muted);"></div></div>
-            <div class="dim-advice" id="dim-advice-3">確認、工具呼叫、AI 代理與 MCP。</div>
+            <div class="dim-advice" id="dim-advice-3">Workflow vs Agent、Skills 與硬性權限。</div>
           </div>
           <div class="dim-card">
-            <div class="dim-title">
-              <span>分工與把關 (Q16~Q20)</span>
-              <span id="dim-score-4">0/25</span>
-            </div>
+            <div class="dim-title"><span>產業三層與實戰落地 (Q16~Q20)</span><span id="dim-score-4">0/25</span></div>
             <div class="dim-bar-bg"><div class="dim-bar-fill" id="dim-bar-4" style="width: 0%; background: var(--ink);"></div></div>
-            <div class="dim-advice" id="dim-advice-4">多個 AI 分工、防詐、只給必要資料。</div>
+            <div class="dim-advice" id="dim-advice-4">產業三層、隱私紅線、真實工作與路線。</div>
           </div>
         </div>
 
-        <!-- 個性化學習路徑推薦 -->
         <div class="learning-pathway-box">
           <div class="pathway-title">建議回去複習的頁面</div>
-          <div class="pathway-desc" id="pathway-summary-text">
-            交卷後，這裡會列出答錯或沒作答的題目，和對應的教學頁。
-          </div>
-          <div class="pathway-links" id="pathway-links-container">
-            <!-- 由 JS 動態生成前往各章節按鈕 -->
-          </div>
+          <div class="pathway-desc" id="pathway-summary-text">交卷後，這裡會列出答錯或沒作答的題目，和對應的教學頁。</div>
+          <div class="pathway-links" id="pathway-links-container"></div>
         </div>
 
         <div style="display: flex; justify-content: center; gap: 10px; margin-top: 1.75rem; flex-wrap: wrap;">
-          <button class="quiz-btn-action quiz-btn-primary" onclick="reviewQuizDetails()" title="從第一題開始逐題檢視對錯與解析">
-            逐題看對錯與解析
-          </button>
-          <button class="quiz-btn-action" onclick="resetPreQuiz()" title="清空紀錄重新測驗">
-            重新測驗
-          </button>
-          <button class="quiz-btn-action quiz-btn-finish" onclick="goToSlide(1)" title="回到第 2 頁重新學習">
-            回到第 2 頁重新學習
-          </button>
+          <button class="quiz-btn-action quiz-btn-primary" onclick="reviewQuizDetails()" title="從第一題開始逐題檢視對錯與解析">逐題看對錯與解析</button>
+          <button class="quiz-btn-action" onclick="resetPreQuiz()" title="清空紀錄重新測驗">重新測驗</button>
+          <button class="quiz-btn-action quiz-btn-finish" onclick="goToSlide(1)" title="回到第 2 頁重新學習">回到第 2 頁重新學習</button>
         </div>
       </div>
     </section>
     </div>
-    
-
-
   </main>
 
   <!-- 底部懸浮控制器 -->
@@ -1823,7 +1746,8 @@ html.js .js-hide:not(.is-open) { display: none; }
       1 / 19
     </div>
     <button class="ppt-nav-btn" id="pptBtnNext" onclick="nextSlide()">
-      下一頁 </button>
+      下一頁
+    </button>
     <div class="ppt-keyboard-hints">
       <span>翻頁 <kbd>←</kbd> <kbd>→</kbd></span>
       <span>模式 <kbd>M</kbd></span>
@@ -1834,40 +1758,40 @@ html.js .js-hide:not(.is-open) { display: none; }
   <script>
 
     /* ==========================================================
-       互動 1：文字接龍神經元模擬器 (多題庫 + 動態 Softmax)
+       互動 1：文字接龍神經元模擬器（影片範例：今天下午會下雨，出門記得帶...）
        ========================================================== */
     const promptPresets = {
-      food: {
-        initial: ["今天", "晚餐", "我想", "吃"],
+      rain: {
+        initial: ["今天下午會下雨，", "出門", "記得", "帶"],
         vocab: [
-          { word: "熱騰騰牛肉麵", logit: 3.3 },
-          { word: "日式炸豬排", logit: 2.9 },
-          { word: "健康輕食沙拉", logit: 2.2 },
-          { word: "香濃義大利麵", logit: 2.0 },
-          { word: "麻辣鴛鴦鍋", logit: 1.7 },
-          { word: "螺絲起子", logit: -0.5 }
+          { word: "雨傘", logit: 3.6 },
+          { word: "輕便雨衣", logit: 2.8 },
+          { word: "手機", logit: 2.1 },
+          { word: "鑰匙", logit: 1.9 },
+          { word: "外套", logit: 1.6 },
+          { word: "螺絲起子", logit: -0.6 }
         ],
         followUps: [
           [
-            { word: "配上一杯", logit: 3.4 },
-            { word: "順便點一碗", logit: 2.6 },
-            { word: "還要加點", logit: 2.1 }
+            { word: "，順便確認", logit: 3.3 },
+            { word: "，別忘了", logit: 2.7 },
+            { word: "，也要記得", logit: 2.2 }
           ],
           [
-            { word: "冰珍珠奶茶", logit: 3.6 },
-            { word: "無糖綠茶", logit: 2.4 },
-            { word: "香濃玉米濃湯", logit: 1.9 }
+            { word: "窗戶有沒有關好", logit: 3.5 },
+            { word: "提早十分鐘出門", logit: 2.6 },
+            { word: "把鞋子換成防水的", logit: 2.0 }
           ],
           [
-            { word: "真是太幸福了！", logit: 3.8 },
-            { word: "犒賞辛苦的自己。", logit: 2.8 }
+            { word: "，路上小心！", logit: 3.8 },
+            { word: "，才不會淋濕。", logit: 2.9 }
           ]
         ]
       }
     };
 
-    let currentPresetKey = "food";
-    let initialTokens = [...promptPresets.food.initial];
+    let currentPresetKey = "rain";
+    let initialTokens = [...promptPresets.rain.initial];
     let currentTokens = [...initialTokens];
     let temperature = 0.7;
     let stepCount = 0;
@@ -1883,7 +1807,6 @@ html.js .js-hide:not(.is-open) { display: none; }
 
     function calculateProbabilities(temp) {
       const vocab = getActiveVocab();
-      // logits / temp
       const expScores = vocab.map(item => ({
         word: item.word,
         expVal: Math.exp(item.logit / Math.max(temp, 0.05))
@@ -1927,7 +1850,6 @@ html.js .js-hide:not(.is-open) { display: none; }
       const probs = calculateProbabilities(temperature);
       if (!probs || probs.length === 0) return;
 
-      // 依照機率加權抽取
       const rand = Math.random() * 100;
       let cumulative = 0;
       let selectedWord = probs[0].word;
@@ -1947,7 +1869,7 @@ html.js .js-hide:not(.is-open) { display: none; }
 
       if (stepCount >= 4) {
         setTimeout(() => {
-          alert("接完了！按「重設句子」可以再試一次，也可以換成高檔，看看會不會接出比較冷門的詞。");
+          alert("接完了！按「重設句子」可以再試一次，也可以切到高檔看看冷門詞會不會出現。");
         }, 300);
       }
     }
@@ -1971,13 +1893,12 @@ html.js .js-hide:not(.is-open) { display: none; }
       renderProbBars();
     }
 
-    // 初始化互動 1
     renderTokens();
     renderProbBars();
 
 
     /* ==========================================================
-       互動 3：AI 團隊分工協作沙盒流水線
+       互動 2：客戶週報 Workflow + Agent 協作模擬
        ========================================================== */
     let pipelineRunning = false;
     function runMultiAgentPipeline() {
@@ -2003,421 +1924,414 @@ html.js .js-hide:not(.is-open) { display: none; }
       const log = document.getElementById("pipelineLog");
       const decision = document.getElementById("pipelineDecision");
 
-      // 重設狀態
       Object.values(nodes).forEach(n => n.className = "agent-node");
       Object.values(statuses).forEach(s => s.innerText = "待命中");
       decision.classList.remove("is-open");
       decision.querySelectorAll(".choice-fb").forEach(f => f.classList.remove("is-open"));
       decision.querySelectorAll(".choice-btn").forEach(b => b.classList.remove("is-picked"));
-      log.innerHTML = "<div>[模擬] 任務：把 6 月 10 日的公告改寫成群組通知。</div>";
+      log.innerHTML = "<div>[模擬] 啟動每週五客戶進度週報流程（Workflow ＋ Agent）。</div>";
 
-      // 步驟 1：查日期
       setTimeout(() => {
         nodes.sea.className = "agent-node active";
-        statuses.sea.innerText = "讀公告中...";
-        log.innerHTML += "<div>[查日期] 讀公告，找到：6 月 18 日下午 2 點。</div>";
-      }, 600);
+        statuses.sea.innerText = "讀取紀錄中...";
+        log.innerHTML += "<div>[步驟一 · 讀資料] 固定流程讀取本週業務拜訪筆記與信件。</div>";
+      }, 500);
 
-      // 步驟 2：寫公告（故意寫錯，讓讀者練習抓錯）
       setTimeout(() => {
         nodes.sea.className = "agent-node done";
-        statuses.sea.innerText = "找到 18 日";
+        statuses.sea.innerText = "已讀 12 筆";
         nodes.wri.className = "agent-node active";
-        statuses.wri.innerText = "寫公告中...";
-        log.innerHTML += "<div>[寫公告] 寫好初稿：「讀書會訂於 6 月 16 日下午 2 點」。</div>";
-      }, 2200);
+        statuses.wri.innerText = "程式計算中...";
+        log.innerHTML += "<div>[步驟二 · 程式統計] 傳統程式精確加總合約金額：青禾案 50 萬元，無心算誤差。</div>";
+      }, 1800);
 
-      // 步驟 3：核對
       setTimeout(() => {
         nodes.wri.className = "agent-node done";
-        statuses.wri.innerText = "誤寫 16 日";
+        statuses.wri.innerText = "統計＋驗算完成";
         nodes.rev.className = "agent-node active";
-        statuses.rev.innerText = "對照原公告中...";
-        log.innerHTML += "<div>[核對] 對照原公告：初稿寫 16 日，公告是 18 日。已修回 18 日。</div>";
-      }, 4200);
+        statuses.rev.innerText = "獨立上下文排查...";
+        log.innerHTML += "<div>[子代理 · 獨立排查] 發現衝突！筆記寫已同意簽約，但昨天 17:40 法務來信仍在審核條款，已改標「待確認」。</div>";
+      }, 3400);
 
-      // 步驟 4：交給人決定，停在這裡
       setTimeout(() => {
         nodes.rev.className = "agent-node done";
-        statuses.rev.innerText = "指出並修回 18 日";
+        statuses.rev.innerText = "回報法務衝突";
         nodes.sup.className = "agent-node active";
-        statuses.sup.innerText = "等待確認";
-        log.innerHTML += "<div>[交給你] 停在這裡，等你確認。請對照下面的原公告和草稿，再決定同意或退回。</div>";
+        statuses.sup.innerText = "等待你確認";
+        log.innerHTML += "<div>[硬性關卡 · 交給你] 停在人工核准節點（未開自動寄信權限），請對照下方資料後決定同意或退回。</div>";
         decision.classList.add("is-open");
         btn.disabled = false;
-        btn.innerText = "再看一次";
+        btn.innerText = "再跑一次模擬";
         pipelineRunning = false;
-      }, 6200);
+      }, 5000);
     }
 
 
     /* ==========================================================
-       閱讀前能力診斷測驗資料與互動邏輯
+       20 題認知全貌自評測驗資料
        ========================================================== */
     const preQuizData = [
   {
     "id": 1,
     "level": 1,
-    "levelName": "第 1 組 · 基礎認知",
-    "unit": "對應第 6 頁",
-    "question": "青禾里群組裡有兩份讀書會通知，用字不一樣，卻都說得通。哪一個過程最可能產生這兩份通知？",
+    "levelName": "第 1 組 · 簡史與模型原理",
+    "unit": "對應第 2 頁",
+    "question": "關於生成式 AI 與 YouTube 推薦、Gmail 垃圾信過濾的關係，下列哪個說法最準確？",
     "options": [
-      "電腦打電話問主辦人，再把答案念出來",
-      "電腦從資料庫挑出一份固定通知，原封不動貼上",
-      "電腦依前面的內容，一小段一小段接寫出來",
-      "電腦把舊通知的字隨機打亂重排"
+      "只有會聊天畫圖的生成式 AI 才算真正的 AI",
+      "生成式 AI 已經完全取代所有推薦與分類系統",
+      "推薦與過濾屬於機器學習，生成式 AI 只是技術地圖上最新的一塊拼圖",
+      "YouTube 推薦完全靠人工編輯，跟 AI 無關"
     ],
     "answer": 2,
     "reviewPages": [
-      6
+      2
     ],
-    "explanation": "電腦是看前面寫了什麼，一小段一小段接下去，所以同一個開頭可能接出不同的說法。"
+    "explanation": "生成式 AI 不是 AI 的全部；以前的推薦、分類與辨識技術依然在各種系統後台默默運作。"
   },
   {
     "id": 2,
     "level": 1,
-    "levelName": "第 1 組 · 基礎認知",
-    "unit": "對應第 4 頁",
-    "question": "群組裡的草稿寫「6 月 16 日舉行」，你想確認，最穩妥的做法是什麼？",
+    "levelName": "第 1 組 · 簡史與模型原理",
+    "unit": "對應第 3 頁",
+    "question": "把常見名詞想成一層套一層的俄羅斯娃娃，從最外層到最內層的正確順序是？",
     "options": [
-      "問群組裡最先回覆的人",
-      "回主辦方的原公告核對，發現是 18 日就改成 18 日",
-      "看草稿寫得夠通順，就直接轉傳",
-      "再問 AI 一次「確定嗎？」，它說確定就好"
+      "AI → 機器學習 → 深度學習 → 生成式 AI",
+      "生成式 AI → 深度學習 → 機器學習 → AI",
+      "機器學習 → AI → 生成式 AI → 深度學習",
+      "深度學習 → 機器學習 → AI → 生成式 AI"
     ],
-    "answer": 1,
+    "answer": 0,
     "reviewPages": [
-      4
+      3
     ],
-    "explanation": "再像真的通知，也要回原公告核對。只問 AI「確定嗎」不算查證，要找原先發公告的來源。"
+    "explanation": "最外層是 AI，裡面是機器學習，再裡面是疊很多層神經網路的深度學習，生成式 AI 多半從最內層長出來。"
   },
   {
     "id": 3,
     "level": 1,
-    "levelName": "第 1 組 · 基礎認知",
-    "unit": "對應第 1 頁",
-    "question": "對話框裡有兩句話：「明天休館怎麼寫比較客氣？」和「提醒您，明天休館一天。」哪一句是電腦回的？",
+    "levelName": "第 1 組 · 簡史與模型原理",
+    "unit": "對應第 3 頁",
+    "question": "為什麼大型語言模型做完 Pre-Training（預訓練）後，還需要第二階段的 Post-Training（後訓練）？",
     "options": [
-      "「提醒您，明天休館一天。」",
-      "兩句都是電腦回的",
-      "「明天休館怎麼寫比較客氣？」",
-      "兩句都是你打的"
+      "預訓練無法處理中文，後訓練才加入中文字庫",
+      "只做過預訓練的模型只會文字接龍，需要後訓練調教成聽懂工作指令的助理",
+      "後訓練能讓模型永遠不會產生任何幻覺",
+      "後訓練是為了把模型檔案壓縮成 Excel 表格"
     ],
-    "answer": 0,
+    "answer": 1,
     "reviewPages": [
-      1
+      3
     ],
-    "explanation": "你打的是問題，電腦回的是一段話。分清楚哪句是你說的、哪句是電腦回的，是用 AI 的第一步。"
+    "explanation": "預訓練建立通識與文字接龍能力；後訓練（如 Fine-tuning、RLHF）才教會模型依人類要求完成任務。"
   },
   {
     "id": 4,
     "level": 1,
-    "levelName": "第 1 組 · 基礎認知",
-    "unit": "對應第 6、7 頁",
-    "question": "同一個晚餐開頭，電腦這次接出「牛肉麵」，再問一次接出「日式炸豬排」。可以推斷什麼？",
+    "levelName": "第 1 組 · 簡史與模型原理",
+    "unit": "對應第 4 頁",
+    "question": "你在對話裡糾正 AI 後它記住了，但一開新視窗它又打回原形。最準確的原因是什麼？",
     "options": [
-      "第二次的接法一定比第一次好",
-      "兩種接法都有機會出現",
-      "電腦記不得上次的回答，所以壞掉了",
-      "其中一次一定是錯的"
+      "模型故意忽略你的糾正",
+      "你的糾正只暫時留在上一場會議的 Context 桌面上，模型大腦並未被重新訓練",
+      "開新視窗會把網路連線中斷",
+      "因為模型每次回答都要重新下載一次參數"
     ],
     "answer": 1,
     "reviewPages": [
-      6,
-      7
+      4
     ],
-    "explanation": "文字接龍會依機會挑詞，常見的詞機會高，冷門的詞機會低但不是零，所以同一句可能接出不同的說法。"
+    "explanation": "糾正只留在當次對話的 Context 裡；所謂的記憶功能，也是外圍系統（Harness）把筆記存起來、下次再擺回桌上。"
   },
   {
     "id": 5,
     "level": 1,
-    "levelName": "第 1 組 · 基礎認知",
-    "unit": "對應第 5 頁",
-    "question": "請 AI 把通知縮短後，少了活動地點。最好怎麼補問？",
+    "levelName": "第 1 組 · 簡史與模型原理",
+    "unit": "對應第 6 頁",
+    "question": "開啟聯網搜尋後，AI 用非常篤定的語氣引用了一份報告數據。你應該怎麼看待這段回答？",
     "options": [
-      "把地點重貼一次，說「請保留這句，再縮短」",
-      "什麼都不說，自己手動補在後面就好",
-      "把整個問題從頭重打一遍",
-      "等它自己發現少了地點"
+      "有聯網就一定百分之百正確，可直接放進正式簡報",
+      "依然要當成初稿，親自點開來源核對原文與數字",
+      "只要沒有錯別字就代表事實沒問題",
+      "再問它一次「你確定嗎」，它說確定就能放心"
     ],
-    "answer": 0,
+    "answer": 1,
     "reviewPages": [
-      5
+      6
     ],
-    "explanation": "把限制說清楚，哪些字要保留就貼回去，AI 才知道不能動它。"
+    "explanation": "就算開了聯網搜尋，模型仍可能抓錯重點或誤解網頁本意；經手 AI 的產出，人必須扛起最後檢查責任。"
   },
   {
     "id": 6,
     "level": 2,
-    "levelName": "第 2 組 · 提問與核對",
-    "unit": "對應第 3 頁",
-    "question": "想讓鄰居一眼讀懂公告，下面哪一個要求最合用？",
+    "levelName": "第 2 組 · Prompt、Context 與工具",
+    "unit": "對應第 7 頁",
+    "question": "每週五要寫客戶進度報告給主管，如果你還沒完全想清楚怎麼切入，寫 Prompt 最好的起步方式是？",
     "options": [
-      "寫得越長越好",
-      "請幫我寫兩句提醒，保留活動日期",
-      "你看著辦",
-      "幫我寫"
+      "隨便打「幫我寫報告」，等它寫完再整篇重改",
+      "請 AI 在動手前，先條列出它還需要你補充哪些關鍵資訊，一步步對齊",
+      "上網複製一段最長的英文魔法咒語貼進去",
+      "完全不講背景，考考 AI 能不能猜中主管心意"
     ],
     "answer": 1,
     "reviewPages": [
-      3
+      7
     ],
-    "explanation": "好的要求交代了做什麼（寫提醒）、多長（兩句）和要保留什麼（日期）。"
+    "explanation": "模型最擅長把模糊指令寫成漂亮廢話；越早請它幫你抓出資訊缺口，越不需要痛苦重寫。"
   },
   {
     "id": 7,
     "level": 2,
-    "levelName": "第 2 組 · 提問與核對",
-    "unit": "對應第 3 頁",
-    "question": "你打了「幫我改」，AI 回的內容不太對。可以補哪些資料讓它更準？",
+    "levelName": "第 2 組 · Prompt、Context 與工具",
+    "unit": "對應第 4、8 頁",
+    "question": "同一個客戶有三份金額不同的報價單，你沒標日期也沒註明哪份作廢就全丟給 AI，結果會怎樣？",
     "options": [
-      "只說一次「再來一次」",
-      "把私人名冊一起貼上",
-      "給原公告、說明寫給鄰居、限制兩句",
-      "什麼都不補，等它自己猜"
+      "多放的兩份舊報價單會變成干擾判斷的雜訊，讓模型只能瞎猜",
+      "Context Window 越大就自動越準，資料越多越好",
+      "AI 會自動聯絡客戶問哪一份有效",
+      "系統會自動刪除舊報價單"
     ],
-    "answer": 2,
+    "answer": 0,
     "reviewPages": [
-      3
+      4,
+      8
     ],
-    "explanation": "補上原文、對象和長度，AI 就不必亂猜；名冊是個人資料，不必貼。"
+    "explanation": "Context Engineering 就像佈置乾淨高效的辦公桌，過期又未標註的資料只會成為雜訊。"
   },
   {
     "id": 8,
     "level": 2,
-    "levelName": "第 2 組 · 提問與核對",
-    "unit": "對應第 5 頁",
-    "question": "想讓草稿的口氣更親切，可以怎麼說？",
+    "levelName": "第 2 組 · Prompt、Context 與工具",
+    "unit": "對應第 8 頁",
+    "question": "當公司資料散落在幾十份文件與幾百封信件中，RAG（檢索增強生成）主要在做什麼？",
     "options": [
-      "把原公告刪掉再寫",
-      "說「請變得更厲害」",
-      "指定用「鄰居們好」開頭",
-      "改成英文再翻回來"
+      "把整顆公司硬碟的檔案拿去重新訓練模型",
+      "先從資料庫或文件堆精準檢索出相關段落，再放進 Context 讓模型依據這些資料回答",
+      "把所有中文文件翻譯成英文",
+      "幫模型加快打字動畫的速度"
     ],
-    "answer": 2,
+    "answer": 1,
     "reviewPages": [
-      5
+      8
     ],
-    "explanation": "直接給出開頭的字，是最清楚的做法；同時要說明日期和地點要保留。"
+    "explanation": "RAG 先搜尋相關素材再餵給模型，但前提仍要確保檢索到的資料版本是最新的。"
   },
   {
     "id": 9,
     "level": 2,
-    "levelName": "第 2 組 · 提問與核對",
-    "unit": "對應第 4 頁",
-    "question": "草稿裡有活動日期，哪一項最能支持這個日期？",
+    "levelName": "第 2 組 · Prompt、Context 與工具",
+    "unit": "對應第 9 頁",
+    "question": "要加總幾十筆客戶合約的總金額，哪一種做法最可靠？",
     "options": [
-      "找到原公告裡對應的那一句原文",
-      "草稿是 AI 寫的，所以可信",
-      "草稿看起來很正式",
-      "句子裡有很多數字"
+      "讓大模型在對話裡自己心算",
+      "讓大模型呼叫工具（例如執行 Python 程式或試算表）算完，再由模型說明結果",
+      "把溫度調到最高，讓模型多算幾次取平均",
+      "把數字改成中文大寫再請模型加總"
     ],
-    "answer": 0,
+    "answer": 1,
     "reviewPages": [
-      4
+      9
     ],
-    "explanation": "要找可查的依據：原公告裡寫了同樣日期的那一句，才算數。"
+    "explanation": "精確的數字計算應交給工具與程式碼，大模型負責語意解讀與整理說明。"
   },
   {
     "id": 10,
     "level": 2,
-    "levelName": "第 2 組 · 提問與核對",
-    "unit": "對應第 8 頁",
-    "question": "手機拍的公告照片，辨識出來的日期好像被抄錯了。該看哪裡？",
+    "levelName": "第 2 組 · Prompt、Context 與工具",
+    "unit": "對應第 9 頁",
+    "question": "兩款產品底層用同一個大模型，可靠度卻差很多，現代 Agent 產線強調關鍵往往在於外圍框架（Harness）是否具備哪些支柱？",
     "options": [
-      "直接照辨識結果轉傳",
-      "只看辨識出來的文字，多讀幾遍",
-      "放大原圖，核對那個日期",
-      "問群組裡誰比較有空"
+      "按鈕顏色亮眼、打字動畫速度快",
+      "沙盒隔離、狀態與記憶管理，以及靠測試或腳本把關的確定性驗證器",
+      "把超過五十個工具定義一次全塞進系統提示詞",
+      "只聽模型口頭宣告「我做完了」就不做任何檢查"
     ],
-    "answer": 2,
+    "answer": 1,
     "reviewPages": [
-      8
+      9
     ],
-    "explanation": "文字辨識會抄錯，數字和日期尤其要看回原圖。"
+    "explanation": "現代 Harness 靠沙盒隔離防破壞、記憶狀態管理與確定性驗證器把關，且避免一次塞過多工具定義拉低準確率。"
   },
   {
     "id": 11,
     "level": 3,
-    "levelName": "第 3 組 · 工具與權限",
-    "unit": "對應第 16 頁",
-    "question": "你交代一個能持續辦事的助理：「網路費變動時請提醒我。」關掉聊天畫面後，哪種情況符合這項交代？",
-    "options": [
-      "它只能把眼前這張帳單再說明一次。",
-      "只要有更便宜的方案，它就可以替你換約。",
-      "若已允許它查看相關資料，它可以繼續留意，有變動再提醒你。",
-      "它可以順便查看其他家人的帳單，幫你比較。"
-    ],
-    "answer": 2,
-    "reviewPages": [
-      16
-    ],
-    "explanation": "你交代的是持續留意費用；查看他人帳單、寄信或換約，都超出這次交代。"
-  },
-  {
-    "id": 12,
-    "level": 3,
-    "levelName": "第 3 組 · 工具與權限",
-    "unit": "對應第 12 頁",
-    "question": "兩筆費用是 30 元和 20 元，工具卻算出 60 元。先查什麼？",
-    "options": [
-      "重新整理畫面就好",
-      "直接相信 60 元",
-      "看是不是誤交了兩次 30 元",
-      "把答案改成 80 元"
-    ],
-    "answer": 2,
-    "reviewPages": [
-      12
-    ],
-    "explanation": "傳回的數字怪怪的，先看交給工具的是哪兩筆數字。"
-  },
-  {
-    "id": 13,
-    "level": 3,
-    "levelName": "第 3 組 · 工具與權限",
-    "unit": "對應第 9、14 頁",
-    "question": "聊天程式和行事曆工具都用同一套接法（MCP），但程式只有查看權。它可以新增活動嗎？",
-    "options": [
-      "不行，因為兩邊接法太舊",
-      "可以，但只能新增一半",
-      "可以，接上就能做任何事",
-      "只能查看，新增還需要另外的對應權限"
-    ],
-    "answer": 3,
-    "reviewPages": [
-      9,
-      14
-    ],
-    "explanation": "支援共同的接法，只代表接得上；能做什麼，還要看你允許哪幾項權限。"
-  },
-  {
-    "id": 14,
-    "level": 3,
-    "levelName": "第 3 組 · 工具與權限",
-    "unit": "對應第 10、13 頁",
-    "question": "活動幫手顯示「加入失敗」，要不要馬上重做一次？",
-    "options": [
-      "關掉手機，等它自己處理",
-      "馬上重做，越快越好",
-      "先到行事曆找找有沒有那一筆，再決定",
-      "把行事曆全部刪掉重來"
-    ],
-    "answer": 2,
-    "reviewPages": [
-      10,
-      13
-    ],
-    "explanation": "有時只是畫面顯示失敗，其實已經加進去了。先查紀錄，避免重複新增。"
-  },
-  {
-    "id": 15,
-    "level": 3,
-    "levelName": "第 3 組 · 工具與權限",
+    "levelName": "第 3 組 · Workflow、Agent 與安全",
     "unit": "對應第 10 頁",
-    "question": "確認頁上仍寫 16 日，但原公告是 18 日。你該按什麼？",
+    "question": "依 2026 年產線實務，什麼情況下才應該從「單一 Agent ＋ Skills」進一步拆分出多個子代理（Subagents）？",
     "options": [
-      "先同意，之後再改",
-      "退回，並附上原公告 18 日的那一句",
-      "確認，因為頁面是工具產生的",
-      "取消後不再追查"
+      "只要覺得多開幾個代理比較酷，一開始就應該設五個",
+      "當任務需要平行處理，且必須隔離各自龐大雜亂的上下文視窗時",
+      "每週步驟完全固定不變的報表排程",
+      "單純把十個數字相加的計算題"
     ],
     "answer": 1,
     "reviewPages": [
       10
     ],
-    "explanation": "確認頁是你最後的把關。日期不對就退回，並附上原句，讓對方知道要改哪裡。"
+    "explanation": "過度拆成多層多代理會增加延遲與交接摩擦；多數任務優先用單一 Agent 配 Skills，有平行與上下文隔離需求再派子代理。"
+  },
+  {
+    "id": 12,
+    "level": 3,
+    "levelName": "第 3 組 · Workflow、Agent 與安全",
+    "unit": "對應第 10 頁",
+    "question": "每週五產出週報的步驟大致固定，只在「業務筆記與法務信件衝突」時需要動態查證，最適合採用哪種架構？",
+    "options": [
+      "完全不用程式，全部交給五個 Agent 自由聊天討論",
+      "大架構走穩定的 Workflow（程式做確定性統計），只把衝突排查交給獨立上下文的子代理，最後人工確認",
+      "把所有舊信件全部刪掉就不會衝突",
+      "每週都靠人工逐字複製貼上"
+    ],
+    "answer": 1,
+    "reviewPages": [
+      10
+    ],
+    "explanation": "成熟系統是混合架構：固定步驟走 Workflow 又快又穩，模糊查證才交給 Agent，最後由人確認。"
+  },
+  {
+    "id": 13,
+    "level": 3,
+    "levelName": "第 3 組 · Workflow、Agent 與安全",
+    "unit": "對應第 11 頁",
+    "question": "現代 Agent 系統把專屬流程封裝成模組化 Skills（如 SKILL.md）並採用「漸進式揭露（Progressive Disclosure）」，最主要的好處是什麼？",
+    "options": [
+      "讓每次對話都強制載入幾百頁文件，確保上下文永遠塞滿",
+      "平常只佔極少空間、任務命中時才載入，同時把固定工作方法與每次變動資料拆開",
+      "可以取代所有系統權限與沙盒安全機制",
+      "讓模型永遠不再需要任何外部工具"
+    ],
+    "answer": 1,
+    "reviewPages": [
+      11
+    ],
+    "explanation": "漸進式揭露能防止上下文膨脹，並將可長期複用的工作方法（Skill）與當次變動資料清楚拆分。"
+  },
+  {
+    "id": 14,
+    "level": 3,
+    "levelName": "第 3 組 · Workflow、Agent 與安全",
+    "unit": "對應第 11 頁",
+    "question": "準備安裝社群分享的第三方 MCP 或 Skill 來自動處理信件與檔案，哪一種安全防線才真正可靠？",
+    "options": [
+      "直接給最高讀寫權限，並在 Prompt 寫「請小心別誤刪或外洩機密」",
+      "先審查來源與腳本，落實最小權限（優先唯讀）、高風險動作強制人工確認並設定呼叫／預算上限",
+      "把模型換成推理時間更長的版本即可防範惡意腳本",
+      "只要介面看起來專業就不需要審查"
+    ],
+    "answer": 1,
+    "reviewPages": [
+      11
+    ],
+    "explanation": "Prompt 警語只是軟性勸告；防範有毒 Skill 與誤操作必須靠供應鏈審查、最小權限、預算上限與系統級硬性核准。"
+  },
+  {
+    "id": 15,
+    "level": 3,
+    "levelName": "第 3 組 · Workflow、Agent 與安全",
+    "unit": "對應第 11 頁",
+    "question": "調教 Agent 時發現產出不如預期，影片建議最有效的除錯方式是什麼？",
+    "options": [
+      "一次把 Prompt、模型和工具全部換掉重寫",
+      "檢視背後調用的資料與工具執行 Log，找出偏差環節，一次只改動一個變因再重測",
+      "多按幾次重新生成，賭它下一次會對",
+      "直接再多加三個 Agent 一起檢查"
+    ],
+    "answer": 1,
+    "reviewPages": [
+      11
+    ],
+    "explanation": "看 Log 定位哪一步資訊出偏差，一次只改一個變因，才能確知是哪個調整真正有效。"
   },
   {
     "id": 16,
     "level": 4,
-    "levelName": "第 4 組 · 分工與把關",
-    "unit": "對應第 15 頁",
-    "question": "籌備小組裡，查日期的寫 18 日，寫公告的寫 16 日。哪一步需要修改？",
+    "levelName": "第 4 組 · 產業三層與實戰落地",
+    "unit": "對應第 13 頁",
+    "question": "關於資料隱私紅線，下列哪個說法是正確的？",
     "options": [
-      "改查日期那一步，因為它查錯了",
-      "全部推翻重來",
-      "不用改，兩個日期取平均",
-      "改寫公告那一步，並讓校對的重核原文"
+      "只要檔案存在自己電腦硬碟裡，用雲端模型讀取就不會上傳到外部伺服器",
+      "「把開放權重模型跑在本機」與「讓雲端模型讀取本機檔案」完全不同，後者資料仍會上傳到對方雲端",
+      "只要透過 API 呼叫，資料就永遠不會離開本機",
+      "開放權重模型一定只能連網使用"
     ],
-    "answer": 3,
+    "answer": 1,
     "reviewPages": [
-      15
+      13
     ],
-    "explanation": "查日期的結果和原公告一致，錯在寫公告那一步。看各步產出的差異，就能找到哪一步出錯。"
+    "explanation": "雲端模型讀取你硬碟裡的檔案時，內容依然會傳到雲端伺服器運算；處理機密資料前務必看清隱私協議。"
   },
   {
     "id": 17,
     "level": 4,
-    "levelName": "第 4 組 · 分工與把關",
-    "unit": "對應第 11 頁",
-    "question": "群組出現催繳訊息，留了一支新電話，要你轉帳；但這場讀書會本來免費。應該找誰查？",
+    "levelName": "第 4 組 · 產業三層與實戰落地",
+    "unit": "對應第 14 頁",
+    "question": "為什麼 AI 相關新聞常從模型演算法一路延燒到 GPU、散熱冷卻與核能電力？",
     "options": [
-      "用原先已存的主辦方聯絡方式詢問",
-      "打訊息裡的新電話",
-      "先轉一小筆看看",
-      "回覆訊息，問對方是誰"
+      "因為電腦螢幕耗電量太大",
+      "不論訓練或每次提問的「推論（Inference）」，背後都要消耗龐大高並行算力與穩定電力",
+      "只有訓練時需要電，訓練完就能零成本免費回答全世界",
+      "純粹是硬體廠商的廣告話題"
     ],
-    "answer": 0,
+    "answer": 1,
     "reviewPages": [
-      11
+      14
     ],
-    "explanation": "訊息裡的電話可能就是對方要你打的電話。要查，就用原本已存的聯絡方式。"
+    "explanation": "推論每次都在燃燒算力與電費，底層硬體與能源基礎設施決定了整個產業的成本與天花板。"
   },
   {
     "id": 18,
     "level": 4,
-    "levelName": "第 4 組 · 分工與把關",
-    "unit": "對應第 2 頁",
-    "question": "請 AI 改寫通知時，要不要把整份報名名冊也貼上？",
+    "levelName": "第 4 組 · 產業三層與實戰落地",
+    "unit": "對應第 15 頁",
+    "question": "導入 AI 改善團隊每週報告前，最優先該問的問題是什麼？",
     "options": [
-      "要，資料越多越好",
-      "只貼名冊就好",
-      "貼名冊，但把每個人的姓氏遮掉",
-      "不用，只給活動公告"
+      "現在哪一個最新模型的分數最高",
+      "看這份報告的人（例如主管）到底要靠它做出什麼決策",
+      "能不能把報告字數拉長到五千字",
+      "要買幾套付費自動化平台"
     ],
-    "answer": 3,
+    "answer": 1,
     "reviewPages": [
-      2
+      15
     ],
-    "explanation": "改寫通知只需要活動內容；姓名和電話是個人資料，留在自己手上。"
+    "explanation": "先看清決策目標，再做極簡第一版驗證；別用 AI 五秒寫完一份原本就無效的報告。"
   },
   {
     "id": 19,
     "level": 4,
-    "levelName": "第 4 組 · 分工與把關",
-    "unit": "對應第 4、11 頁",
-    "question": "你找到另一份新公告，內容和 AI 的回答不一樣。該相信哪一個？",
+    "levelName": "第 4 組 · 產業三層與實戰落地",
+    "unit": "對應第 16 頁",
+    "question": "修改自動化流程或 Prompt 後，怎麼確保沒有把原本表現正確的地方偷偷改壞？",
     "options": [
-      "核實發布者和日期，仍有疑問就問原主辦方",
-      "相信字比較多的那個",
-      "相信 AI，因為它回得很快",
-      "相信最晚傳來的那個"
+      "憑感覺看一次最新結果覺得順眼就好",
+      "挑幾份過去確認過答案的歷史舊週報當回歸測試集，每次改動後立刻重跑一遍",
+      "改完就不再動它，永遠不更新",
+      "問 AI「你這次有沒有改壞」"
     ],
-    "answer": 0,
+    "answer": 1,
     "reviewPages": [
-      4,
-      11
+      16
     ],
-    "explanation": "有出處也需要讀原文，並確認是誰發的、哪天發的。還是不確定，就直接問主辦方。"
+    "explanation": "用真實歷史資料做回歸測試（Evals），是把 AI 玩具變成穩定生產力工具的關鍵細節。"
   },
   {
     "id": 20,
     "level": 4,
-    "levelName": "第 4 組 · 分工與把關",
-    "unit": "對應第 17 頁",
-    "question": "你想保留 Muse 的其他筆記，只移除「我總是晚上散步」這項習慣。你會怎麼做？",
+    "levelName": "第 4 組 · 產業三層與實戰落地",
+    "unit": "對應第 17、18 頁",
+    "question": "剛開始學 AI 的新手，影片建議最有效的第一步行動是什麼？",
     "options": [
-      "取消今天的散步提醒。",
-      "請 Muse 忘記這項習慣，再打開記憶檢查。",
-      "到行動紀錄找今天的提醒。",
-      "只刪掉聊天裡最早提到散步的訊息。"
+      "先把所有技術名詞與反向傳播數學公式背熟，再打開對話框",
+      "每天在書籤列收藏五十個最新的 AI 工具網站",
+      "挑一件很小、但你自己百分之百能判斷好壞的事親自試跑，透過來回修正與復盤累積經驗",
+      "直接交代 AI 去做一件你自己完全不懂的專業任務"
     ],
-    "answer": 1,
+    "answer": 2,
     "reviewPages": [
-      17
+      17,
+      18
     ],
-    "explanation": "Muse 可以依你的要求處理指定習慣。打開記憶就能再核對。若也想移除當時傳的那句話，請另外查看原對話。"
+    "explanation": "從自己能獨立驗收品質的小事切入，邊做邊修正再復盤，比盲目收藏工具更能真正建立判斷力。"
   }
 ];
 
